@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "updatedAt": "2026-11-29T03:28:16.982Z",
+  "updatedAt": "2026-12-01T06:02:08.742Z",
   "totalCountries": 11,
   "totalRecipes": 1754,
   "countriesFile": "data/countries.json",
@@ -16,7 +16,7 @@
       "count": 48,
       "limit": 48,
       "sizeMb": "2 MB",
-      "version": "2026.11.29.2",
+      "version": "2026.12.01.2",
       "defaultInstalled": true
     },
     {
@@ -29,7 +29,7 @@
       "count": 48,
       "limit": 48,
       "sizeMb": "2 MB",
-      "version": "2026.11.29.2",
+      "version": "2026.12.01.1",
       "defaultInstalled": true
     },
     {
@@ -41,7 +41,7 @@
       "file": "data/packs/th_full.js",
       "count": 492,
       "sizeMb": "18 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.2"
     },
     {
       "id": "th_north",
@@ -53,7 +53,7 @@
       "file": "data/packs/th_full.js",
       "count": 21,
       "sizeMb": "1 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.2"
     },
     {
       "id": "th_isan",
@@ -65,7 +65,7 @@
       "file": "data/packs/th_full.js",
       "count": 39,
       "sizeMb": "1 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.2"
     },
     {
       "id": "th_south",
@@ -77,7 +77,7 @@
       "file": "data/packs/th_full.js",
       "count": 30,
       "sizeMb": "1 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.2"
     },
     {
       "id": "th_central",
@@ -89,7 +89,7 @@
       "file": "data/packs/th_full.js",
       "count": 402,
       "sizeMb": "14 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.2"
     },
     {
       "id": "us_popular",
@@ -100,7 +100,7 @@
       "file": "data/packs/us_popular.js",
       "count": 219,
       "sizeMb": "8 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.1"
     },
     {
       "id": "jp_full",
@@ -111,7 +111,7 @@
       "file": "data/packs/jp_full.js",
       "count": 374,
       "sizeMb": "13 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.1"
     },
     {
       "id": "fr_popular",
@@ -122,7 +122,7 @@
       "file": "data/packs/fr_popular.js",
       "count": 149,
       "sizeMb": "5 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.1"
     },
     {
       "id": "uk_popular",
@@ -133,7 +133,7 @@
       "file": "data/packs/uk_popular.js",
       "count": 100,
       "sizeMb": "4 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.1"
     },
     {
       "id": "it_popular",
@@ -144,7 +144,7 @@
       "file": "data/packs/it_popular.js",
       "count": 110,
       "sizeMb": "4 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.1"
     },
     {
       "id": "mx_popular",
@@ -155,7 +155,7 @@
       "file": "data/packs/mx_popular.js",
       "count": 72,
       "sizeMb": "3 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.1"
     },
     {
       "id": "kr_popular",
@@ -166,7 +166,7 @@
       "file": "data/packs/kr_popular.js",
       "count": 62,
       "sizeMb": "2 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.1"
     },
     {
       "id": "cn_popular",
@@ -177,7 +177,7 @@
       "file": "data/packs/cn_popular.js",
       "count": 62,
       "sizeMb": "2 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.1"
     },
     {
       "id": "es_popular",
@@ -188,7 +188,7 @@
       "file": "data/packs/es_popular.js",
       "count": 58,
       "sizeMb": "2 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.1"
     },
     {
       "id": "in_popular",
@@ -199,7 +199,7 @@
       "file": "data/packs/in_popular.js",
       "count": 56,
       "sizeMb": "2 MB",
-      "version": "2026.11.29.2"
+      "version": "2026.12.01.1"
     }
   ]
 }

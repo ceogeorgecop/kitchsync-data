@@ -5087,8 +5087,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Unsweetened fresh milk: 2 tbsp",
         "Peeled and deveined fresh shrimp: 5 pieces",
         "Salted butter: 1 tbsp",
-        "Light soy sauce: 0.5 tbsp",
-        "Ground pepper: to taste"
+        "Light soy sauce 0.5 tbsp and ground pepper (to taste)"
       ],
       "steps_en": [
         "Whisk the eggs with fresh milk and light soy sauce until lightly combined.",
@@ -5133,8 +5132,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Soaked glass noodles: 1 small pack",
         "Fresh eggs: 2 pieces",
         "Thai sukiyaki sauce: 4 tbsp",
-        "Sesame oil: 0.5 tsp",
-        "Light soy sauce: 1 tbsp"
+        "Sesame oil 0.5 tsp and light soy sauce 1 tbsp"
       ],
       "steps_en": [
         "Marinate the chicken slices with 1 egg, sesame oil, and light soy sauce for 5 minutes.",
@@ -5227,9 +5225,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Rehydrated crispy squid, sliced: 50 g",
         "Eggs: 2 pieces",
         "Lettuce leaves (for plating): 3 leaves",
-        "Light soy sauce: 1.5 tbsp",
-        "Seasoning sauce: 1 tsp",
-        "Ground pepper: to taste",
+        "Light soy sauce 1.5 tbsp, seasoning sauce 1 tsp, and ground pepper (to taste)",
         "Chopped scallions and mini crispy crullers: 1 tbsp"
       ],
       "steps_en": [
@@ -5274,8 +5270,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Pork collar, cut into bite-sized pieces: 180 g",
         "Coarsely pounded Thai garlic: 2 tbsp",
         "Finely pounded coriander root and black pepper: 1 tsp",
-        "Light soy sauce and oyster sauce: 1 tbsp each",
-        "Sugar: 0.33 tsp",
+        "Light soy sauce 1 tbsp, oyster sauce 1 tbsp, and sugar 1/3 tsp",
         "Crispy-edged fried egg with runny yolk: 1 piece",
         "Hot steamed rice: 1.5 cups",
         "Cilantro and sliced cucumber: for serving"
@@ -5323,9 +5318,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Fresh holy basil leaves: 1 handful",
         "Sliced spur chili, green peppercorns, and julienne fingerroot: 1 tbsp each",
         "Pounded bird's eye chilies and garlic: 1.5 tbsp",
-        "Oyster sauce: 1.5 tbsp",
-        "Fish sauce: 1 tbsp",
-        "Dark soy sauce: 0.5 tsp"
+        "Oyster sauce 1.5 tbsp, fish sauce 1 tbsp, and dark soy sauce 0.5 tsp"
       ],
       "steps_en": [
         "Blanch the instant noodles for about 1 minute until just al dente, drain well, and toss with a touch of oil.",
@@ -5697,11 +5690,8 @@ window.KITCHSYNC_PACK_DATA.th_full = {
       "ingredients_en": [
         "Sliced crispy fried chicken thigh: 150 g",
         "Hot steamed rice: 1.5 cups",
-        "Freshly toasted rice powder: 1.5 tbsp",
-        "Chili flakes: 1 tbsp",
-        "Fish sauce: 1.5 tbsp",
-        "Fresh lime juice: 2 tbsp",
-        "Sugar: 0.5 tsp",
+        "Freshly toasted rice powder 1.5 tbsp and chili flakes 1 tbsp",
+        "Fish sauce 1.5 tbsp, fresh lime juice 2 tbsp, and sugar 0.5 tsp",
         "Sliced shallots, culantro, and mint leaves: to taste"
       ],
       "steps_en": [
@@ -12413,8 +12403,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Coconut cream: 1.5 cups",
         "Granulated sugar: 1/3 cup",
         "Salt: 1 tsp",
-        "Knotted pandan leaves: 2 pieces",
-        "Crispy toasted mung beans: 1 tbsp"
+        "Knotted pandan leaves 2 pieces and crispy toasted mung beans 1 tbsp"
       ],
       "steps_en": [
         "Steam the sticky rice over cheesecloth in boiling water for about 20 minutes until tender and translucent.",
@@ -12456,10 +12445,8 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Half-ripe Nam Wa bananas (greenish-yellow skin): 5 pieces",
         "Fresh coconut milk: 2 cups",
         "Shredded young coconut meat: 1/2 cup",
-        "Coconut palm sugar: 1/3 cup",
-        "Granulated sugar: 2 tbsp",
-        "Salt: 1/2 tsp",
-        "Knotted pandan leaves: 2 pieces"
+        "Coconut palm sugar 1/3 cup and granulated sugar 2 tbsp",
+        "Salt 1/2 tsp and knotted pandan leaves 2 pieces"
       ],
       "steps_en": [
         "Boil the unpeeled bananas for 5 minutes, then peel and slice diagonally into bite-sized pieces.",
@@ -12544,10 +12531,8 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Firm pumpkin chunks: 300 g",
         "Pickling limewater (for soaking): 2 cups",
         "Fresh coconut milk: 2 cups",
-        "Coconut palm sugar: 1/3 cup",
-        "Granulated sugar: 2 tbsp",
-        "Salt: 1/2 tsp",
-        "Pandan leaves: 2 pieces"
+        "Coconut palm sugar 1/3 cup and granulated sugar 2 tbsp",
+        "Salt 1/2 tsp and pandan leaves 2 pieces"
       ],
       "steps_en": [
         "Partially peel the pumpkin, cut into bite-sized pieces, soak in limewater for 20 minutes, then rinse well and drain.",
@@ -12590,8 +12575,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Chicken or duck eggs: 4 pieces",
         "Coconut cream: 1 cup",
         "Coconut palm sugar: 1/2 cup",
-        "Fresh pandan leaves (for whisking): 3 pieces",
-        "Salt: 1/4 tsp"
+        "Fresh pandan leaves 3 pieces (for whisking) and salt 1/4 tsp"
       ],
       "steps_en": [
         "Squeeze and whisk the eggs with palm sugar, salt, and fresh pandan leaves until the sugar dissolves and the mixture is frothy, then strain through cheesecloth.",
@@ -13088,8 +13072,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Young coconut meat and palm seeds: 100 g",
         "Agar-agar powder: 1.5 tbsp",
         "Fresh coconut cream: 1 cup",
-        "Granulated sugar: 1/3 cup",
-        "Salt: 1/2 tsp"
+        "Granulated sugar 1/3 cup and salt 1/2 tsp"
       ],
       "steps_en": [
         "Boil the coconut water with agar powder until dissolved, stir in sugar and young coconut meat, and pour half into molds.",
@@ -13131,9 +13114,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Soaked Thai sticky rice: 250 g",
         "Halved ripe Nam Wa bananas: 4 pieces",
         "Boiled black beans: 50 g",
-        "Fresh coconut cream: 1.5 cups",
-        "Granulated sugar: 1/2 cup",
-        "Salt: 1 tsp",
+        "Fresh coconut cream 1.5 cups, granulated sugar 1/2 cup, and salt 1 tsp",
         "Banana leaves and bamboo strips for wrapping: to taste"
       ],
       "steps_en": [
@@ -13176,9 +13157,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Steamed mashed taro: 150 g",
         "Glutinous rice flour: 150 g",
         "Shredded young coconut meat: 1/2 cup",
-        "Fresh coconut cream: 2 cups",
-        "Coconut palm sugar: 1/3 cup",
-        "Salt: 1/2 tsp",
+        "Fresh coconut cream 2 cups, coconut palm sugar 1/3 cup, and salt 1/2 tsp",
         "Knotted pandan leaves: 2 pieces"
       ],
       "steps_en": [
@@ -13596,8 +13575,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Concentrated pandan juice: 200 ml",
         "Coconut palm sugar: 150 g",
         "Coconut cream (for topping): 150 ml",
-        "Toasted white sesame seeds: 1 tbsp",
-        "Salt: 1/4 tsp"
+        "Toasted white sesame seeds 1 tbsp and salt 1/4 tsp"
       ],
       "steps_en": [
         "Whisk the rice flour, tapioca starch, palm sugar, limewater, and pandan juice until dissolved, then strain.",
@@ -13738,8 +13716,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Water: 450 ml",
         "Coriander root, garlic, and pepper paste (Sam Kler): 1 tbsp",
         "Chopped shallots: 2 tbsp",
-        "Salt: 1/2 tsp",
-        "Vegetable oil: 2 tbsp"
+        "Salt 1/2 tsp and vegetable oil 2 tbsp"
       ],
       "steps_en": [
         "Saute the spice paste and shallots in oil until fragrant, add the mashed mung beans, 50 g sugar, and salt, cook until firm, and roll into filling balls.",
@@ -13880,8 +13857,7 @@ window.KITCHSYNC_PACK_DATA.th_full = {
         "Coconut cream: 250 ml",
         "Granulated sugar: 80 g",
         "Grated white coconut meat: 80 g",
-        "Toasted white sesame seeds: 1 tbsp",
-        "Salt: 1/2 tsp"
+        "Toasted white sesame seeds 1 tbsp and salt 1/2 tsp"
       ],
       "steps_en": [
         "Divide the flours in half and knead one batch with pandan juice and the other with butterfly pea water until smooth.",
