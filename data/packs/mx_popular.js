@@ -1,4 +1,4 @@
-// KitchSync Master Pack: mx_popular (72 recipes)
+// KitchSync Master Pack: mx_popular (100 recipes)
 window.KITCHSYNC_PACK_DATA = window.KITCHSYNC_PACK_DATA || {};
 window.KITCHSYNC_PACK_DATA.mx_popular = {
   "pack_id": "mexican_popular_48",
@@ -8,8 +8,8 @@ window.KITCHSYNC_PACK_DATA.mx_popular = {
     "th": "เม็กซิกัน",
     "en": "Mexican"
   },
-  "version": "2026.11.26.1",
-  "total_recipes": 72,
+  "version": "2026.12.04.2",
+  "total_recipes": 100,
   "recipes": [
     {
       "recipe_id": "mx_pop_001",
@@ -5767,6 +5767,2651 @@ window.KITCHSYNC_PACK_DATA.mx_popular = {
         "Fry in hot oil over medium heat for 45–60 seconds per side until puffed, crisp, and golden.",
         "Drain briefly and toss in cinnamon sugar while still warm, then serve crisp and fragrant."
       ]
+    },
+    {
+      "recipe_id": "mx_pop_068",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "เคซาดิยาเห็ดและผักโขมชีส",
+      "title_en": "Mushroom and Spinach Quesadillas",
+      "name_en": "Mushroom and Spinach Quesadillas",
+      "desc_en": "Crispy golden flour tortillas stuffed with sauteed mushrooms, tender spinach, and melted cheddar cheese.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "เห็ดแชมปิญอง",
+      "mainIngredient_en": "Mushrooms",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "410 kcal",
+      "kcal": 410,
+      "dietaryTags": [
+        "Vegetarian",
+        "Kid-Friendly"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_068.webp",
+      "ingredients": [
+        "แผ่นแป้งตอร์ติยา: 2 pcs",
+        "เห็ดแชมปิญองหั่นบาง: 150 g",
+        "ผักโขมสด: 80 g",
+        "เชดดาร์ชีสขูด: 80 g",
+        "กระเทียมสับ: 10 g"
+      ],
+      "ingredients_en": [
+        "Flour Tortillas: 2 pcs",
+        "Sliced Mushrooms: 150 g",
+        "Fresh Spinach: 80 g",
+        "Shredded Cheddar Cheese: 80 g",
+        "Minced Garlic: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แผ่นแป้งตอร์ติยา",
+          "name_en": "Flour Tortillas",
+          "image": "flour_tortillas.webp",
+          "metric": "2 pcs",
+          "imperial": "2 pcs"
+        },
+        {
+          "name_th": "เห็ดแชมปิญองหั่นบาง",
+          "name_en": "Sliced Mushrooms",
+          "image": "mushrooms.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "ผักโขมสด",
+          "name_en": "Fresh Spinach",
+          "image": "spinach.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "เชดดาร์ชีสขูด",
+          "name_en": "Shredded Cheddar Cheese",
+          "image": "cheddar_cheese.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "กระเทียมสับ",
+          "name_en": "Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "ผัดเห็ดแชมปิญองกับกระเทียมสับในกระทะจนสุกหอม แล้วใส่ผักโขมลงผัดพอสลด ปรุงรสด้วยเกลือและพริกไทย",
+        "วางแผ่นแป้งตอร์ติยาลงบนกระทะไฟอ่อน โรยเชดดาร์ชีส ตักเห็ดผัดผักโขมวางครึ่งแผ่นแล้วพับครึ่ง",
+        "จี่ในกระทะด้านละ 2 นาทีจนแป้งกรอบสีทองและชีสละลายเยิ้ม ตัดแบ่งสามเหลี่ยมพร้อมเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Saute sliced mushrooms with minced garlic until browned, toss in fresh spinach until wilted, and season with salt and pepper.",
+        "Place a flour tortilla in a skillet over low heat, sprinkle with cheddar cheese, spoon the mushroom-spinach filling on one half, and fold over.",
+        "Toast for 2 minutes per side until golden crisp and cheese is melted, then slice into wedges and serve."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "mx_pop_069",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "ทาโก้ไก่ย่างซัลซ่ามะม่วง",
+      "title_en": "Grilled Chicken Tacos with Mango Salsa",
+      "name_en": "Grilled Chicken Tacos with Mango Salsa",
+      "desc_en": "Spiced grilled chicken strips tucked into warm tortillas and topped with sweet and tangy fresh mango salsa.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "อกไก่",
+      "mainIngredient_en": "Chicken Breast",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "440 kcal",
+      "kcal": 440,
+      "dietaryTags": [
+        "High-Protein",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_069.webp",
+      "ingredients": [
+        "อกไก่หั่นชิ้น: 250 g",
+        "แผ่นแป้งตอร์ติยาขนาดเล็ก: 4 pcs",
+        "มะม่วงสุกหั่นเต๋า: 120 g",
+        "หอมแดงสับ: 30 g",
+        "น้ำมะนาวสด: 20 ml",
+        "ผักชีซอย: 15 g"
+      ],
+      "ingredients_en": [
+        "Chicken Breast: 250 g",
+        "Small Tortillas: 4 pcs",
+        "Diced Ripe Mango: 120 g",
+        "Chopped Red Onion: 30 g",
+        "Fresh Lime Juice: 20 ml",
+        "Chopped Cilantro: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "อกไก่หั่นชิ้น",
+          "name_en": "Chicken Breast",
+          "image": "chicken_breast.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "แผ่นแป้งตอร์ติยาขนาดเล็ก",
+          "name_en": "Small Tortillas",
+          "image": "corn_tortillas.webp",
+          "metric": "4 pcs",
+          "imperial": "4 pcs"
+        },
+        {
+          "name_th": "มะม่วงสุกหั่นเต๋า",
+          "name_en": "Diced Ripe Mango",
+          "image": "mango.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "หอมแดงสับ",
+          "name_en": "Chopped Red Onion",
+          "image": "red_onion.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        },
+        {
+          "name_th": "น้ำมะนาวสด",
+          "name_en": "Fresh Lime Juice",
+          "image": "lime_juice.webp",
+          "metric": "20 ml",
+          "imperial": "1.3 tbsp"
+        },
+        {
+          "name_th": "ผักชีซอย",
+          "name_en": "Chopped Cilantro",
+          "image": "cilantro.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "หมักอกไก่กับผงปาปริก้า ยี่หร่าป่น และเกลือเล็กน้อย แล้วนำไปย่างบนกระทะจนสุกหอมและหั่นเป็นชิ้นพอดีคำ",
+        "คลุกเคล้ามะม่วงสุกหั่นเต๋า หอมแดงสับ ผักชีซอย และน้ำมะนาวสดเข้าด้วยกันเป็นซัลซ่ามะม่วง",
+        "อุ่นแผ่นตอร์ติยาบนกระทะให้ร้อน จัดไก่ย่างวางลงไปและตักซัลซ่ามะม่วงราดด้านบนก่อนเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Season chicken breast with paprika, cumin, and salt, grill in a hot skillet until cooked through, and slice into strips.",
+        "Toss diced ripe mango, chopped red onion, cilantro, and fresh lime juice together to make the mango salsa.",
+        "Warm the tortillas briefly in a skillet, fill with grilled chicken, and top generously with mango salsa."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_070",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "ซิงโครนิซาดาแฮมและชีส",
+      "title_en": "Mexican Ham and Cheese Sincronizadas",
+      "name_en": "Mexican Ham and Cheese Sincronizadas",
+      "desc_en": "Toasted double-layer flour tortillas filled with savory sliced ham, melted mozzarella cheese, and fresh avocado.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "แฮมหมู",
+      "mainIngredient_en": "Sliced Ham",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "450 kcal",
+      "kcal": 450,
+      "dietaryTags": [
+        "High-Protein",
+        "Kid-Friendly"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_070.webp",
+      "ingredients": [
+        "แผ่นแป้งตอร์ติยา: 2 pcs",
+        "แฮมหมูแผ่น: 80 g",
+        "มอสซาเรลลาชีสขูด: 70 g",
+        "อะโวคาโดหั่นชิ้น: 60 g",
+        "พริกดองฮาลาปิโญ: 15 g"
+      ],
+      "ingredients_en": [
+        "Flour Tortillas: 2 pcs",
+        "Sliced Ham: 80 g",
+        "Shredded Mozzarella Cheese: 70 g",
+        "Sliced Avocado: 60 g",
+        "Pickled Jalapenos: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แผ่นแป้งตอร์ติยา",
+          "name_en": "Flour Tortillas",
+          "image": "flour_tortillas.webp",
+          "metric": "2 pcs",
+          "imperial": "2 pcs"
+        },
+        {
+          "name_th": "แฮมหมูแผ่น",
+          "name_en": "Sliced Ham",
+          "image": "ham.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "มอสซาเรลลาชีสขูด",
+          "name_en": "Shredded Mozzarella Cheese",
+          "image": "mozzarella_cheese.webp",
+          "metric": "70 g",
+          "imperial": "2.5 oz"
+        },
+        {
+          "name_th": "อะโวคาโดหั่นชิ้น",
+          "name_en": "Sliced Avocado",
+          "image": "avocado.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "พริกดองฮาลาปิโญ",
+          "name_en": "Pickled Jalapenos",
+          "image": "jalapeno.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "วางแผ่นแป้งตอร์ติยาแผ่นแรกลงบนกระทะไฟอ่อน โรยมอสซาเรลลาชีสครึ่งหนึ่ง วางแฮมแผ่นและพริกดองฮาลาปิโญ",
+        "โรยชีสส่วนที่เหลือแล้วประกบด้วยแผ่นแป้งตอร์ติยาอีกแผ่น กดเบาๆ ให้ติดกัน",
+        "ย่างด้านละ 2-3 นาทีจนแป้งกรอบสีเหลืองทองและชีสละลาย หั่นเป็น 4 ชิ้น เสิร์ฟคู่กับอะโวคาโดสด"
+      ],
+      "steps_en": [
+        "Place one flour tortilla in a skillet over low heat, top with half the mozzarella, sliced ham, and pickled jalapenos.",
+        "Sprinkle the remaining cheese over the ham and cover with the second tortilla, pressing gently.",
+        "Toast for 2-3 minutes per side until crisp and melted, slice into quarters, and serve with fresh avocado."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.6"
+    },
+    {
+      "recipe_id": "mx_pop_071",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "ข้าวเขียวสไตล์เม็กซิกัน (อาร์รอซเบร์เด)",
+      "title_en": "Mexican Green Rice (Arroz Verde)",
+      "name_en": "Mexican Green Rice (Arroz Verde)",
+      "desc_en": "Fragrant toasted long-grain rice simmered in a vibrant blended sauce of cilantro, spinach, garlic, and green chili.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "ข้าวหอมมะลิ",
+      "mainIngredient_en": "Long-Grain Rice",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "340 kcal",
+      "kcal": 340,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_071.webp",
+      "ingredients": [
+        "ข้าวสารหอมมะลิ: 200 g",
+        "ผักชีสด: 40 g",
+        "ผักโขมสด: 50 g",
+        "พริกชี้ฟ้าเขียว: 25 g",
+        "กระเทียม: 15 g",
+        "น้ำซุปผัก: 350 ml"
+      ],
+      "ingredients_en": [
+        "Long-Grain Rice: 200 g",
+        "Fresh Cilantro: 40 g",
+        "Fresh Spinach: 50 g",
+        "Green Chili Pepper: 25 g",
+        "Garlic: 15 g",
+        "Vegetable Broth: 350 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ข้าวสารหอมมะลิ",
+          "name_en": "Long-Grain Rice",
+          "image": "jasmine_rice.webp",
+          "metric": "200 g",
+          "imperial": "1 cup"
+        },
+        {
+          "name_th": "ผักชีสด",
+          "name_en": "Fresh Cilantro",
+          "image": "cilantro.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        },
+        {
+          "name_th": "ผักโขมสด",
+          "name_en": "Fresh Spinach",
+          "image": "spinach.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "พริกชี้ฟ้าเขียว",
+          "name_en": "Green Chili Pepper",
+          "image": "green_chili.webp",
+          "metric": "25 g",
+          "imperial": "0.9 oz"
+        },
+        {
+          "name_th": "กระเทียม",
+          "name_en": "Garlic",
+          "image": "garlic.webp",
+          "metric": "15 g",
+          "imperial": "3 cloves"
+        },
+        {
+          "name_th": "น้ำซุปผัก",
+          "name_en": "Vegetable Broth",
+          "image": "vegetable_broth.webp",
+          "metric": "350 ml",
+          "imperial": "1.5 cups"
+        }
+      ],
+      "steps": [
+        "ปั่นผักชี ผักโขม พริกชี้ฟ้าเขียว กระเทียม และน้ำซุปผักเข้าด้วยกันจนเนียนละเอียดเป็นน้ำซอสสีเขียวสด",
+        "ผัดข้าวสารในน้ำมันเล็กน้อยด้วยไฟกลาง 2-3 นาทีจนเมล็ดข้าวเริ่มใสและมีกลิ่นหอม",
+        "เทซอสสีเขียวที่ปั่นไว้ลงไป ปรุงรสด้วยเกลือ ปิดฝาเคี่ยวไฟอ่อน 15 นาทีจนข้าวสุกนุ่มแล้วใช้ส้อมซุยให้ร่วน"
+      ],
+      "steps_en": [
+        "Blend cilantro, spinach, green chili, garlic, and vegetable broth until smooth and bright green.",
+        "Toast the rinsed rice in a little oil over medium heat for 2-3 minutes until lightly fragrant.",
+        "Pour in the green sauce, season with salt, cover, and simmer on low for 15 minutes until tender, then fluff with a fork."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "mx_pop_072",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "ข้าวผัดไก่ซอสเม็กซิกัน (อาร์รอซกอนโปโย)",
+      "title_en": "Mexican Chicken and Rice (Arroz con Pollo)",
+      "name_en": "Mexican Chicken and Rice (Arroz con Pollo)",
+      "desc_en": "Hearty one-pan Mexican spiced chicken thighs simmered with tomato-infused rice, sweet corn, and peas.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "สะโพกไก่",
+      "mainIngredient_en": "Chicken Thighs",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "560 kcal",
+      "kcal": 560,
+      "dietaryTags": [
+        "High-Protein",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_072.webp",
+      "ingredients": [
+        "สะโพกไก่เลาะกระดูก: 300 g",
+        "ข้าวสารหอมมะลิ: 200 g",
+        "ซอสมะเขือเทศบด: 100 g",
+        "ข้าวโพดหวานแกะเม็ด: 60 g",
+        "หอมใหญ่สับ: 60 g",
+        "น้ำซุปไก่: 350 ml"
+      ],
+      "ingredients_en": [
+        "Boneless Chicken Thighs: 300 g",
+        "Long-Grain Rice: 200 g",
+        "Crushed Tomatoes: 100 g",
+        "Sweet Corn Kernels: 60 g",
+        "Diced Onion: 60 g",
+        "Chicken Broth: 350 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "สะโพกไก่เลาะกระดูก",
+          "name_en": "Boneless Chicken Thighs",
+          "image": "chicken_thigh.webp",
+          "metric": "300 g",
+          "imperial": "10.6 oz"
+        },
+        {
+          "name_th": "ข้าวสารหอมมะลิ",
+          "name_en": "Long-Grain Rice",
+          "image": "jasmine_rice.webp",
+          "metric": "200 g",
+          "imperial": "1 cup"
+        },
+        {
+          "name_th": "ซอสมะเขือเทศบด",
+          "name_en": "Crushed Tomatoes",
+          "image": "tomato_sauce.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "ข้าวโพดหวานแกะเม็ด",
+          "name_en": "Sweet Corn Kernels",
+          "image": "sweet_corn.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "หอมใหญ่สับ",
+          "name_en": "Diced Onion",
+          "image": "onion.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "น้ำซุปไก่",
+          "name_en": "Chicken Broth",
+          "image": "chicken_broth.webp",
+          "metric": "350 ml",
+          "imperial": "1.5 cups"
+        }
+      ],
+      "steps": [
+        "หมักสะโพกไก่กับผงยี่หร่า ปาปริก้า และเกลือ แล้วนาบในกระทะจนผิวเหลืองหอม ตักพักไว้",
+        "ผัดหอมใหญ่สับและข้าวสารในกระทะใบเดิม 2 นาที ใส่ซอสมะเขือเทศบดและน้ำซุปไก่คนให้เข้ากัน",
+        "วางชิ้นไก่ลงบนข้าว โรยข้าวโพดหวาน ปิดฝาเคี่ยวไฟอ่อน 20 นาทีจนข้าวและไก่สุกนุ่ม โรยผักชีพร้อมเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Season chicken thighs with cumin, paprika, and salt, sear in a deep skillet until golden, and set aside.",
+        "Saute diced onion and rice in the same pan for 2 minutes, then stir in crushed tomatoes and chicken broth.",
+        "Nestle the chicken back into the rice, scatter sweet corn on top, cover, and simmer on low for 20 minutes until tender."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_073",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "ข้าวหน้ากุ้งกระเทียมมะนาวสไตล์เม็กซิกัน",
+      "title_en": "Mexican Garlic Lime Shrimp Rice Bowl",
+      "name_en": "Mexican Garlic Lime Shrimp Rice Bowl",
+      "desc_en": "Juicy garlic-lime seared shrimp served over fluffy rice with black beans, sweet corn, and creamy avocado slices.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "กุ้งขาว",
+      "mainIngredient_en": "Shrimp",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "480 kcal",
+      "kcal": 480,
+      "dietaryTags": [
+        "High-Protein",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_073.webp",
+      "ingredients": [
+        "กุ้งขาวปอกเปลือก: 220 g",
+        "ข้าวสวยหุงสุก: 200 g",
+        "ถั่วดำต้มสุก: 80 g",
+        "อะโวคาโดหั่นชิ้น: 80 g",
+        "กระเทียมสับ: 15 g",
+        "น้ำมะนาวสด: 25 ml"
+      ],
+      "ingredients_en": [
+        "Peeled Shrimp: 220 g",
+        "Cooked Jasmine Rice: 200 g",
+        "Cooked Black Beans: 80 g",
+        "Sliced Avocado: 80 g",
+        "Minced Garlic: 15 g",
+        "Fresh Lime Juice: 25 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "กุ้งขาวปอกเปลือก",
+          "name_en": "Peeled Shrimp",
+          "image": "shrimp.webp",
+          "metric": "220 g",
+          "imperial": "7.8 oz"
+        },
+        {
+          "name_th": "ข้าวสวยหุงสุก",
+          "name_en": "Cooked Jasmine Rice",
+          "image": "cooked_rice.webp",
+          "metric": "200 g",
+          "imperial": "1 cup"
+        },
+        {
+          "name_th": "ถั่วดำต้มสุก",
+          "name_en": "Cooked Black Beans",
+          "image": "black_beans.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "อะโวคาโดหั่นชิ้น",
+          "name_en": "Sliced Avocado",
+          "image": "avocado.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "กระเทียมสับ",
+          "name_en": "Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "น้ำมะนาวสด",
+          "name_en": "Fresh Lime Juice",
+          "image": "lime_juice.webp",
+          "metric": "25 ml",
+          "imperial": "1.5 tbsp"
+        }
+      ],
+      "steps": [
+        "คลุกกุ้งกับกระเทียมสับ ผงปาปริก้า เกลือ และน้ำมะนาวครึ่งหนึ่ง พักไว้ 5 นาที",
+        "ผัดกุ้งในกระทะไฟแรง 2-3 นาทีจนสุกเด้งสีส้มสวย แล้วบีบน้ำมะนาวที่เหลือลงไป",
+        "ตักข้าวสวยใส่ชาม เรียงถั่วดำต้มสุก อะโวคาโดหั่นชิ้น และกุ้งกระเทียมมะนาวด้านบน โรยผักชีพร้อมเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Toss peeled shrimp with minced garlic, paprika, salt, and half the lime juice for 5 minutes.",
+        "Sear shrimp in a hot skillet for 2-3 minutes until pink and curled, then finish with the remaining lime juice.",
+        "Serve over warm rice topped with black beans, sliced avocado, and fresh cilantro."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_074",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "พาสต้าผัดซอสแดงแห้งสไตล์เม็กซิกัน (ฟิเดโอเซโก)",
+      "title_en": "Mexican Dry Toasted Noodles (Fideo Seco)",
+      "name_en": "Mexican Dry Toasted Noodles (Fideo Seco)",
+      "desc_en": "Toasted thin pasta noodles simmered dry in a smoky tomato-chipotle sauce and topped with avocado and cheese.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "เส้นพาสต้าแองเจิลแฮร์",
+      "mainIngredient_en": "Angel Hair Pasta",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "430 kcal",
+      "kcal": 430,
+      "dietaryTags": [
+        "Vegetarian",
+        "Spicy"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_074.webp",
+      "ingredients": [
+        "เส้นพาสต้าแองเจิลแฮร์หักท่อน: 180 g",
+        "มะเขือเทศสุก: 200 g",
+        "ซอสพริกชิโปตเล: 15 g",
+        "กระเทียม: 10 g",
+        "อะโวคาโดหั่นเต๋า: 60 g",
+        "เฟต้าชีสหรือคอตเทจชีส: 40 g"
+      ],
+      "ingredients_en": [
+        "Broken Angel Hair Pasta: 180 g",
+        "Ripe Tomatoes: 200 g",
+        "Chipotle Sauce: 15 g",
+        "Garlic: 10 g",
+        "Diced Avocado: 60 g",
+        "Crumbled Feta Cheese: 40 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เส้นพาสต้าแองเจิลแฮร์หักท่อน",
+          "name_en": "Broken Angel Hair Pasta",
+          "image": "angel_hair_pasta.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "มะเขือเทศสุก",
+          "name_en": "Ripe Tomatoes",
+          "image": "tomato.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "ซอสพริกชิโปตเล",
+          "name_en": "Chipotle Sauce",
+          "image": "chipotle_sauce.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "กระเทียม",
+          "name_en": "Garlic",
+          "image": "garlic.webp",
+          "metric": "10 g",
+          "imperial": "2 cloves"
+        },
+        {
+          "name_th": "อะโวคาโดหั่นเต๋า",
+          "name_en": "Diced Avocado",
+          "image": "avocado.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "เฟต้าชีสหรือคอตเทจชีส",
+          "name_en": "Crumbled Feta Cheese",
+          "image": "feta_cheese.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        }
+      ],
+      "steps": [
+        "ปั่นมะเขือเทศสุก ซอสพริกชิโปตเล กระเทียม และน้ำเปล่า 200 มล. ให้เนียนละเอียด",
+        "คั่วเส้นพาสต้าหักท่อนในน้ำมันเล็กน้อยด้วยไฟกลางจนสีเหลืองทองหอม",
+        "เทซอสมะเขือเทศปั่นลงไป ปรุงรสด้วยเกลือ ปิดฝาเคี่ยวไฟอ่อน 10 นาทีจนเส้นดูดซอสแห้งกำลังดี โรยชีสและอะโวคาโดก่อนเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Blend ripe tomatoes, chipotle sauce, garlic, and 200 ml water until completely smooth.",
+        "Toast broken angel hair pasta in a little oil over medium heat until golden brown and nutty.",
+        "Pour in the tomato sauce, season with salt, cover, and simmer on low for 10 minutes until absorbed, then top with crumbled cheese and diced avocado."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "mx_pop_075",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "ข้าวผัดโชริโซและถั่วดำสไตล์เม็กซิกัน",
+      "title_en": "Chorizo and Black Bean Mexican Rice",
+      "name_en": "Chorizo and Black Bean Mexican Rice",
+      "desc_en": "Smoky spiced chorizo stir-fried with fluffy rice, hearty black beans, sweet bell peppers, and fresh lime.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "ไส้กรอกโชริโซ",
+      "mainIngredient_en": "Chorizo Sausage",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "580 kcal",
+      "kcal": 580,
+      "dietaryTags": [
+        "High-Protein",
+        "Gluten-Free",
+        "Spicy"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_075.webp",
+      "ingredients": [
+        "ไส้กรอกโชริโซหั่นแว่น: 150 g",
+        "ข้าวสวยหุงสุก: 250 g",
+        "ถั่วดำต้มสุก: 100 g",
+        "พริกหวานแดงหั่นเต๋า: 70 g",
+        "หอมใหญ่สับ: 50 g",
+        "ต้นหอมซอย: 20 g"
+      ],
+      "ingredients_en": [
+        "Sliced Chorizo Sausage: 150 g",
+        "Cooked Rice: 250 g",
+        "Cooked Black Beans: 100 g",
+        "Diced Red Bell Pepper: 70 g",
+        "Diced Onion: 50 g",
+        "Sliced Scallions: 20 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ไส้กรอกโชริโซหั่นแว่น",
+          "name_en": "Sliced Chorizo Sausage",
+          "image": "chorizo.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "ข้าวสวยหุงสุก",
+          "name_en": "Cooked Rice",
+          "image": "cooked_rice.webp",
+          "metric": "250 g",
+          "imperial": "1.2 cups"
+        },
+        {
+          "name_th": "ถั่วดำต้มสุก",
+          "name_en": "Cooked Black Beans",
+          "image": "black_beans.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "พริกหวานแดงหั่นเต๋า",
+          "name_en": "Diced Red Bell Pepper",
+          "image": "red_bell_pepper.webp",
+          "metric": "70 g",
+          "imperial": "2.5 oz"
+        },
+        {
+          "name_th": "หอมใหญ่สับ",
+          "name_en": "Diced Onion",
+          "image": "onion.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "ต้นหอมซอย",
+          "name_en": "Sliced Scallions",
+          "image": "scallions.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        }
+      ],
+      "steps": [
+        "ผัดไส้กรอกโชริโซในกระทะจนน้ำมันเครื่องเทศออกและขอบกรอบเล็กน้อย",
+        "ใส่หอมใหญ่สับและพริกหวานแดงลงผัด 3 นาทีจนหอมนุ่ม ตามด้วยถั่วดำต้มสุก",
+        "ใส่ข้าวสวยลงผัดคลุกเคล้าให้เข้ากับน้ำมันโชริโซ ปรุงรสด้วยเกลือและผงยี่หร่า โรยต้นหอมซอยและบีบมะนาวก่อนเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Saute sliced chorizo in a skillet until lightly crisped and fragrant oil is released.",
+        "Add diced onion and red bell pepper, cook for 3 minutes until tender, then stir in black beans.",
+        "Toss in cooked rice and stir-fry until evenly coated, season with salt and cumin, and top with scallions."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_076",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "เบอร์ริโตหมูย่างและข้าวเม็กซิกัน",
+      "title_en": "Smoky Pork and Rice Burrito",
+      "name_en": "Smoky Pork and Rice Burrito",
+      "desc_en": "Warm flour tortilla tightly rolled around smoky spiced grilled pork, seasoned rice, black beans, and melted cheese.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "สันคอหมู",
+      "mainIngredient_en": "Pork Collar",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "620 kcal",
+      "kcal": 620,
+      "dietaryTags": [
+        "High-Protein"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_076.webp",
+      "ingredients": [
+        "สันคอหมูหั่นชิ้น: 200 g",
+        "แผ่นแป้งตอร์ติยาขนาดใหญ่: 2 pcs",
+        "ข้าวสวยหุงสุก: 150 g",
+        "ถั่วดำต้มสุก: 80 g",
+        "เชดดาร์ชีสขูด: 50 g",
+        "ซัลซ่ามะเขือเทศ: 60 g"
+      ],
+      "ingredients_en": [
+        "Sliced Pork Collar: 200 g",
+        "Large Flour Tortillas: 2 pcs",
+        "Cooked Rice: 150 g",
+        "Cooked Black Beans: 80 g",
+        "Shredded Cheddar Cheese: 50 g",
+        "Tomato Salsa: 60 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "สันคอหมูหั่นชิ้น",
+          "name_en": "Sliced Pork Collar",
+          "image": "pork_collar.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "แผ่นแป้งตอร์ติยาขนาดใหญ่",
+          "name_en": "Large Flour Tortillas",
+          "image": "flour_tortillas.webp",
+          "metric": "2 pcs",
+          "imperial": "2 pcs"
+        },
+        {
+          "name_th": "ข้าวสวยหุงสุก",
+          "name_en": "Cooked Rice",
+          "image": "cooked_rice.webp",
+          "metric": "150 g",
+          "imperial": "0.75 cup"
+        },
+        {
+          "name_th": "ถั่วดำต้มสุก",
+          "name_en": "Cooked Black Beans",
+          "image": "black_beans.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "เชดดาร์ชีสขูด",
+          "name_en": "Shredded Cheddar Cheese",
+          "image": "cheddar_cheese.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "ซัลซ่ามะเขือเทศ",
+          "name_en": "Tomato Salsa",
+          "image": "salsa.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        }
+      ],
+      "steps": [
+        "หมักสันคอหมูกับผงปาปริก้ารมควัน ยี่หร่าป่น กระเทียมสับ และเกลือ แล้วย่างบนกระทะจนสุกหอม",
+        "อุ่นแผ่นแป้งตอร์ติยาให้นิ่ม ตักข้าวสวย ถั่วดำ หมูย่าง เชดดาร์ชีส และซัลซ่ามะเขือเทศวางตรงกลาง",
+        "พับขอบซ้ายขวาแล้วม้วนให้แน่น จากนั้นนำไปจี่บนกระทะอีก 1 นาทีให้ผิวกรอบสีทองแล้วหั่นครึ่งเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Season sliced pork collar with smoked paprika, cumin, garlic, and salt, then sear in a skillet until cooked through.",
+        "Warm the large flour tortillas and layer rice, black beans, smoky pork, cheddar cheese, and salsa down the center.",
+        "Fold in the sides, roll tightly, and toast seam-side down for 1 minute until golden before slicing in half."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_077",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "ฟาฮิต้ากุ้งย่างพริกหวานมะนาว",
+      "title_en": "Sizzling Shrimp Fajitas",
+      "name_en": "Sizzling Shrimp Fajitas",
+      "desc_en": "Zesty spiced shrimp pan-seared with colorful bell peppers and sweet onions, served sizzling with warm tortillas.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "กุ้งขาว",
+      "mainIngredient_en": "Shrimp",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "420 kcal",
+      "kcal": 420,
+      "dietaryTags": [
+        "High-Protein",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_077.webp",
+      "ingredients": [
+        "กุ้งขาวปอกเปลือก: 280 g",
+        "พริกหวานสามสีหั่นเส้น: 180 g",
+        "หอมใหญ่หั่นเสี้ยว: 80 g",
+        "ผงเครื่องเทศฟาฮิต้า: 15 g",
+        "น้ำมะนาวสด: 20 ml",
+        "แผ่นแป้งตอร์ติยา: 4 pcs"
+      ],
+      "ingredients_en": [
+        "Peeled Shrimp: 280 g",
+        "Sliced Bell Peppers: 180 g",
+        "Sliced Onion: 80 g",
+        "Fajita Seasoning: 15 g",
+        "Fresh Lime Juice: 20 ml",
+        "Flour Tortillas: 4 pcs"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "กุ้งขาวปอกเปลือก",
+          "name_en": "Peeled Shrimp",
+          "image": "shrimp.webp",
+          "metric": "280 g",
+          "imperial": "9.9 oz"
+        },
+        {
+          "name_th": "พริกหวานสามสีหั่นเส้น",
+          "name_en": "Sliced Bell Peppers",
+          "image": "bell_peppers.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "หอมใหญ่หั่นเสี้ยว",
+          "name_en": "Sliced Onion",
+          "image": "onion.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ผงเครื่องเทศฟาฮิต้า",
+          "name_en": "Fajita Seasoning",
+          "image": "fajita_seasoning.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "น้ำมะนาวสด",
+          "name_en": "Fresh Lime Juice",
+          "image": "lime_juice.webp",
+          "metric": "20 ml",
+          "imperial": "1.3 tbsp"
+        },
+        {
+          "name_th": "แผ่นแป้งตอร์ติยา",
+          "name_en": "Flour Tortillas",
+          "image": "flour_tortillas.webp",
+          "metric": "4 pcs",
+          "imperial": "4 pcs"
+        }
+      ],
+      "steps": [
+        "คลุกกุ้งขาวกับผงเครื่องเทศฟาฮิต้าครึ่งหนึ่งและน้ำมันมะกอกเล็กน้อย",
+        "ผัดพริกหวานสามสีและหอมใหญ่ในกระทะเหล็กไฟแรง 3-4 นาทีจนขอบเกรียมหอม ปรุงด้วยผงเครื่องเทศส่วนที่เหลือ",
+        "ใส่กุ้งลงผัดเร็วๆ อีก 2 นาทีจนสุกเด้ง บีบน้ำมะนาวสด เสิร์ฟร้อนๆ คู่กับแผ่นแป้งตอร์ติยาอุ่น"
+      ],
+      "steps_en": [
+        "Toss peeled shrimp with half the fajita seasoning and a drizzle of oil.",
+        "Sear sliced bell peppers and onions in a hot skillet for 3-4 minutes until lightly charred, seasoning with the remaining spices.",
+        "Add shrimp and stir-fry for 2 minutes until pink, finish with fresh lime juice, and serve hot with warm tortillas."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_078",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "เนื้อผัดพริกหวานเบคอนอบชีส (อาลัมเบร)",
+      "title_en": "Mexican Alambre (Beef, Bacon and Pepper Stir-Fry)",
+      "name_en": "Mexican Alambre (Beef, Bacon and Pepper Stir-Fry)",
+      "desc_en": "Popular Mexican street-food skillet of seared beef strips, crispy bacon, sweet bell peppers, and onions blanketed in melted cheese.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "เนื้อวัวหั่นชิ้น",
+      "mainIngredient_en": "Beef Sirloin",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "590 kcal",
+      "kcal": 590,
+      "dietaryTags": [
+        "High-Protein",
+        "Low-Carb",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_078.webp",
+      "ingredients": [
+        "เนื้อวัวสันนอกหั่นเต๋า: 250 g",
+        "เบคอนหั่นชิ้น: 80 g",
+        "พริกหวานเขียวและแดง: 140 g",
+        "หอมใหญ่หั่นชิ้น: 80 g",
+        "มอสซาเรลลาชีสขูด: 80 g",
+        "กระเทียมสับ: 10 g"
+      ],
+      "ingredients_en": [
+        "Diced Beef Sirloin: 250 g",
+        "Chopped Bacon: 80 g",
+        "Green and Red Bell Peppers: 140 g",
+        "Chopped Onion: 80 g",
+        "Shredded Mozzarella Cheese: 80 g",
+        "Minced Garlic: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อวัวสันนอกหั่นเต๋า",
+          "name_en": "Diced Beef Sirloin",
+          "image": "beef_sirloin.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "เบคอนหั่นชิ้น",
+          "name_en": "Chopped Bacon",
+          "image": "bacon.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "พริกหวานเขียวและแดง",
+          "name_en": "Green and Red Bell Peppers",
+          "image": "bell_peppers.webp",
+          "metric": "140 g",
+          "imperial": "4.9 oz"
+        },
+        {
+          "name_th": "หอมใหญ่หั่นชิ้น",
+          "name_en": "Chopped Onion",
+          "image": "onion.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "มอสซาเรลลาชีสขูด",
+          "name_en": "Shredded Mozzarella Cheese",
+          "image": "mozzarella_cheese.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "กระเทียมสับ",
+          "name_en": "Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "เจียวเบคอนในกระทะจนกรอบหอม ตักขึ้นพักไว้ เหลือน้ำมันเบคอนไว้เล็กน้อย",
+        "ผัดเนื้อวัวกับกระเทียม เกลือ และพริกไทยด้วยไฟแรงจนสุกกำลังดี แล้วใส่หอมใหญ่และพริกหวานลงผัดต่อ 3 นาที",
+        "ใส่เบคอนกรอบกลับลงไป โรยมอสซาเรลลาชีสทั่วกระทะ ปิดฝาไฟอ่อน 2 นาทีจนชีสเยิ้ม เสิร์ฟร้อนๆ คู่กับตอร์ติยา"
+      ],
+      "steps_en": [
+        "Cook chopped bacon in a skillet until crisp, then transfer to a plate leaving a little bacon fat in the pan.",
+        "Sear diced beef with garlic, salt, and pepper over high heat, then add onion and bell peppers and stir-fry for 3 minutes.",
+        "Return the crispy bacon to the pan, blanket with mozzarella cheese, cover for 2 minutes until melted, and serve hot."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "mx_pop_079",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "ซุปถั่วเลนทิลสไตล์เม็กซิกัน (โซปาเดเลนเตฮัส)",
+      "title_en": "Mexican Lentil Soup (Sopa de Lentejas)",
+      "name_en": "Mexican Lentil Soup (Sopa de Lentejas)",
+      "desc_en": "Comforting homestyle Mexican lentil soup simmered with tomatoes, carrots, cumin, and fresh cilantro.",
+      "category": "ซุป/แกง",
+      "universalCategory": "soups_curries",
+      "mainIngredient": "ถั่วเลนทิลสีน้ำตาล",
+      "mainIngredient_en": "Brown Lentils",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "310 kcal",
+      "kcal": 310,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_079.webp",
+      "ingredients": [
+        "ถั่วเลนทิลสีน้ำตาล: 180 g",
+        "มะเขือเทศหั่นเต๋า: 150 g",
+        "แครอทหั่นเต๋า: 80 g",
+        "หอมใหญ่สับ: 60 g",
+        "น้ำซุปผัก: 900 ml",
+        "ผักชีสด: 20 g"
+      ],
+      "ingredients_en": [
+        "Brown Lentils: 180 g",
+        "Diced Tomatoes: 150 g",
+        "Diced Carrots: 80 g",
+        "Diced Onion: 60 g",
+        "Vegetable Broth: 900 ml",
+        "Fresh Cilantro: 20 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ถั่วเลนทิลสีน้ำตาล",
+          "name_en": "Brown Lentils",
+          "image": "brown_lentils.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "มะเขือเทศหั่นเต๋า",
+          "name_en": "Diced Tomatoes",
+          "image": "tomato.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "แครอทหั่นเต๋า",
+          "name_en": "Diced Carrots",
+          "image": "carrot.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "หอมใหญ่สับ",
+          "name_en": "Diced Onion",
+          "image": "onion.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "น้ำซุปผัก",
+          "name_en": "Vegetable Broth",
+          "image": "vegetable_broth.webp",
+          "metric": "900 ml",
+          "imperial": "3.8 cups"
+        },
+        {
+          "name_th": "ผักชีสด",
+          "name_en": "Fresh Cilantro",
+          "image": "cilantro.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        }
+      ],
+      "steps": [
+        "ผัดหอมใหญ่สับ แครอท และมะเขือเทศหั่นเต๋าในหม้อกับผงยี่หร่าจนนุ่มหอม",
+        "ใส่ถั่วเลนทิลที่ล้างสะอาดแล้วและน้ำซุปผักลงไป ต้มให้เดือดแล้วลดไฟอ่อน",
+        "เคี่ยวต่อ 25 นาทีจนถั่วเลนทิลนุ่มกำลังดี ปรุงรสด้วยเกลือและพริกไทย โรยผักชีสดและบีบมะนาวก่อนเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Saute diced onion, carrots, and tomatoes in a pot with a pinch of cumin until softened.",
+        "Add rinsed brown lentils and vegetable broth, bring to a boil, then reduce heat to low.",
+        "Simmer for 25 minutes until lentils are tender, season with salt and pepper, and garnish with fresh cilantro and lime."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "mx_pop_080",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "เซวิเชปลากะพงมะม่วงสุกสไตล์เม็กซิกัน",
+      "title_en": "Mexican Sea Bass and Mango Ceviche",
+      "name_en": "Mexican Sea Bass and Mango Ceviche",
+      "desc_en": "Fresh diced sea bass cured in bright lime juice and tossed with sweet mango, crisp cucumber, red onion, and cilantro.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "เนื้อปลากะพงสด",
+      "mainIngredient_en": "Fresh Sea Bass",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "260 kcal",
+      "kcal": 260,
+      "dietaryTags": [
+        "High-Protein",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_080.webp",
+      "ingredients": [
+        "เนื้อปลากะพงสดหั่นเต๋า: 250 g",
+        "น้ำมะนาวสด: 100 ml",
+        "มะม่วงสุกหั่นเต๋า: 100 g",
+        "แตงกวาหั่นเต๋า: 80 g",
+        "หอมแดงซอย: 30 g",
+        "ผักชีซอย: 15 g"
+      ],
+      "ingredients_en": [
+        "Diced Fresh Sea Bass: 250 g",
+        "Fresh Lime Juice: 100 ml",
+        "Diced Ripe Mango: 100 g",
+        "Diced Cucumber: 80 g",
+        "Sliced Red Onion: 30 g",
+        "Chopped Cilantro: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อปลากะพงสดหั่นเต๋า",
+          "name_en": "Diced Fresh Sea Bass",
+          "image": "sea_bass.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "น้ำมะนาวสด",
+          "name_en": "Fresh Lime Juice",
+          "image": "lime_juice.webp",
+          "metric": "100 ml",
+          "imperial": "0.4 cup"
+        },
+        {
+          "name_th": "มะม่วงสุกหั่นเต๋า",
+          "name_en": "Diced Ripe Mango",
+          "image": "mango.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "แตงกวาหั่นเต๋า",
+          "name_en": "Diced Cucumber",
+          "image": "cucumber.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "หอมแดงซอย",
+          "name_en": "Sliced Red Onion",
+          "image": "red_onion.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        },
+        {
+          "name_th": "ผักชีซอย",
+          "name_en": "Chopped Cilantro",
+          "image": "cilantro.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "แช่เนื้อปลากะพงสดหั่นเต๋าในน้ำมะนาวสดผสมเกลือเล็กน้อยในตู้เย็น 15-20 นาทีจนเนื้อปลาเปลี่ยนเป็นสีขาวขุ่น",
+        "รินน้ำมะนาวส่วนเกินออกเล็กน้อย ใส่มะม่วงสุก แตงกวา หอมแดงซอย และพริกซอยตามชอบ",
+        "คลุกเคล้าเบาๆ กับผักชีซอย ตักใส่ชามเย็นๆ เสิร์ฟคู่กับแป้งตอร์ติยาชิปส์"
+      ],
+      "steps_en": [
+        "Marinate diced fresh sea bass in fresh lime juice with a pinch of salt in the fridge for 15-20 minutes until opaque.",
+        "Drain excess lime juice slightly, then fold in diced mango, cucumber, red onion, and optional chili.",
+        "Gently toss with chopped cilantro and serve chilled with crispy tortilla chips."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_081",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "สลัดควินัวถั่วดำและอะโวคาโดสไตล์เม็กซิกัน",
+      "title_en": "Mexican Quinoa and Black Bean Salad",
+      "name_en": "Mexican Quinoa and Black Bean Salad",
+      "desc_en": "Protein-packed fluffy quinoa tossed with black beans, sweet corn, cherry tomatoes, avocado, and zesty cumin-lime dressing.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "ควินัว",
+      "mainIngredient_en": "Quinoa",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "350 kcal",
+      "kcal": 350,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_081.webp",
+      "ingredients": [
+        "ควินัวหุงสุก: 180 g",
+        "ถั่วดำต้มสุก: 100 g",
+        "อะโวคาโดหั่นเต๋า: 80 g",
+        "มะเขือเทศราชินีผ่าครึ่ง: 80 g",
+        "ข้าวโพดหวานต้ม: 60 g",
+        "น้ำมะนาวและน้ำมันมะกอก: 30 ml"
+      ],
+      "ingredients_en": [
+        "Cooked Quinoa: 180 g",
+        "Cooked Black Beans: 100 g",
+        "Diced Avocado: 80 g",
+        "Halved Cherry Tomatoes: 80 g",
+        "Sweet Corn: 60 g",
+        "Lime and Olive Oil Dressing: 30 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ควินัวหุงสุก",
+          "name_en": "Cooked Quinoa",
+          "image": "quinoa.webp",
+          "metric": "180 g",
+          "imperial": "1 cup"
+        },
+        {
+          "name_th": "ถั่วดำต้มสุก",
+          "name_en": "Cooked Black Beans",
+          "image": "black_beans.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "อะโวคาโดหั่นเต๋า",
+          "name_en": "Diced Avocado",
+          "image": "avocado.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "มะเขือเทศราชินีผ่าครึ่ง",
+          "name_en": "Halved Cherry Tomatoes",
+          "image": "cherry_tomatoes.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ข้าวโพดหวานต้ม",
+          "name_en": "Sweet Corn",
+          "image": "sweet_corn.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "น้ำมะนาวและน้ำมันมะกอก",
+          "name_en": "Lime and Olive Oil Dressing",
+          "image": "olive_oil.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "ผสมน้ำมะนาว น้ำมันมะกอก ผงยี่หร่าเล็กน้อย และเกลือเข้าด้วยกันเป็นน้ำสลัด",
+        "ใส่ควินัวหุงสุกที่พักเย็นแล้ว ถั่วดำ ข้าวโพดหวาน และมะเขือเทศราชินีลงในชามผสม",
+        "ราดน้ำสลัดคลุกเคล้าให้เข้ากัน แล้วค่อยใส่อะโวคาโดหั่นเต๋าและผักชีซอยคลุกเบาๆ พร้อมเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Whisk together lime juice, olive oil, a pinch of ground cumin, and salt to make the dressing.",
+        "Combine cooled cooked quinoa, black beans, sweet corn, and cherry tomatoes in a large bowl.",
+        "Drizzle with the dressing, toss evenly, then gently fold in diced avocado and cilantro before serving."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_082",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "สลัดมันแกวแตงกวาและส้มโรยพริกเกลือ (เอนซาลาดาเดฮิกามา)",
+      "title_en": "Mexican Jicama, Cucumber and Orange Salad",
+      "name_en": "Mexican Jicama, Cucumber and Orange Salad",
+      "desc_en": "Ultra-refreshing Mexican crunch salad of julienned jicama, crisp cucumber, and juicy orange segments dusted with chili-lime seasoning.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "มันแกว",
+      "mainIngredient_en": "Jicama",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "145 kcal",
+      "kcal": 145,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_082.webp",
+      "ingredients": [
+        "มันแกวปอกเปลือกหั่นแท่ง: 200 g",
+        "แตงกวาญี่ปุ่นหั่นแท่ง: 120 g",
+        "เนื้อส้มสด: 120 g",
+        "น้ำมะนาวสด: 25 ml",
+        "พริกป่นและเกลือ: 5 g",
+        "ใบสะระแหน่สด: 10 g"
+      ],
+      "ingredients_en": [
+        "Julienned Jicama: 200 g",
+        "Sliced Cucumber: 120 g",
+        "Fresh Orange Segments: 120 g",
+        "Fresh Lime Juice: 25 ml",
+        "Chili Powder and Salt: 5 g",
+        "Fresh Mint Leaves: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มันแกวปอกเปลือกหั่นแท่ง",
+          "name_en": "Julienned Jicama",
+          "image": "jicama.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "แตงกวาญี่ปุ่นหั่นแท่ง",
+          "name_en": "Sliced Cucumber",
+          "image": "cucumber.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "เนื้อส้มสด",
+          "name_en": "Fresh Orange Segments",
+          "image": "orange.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "น้ำมะนาวสด",
+          "name_en": "Fresh Lime Juice",
+          "image": "lime_juice.webp",
+          "metric": "25 ml",
+          "imperial": "1.5 tbsp"
+        },
+        {
+          "name_th": "พริกป่นและเกลือ",
+          "name_en": "Chili Powder and Salt",
+          "image": "chili_powder.webp",
+          "metric": "5 g",
+          "imperial": "1 tsp"
+        },
+        {
+          "name_th": "ใบสะระแหน่สด",
+          "name_en": "Fresh Mint Leaves",
+          "image": "mint.webp",
+          "metric": "10 g",
+          "imperial": "0.3 oz"
+        }
+      ],
+      "steps": [
+        "หั่นมันแกวและแตงกวาเป็นแท่งบางๆ แช่เย็นไว้ให้กรอบสดชื่น",
+        "จัดมันแกว แตงกวา และเนื้อส้มสดลงในจานสลัด",
+        "บีบน้ำมะนาวสดให้ทั่ว โรยพริกป่นผสมเกลือเล็กน้อยและใบสะระแหน่สดก่อนเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Slice peeled jicama and cucumber into crisp matchsticks and chill briefly.",
+        "Arrange jicama, cucumber, and fresh orange segments on a chilled platter.",
+        "Drizzle generously with fresh lime juice, dust with chili powder and salt, and garnish with fresh mint."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "mx_pop_083",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "สลัดอะโวคาโดมะเขือเทศและข้าวโพดหวาน",
+      "title_en": "Mexican Avocado, Corn and Tomato Salad",
+      "name_en": "Mexican Avocado, Corn and Tomato Salad",
+      "desc_en": "Bright and vibrant salad of creamy avocado, juicy tomatoes, sweet corn, and red onion in a light cilantro-lime vinaigrette.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "อะโวคาโด",
+      "mainIngredient_en": "Avocado",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "270 kcal",
+      "kcal": 270,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_083.webp",
+      "ingredients": [
+        "อะโวคาโดสุกหั่นเต๋า: 150 g",
+        "มะเขือเทศสุกหั่นเต๋า: 150 g",
+        "ข้าวโพดหวานต้มสุก: 100 g",
+        "หอมแดงซอย: 30 g",
+        "น้ำมะนาวสด: 20 ml",
+        "ผักชีซอย: 15 g"
+      ],
+      "ingredients_en": [
+        "Diced Ripe Avocado: 150 g",
+        "Diced Ripe Tomatoes: 150 g",
+        "Cooked Sweet Corn: 100 g",
+        "Sliced Red Onion: 30 g",
+        "Fresh Lime Juice: 20 ml",
+        "Chopped Cilantro: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "อะโวคาโดสุกหั่นเต๋า",
+          "name_en": "Diced Ripe Avocado",
+          "image": "avocado.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "มะเขือเทศสุกหั่นเต๋า",
+          "name_en": "Diced Ripe Tomatoes",
+          "image": "tomato.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "ข้าวโพดหวานต้มสุก",
+          "name_en": "Cooked Sweet Corn",
+          "image": "sweet_corn.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "หอมแดงซอย",
+          "name_en": "Sliced Red Onion",
+          "image": "red_onion.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        },
+        {
+          "name_th": "น้ำมะนาวสด",
+          "name_en": "Fresh Lime Juice",
+          "image": "lime_juice.webp",
+          "metric": "20 ml",
+          "imperial": "1.3 tbsp"
+        },
+        {
+          "name_th": "ผักชีซอย",
+          "name_en": "Chopped Cilantro",
+          "image": "cilantro.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "ใส่มะเขือเทศหั่นเต๋า ข้าวโพดหวาน และหอมแดงซอยลงในชามสลัด",
+        "ใส่อะโวคาโดสุกหั่นเต๋าและผักชีซอยลงไปอย่างเบามือ",
+        "ราดด้วยน้ำมะนาวสด น้ำมันมะกอก 1 ช้อนชา เกลือ และพริกไทยดำ คลุกเบาๆ ให้เข้ากันพร้อมเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Place diced tomatoes, sweet corn, and sliced red onion in a mixing bowl.",
+        "Gently add diced ripe avocado and chopped fresh cilantro.",
+        "Drizzle with fresh lime juice, a teaspoon of olive oil, salt, and black pepper, then toss lightly and serve."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_084",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "ไข่คนสไตล์เม็กซิกัน (เวโบสอาลาเมฮิกานา)",
+      "title_en": "Mexican Scrambled Eggs (Huevos a la Mexicana)",
+      "name_en": "Mexican Scrambled Eggs (Huevos a la Mexicana)",
+      "desc_en": "Classic Mexican morning scrambled eggs cooked with diced red tomatoes, white onions, and green chilies in the colors of the flag.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "ไข่ไก่",
+      "mainIngredient_en": "Eggs",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "290 kcal",
+      "kcal": 290,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Low-Carb",
+        "High-Protein"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_084.webp",
+      "ingredients": [
+        "ไข่ไก่: 3 pcs",
+        "มะเขือเทศหั่นเต๋า: 80 g",
+        "หอมใหญ่สับ: 40 g",
+        "พริกชี้ฟ้าเขียวซอย: 15 g",
+        "ผักชีซอย: 10 g"
+      ],
+      "ingredients_en": [
+        "Eggs: 3 pcs",
+        "Diced Tomato: 80 g",
+        "Chopped Onion: 40 g",
+        "Sliced Green Chili: 15 g",
+        "Chopped Cilantro: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ไข่ไก่",
+          "name_en": "Eggs",
+          "image": "eggs.webp",
+          "metric": "3 pcs",
+          "imperial": "3 pcs"
+        },
+        {
+          "name_th": "มะเขือเทศหั่นเต๋า",
+          "name_en": "Diced Tomato",
+          "image": "tomato.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "หอมใหญ่สับ",
+          "name_en": "Chopped Onion",
+          "image": "onion.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        },
+        {
+          "name_th": "พริกชี้ฟ้าเขียวซอย",
+          "name_en": "Sliced Green Chili",
+          "image": "green_chili.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        },
+        {
+          "name_th": "ผักชีซอย",
+          "name_en": "Chopped Cilantro",
+          "image": "cilantro.webp",
+          "metric": "10 g",
+          "imperial": "0.3 oz"
+        }
+      ],
+      "steps": [
+        "ผัดหอมใหญ่สับและพริกชี้ฟ้าเขียวซอยในกระทะไฟกลาง 2 นาทีจนหอม จากนั้นใส่มะเขือเทศหั่นเต๋าผัดต่อ 1 นาที",
+        "ตอกไข่ไก่ตีพอแตกปรุงรสด้วยเกลือแล้วเทลงกระทะ",
+        "คนเบาๆ ด้วยไฟอ่อนจนไข่สุกนุ่มชุ่มฉ่ำ โรยผักชีซอย เสิร์ฟคู่กับแป้งตอร์ติยาอุ่นหรือถั่วบด"
+      ],
+      "steps_en": [
+        "Saute chopped onion and sliced green chili in a skillet for 2 minutes, then add diced tomato and cook 1 minute more.",
+        "Whisk the eggs with a pinch of salt and pour into the skillet over the vegetables.",
+        "Gently scramble over low heat until softly set, garnish with cilantro, and serve with warm tortillas."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_085",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "ขนมปังปิ้งถั่วบดอบชีสและซัลซ่า (โมเยเตส)",
+      "title_en": "Mexican Bean and Cheese Molletes",
+      "name_en": "Mexican Bean and Cheese Molletes",
+      "desc_en": "Crispy toasted crusty bread halves spread with creamy refried beans, melted cheese, and fresh tomato salsa.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "ขนมปังฝรั่งเศส",
+      "mainIngredient_en": "Crusty Bread Roll",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "390 kcal",
+      "kcal": 390,
+      "dietaryTags": [
+        "Vegetarian",
+        "Kid-Friendly"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_085.webp",
+      "ingredients": [
+        "ขนมปังบาแก็ตผ่าครึ่ง: 2 pcs",
+        "ถั่วดำบดปรุงรส: 120 g",
+        "เชดดาร์หรือมอสซาเรลลาชีส: 70 g",
+        "มะเขือเทศหั่นเต๋า: 60 g",
+        "เนยจืด: 15 g"
+      ],
+      "ingredients_en": [
+        "Halved Crusty Bread Rolls: 2 pcs",
+        "Refried Black Beans: 120 g",
+        "Shredded Cheese: 70 g",
+        "Diced Tomato: 60 g",
+        "Unsalted Butter: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ขนมปังบาแก็ตผ่าครึ่ง",
+          "name_en": "Halved Crusty Bread Rolls",
+          "image": "baguette.webp",
+          "metric": "2 pcs",
+          "imperial": "2 pcs"
+        },
+        {
+          "name_th": "ถั่วดำบดปรุงรส",
+          "name_en": "Refried Black Beans",
+          "image": "refried_beans.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "เชดดาร์หรือมอสซาเรลลาชีส",
+          "name_en": "Shredded Cheese",
+          "image": "cheddar_cheese.webp",
+          "metric": "70 g",
+          "imperial": "2.5 oz"
+        },
+        {
+          "name_th": "มะเขือเทศหั่นเต๋า",
+          "name_en": "Diced Tomato",
+          "image": "tomato.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "เนยจืด",
+          "name_en": "Unsalted Butter",
+          "image": "butter.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "ผ่าครึ่งขนมปังตามยาว ทาเนยจืดบางๆ แล้วนำไปอบหรือปิ้งให้ผิวกรอบเล็กน้อย",
+        "ทาถั่วดำบดปรุงรสให้ทั่วหน้าขนมปัง จากนั้นโรยชีสขูดให้พูน",
+        "นำเข้าเตาอบหรือหม้อทอดไร้น้ำมัน 4-5 นาทีจนชีสละลายเดือด ตักมะเขือเทศหั่นเต๋าผสมหอมแดงและผักชีโรยด้านบนก่อนเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Split the crusty bread rolls lengthwise, lightly butter them, and toast until crisp.",
+        "Spread warm refried beans evenly over each half and top generously with shredded cheese.",
+        "Bake or air-fry for 4-5 minutes until bubbly and golden, then top with fresh diced tomato salsa and serve."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "mx_pop_086",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "ไข่คนโชริโซสไตล์เม็กซิกัน (เวโบสกอนโชริโซ)",
+      "title_en": "Mexican Chorizo and Eggs (Huevos con Chorizo)",
+      "name_en": "Mexican Chorizo and Eggs (Huevos con Chorizo)",
+      "desc_en": "Savory spiced Mexican chorizo pan-fried and folded into fluffy scrambled eggs, served hot with warm corn tortillas.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "ไข่ไก่และโชริโซ",
+      "mainIngredient_en": "Eggs and Chorizo",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "440 kcal",
+      "kcal": 440,
+      "dietaryTags": [
+        "High-Protein",
+        "Gluten-Free",
+        "Low-Carb",
+        "Spicy"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_086.webp",
+      "ingredients": [
+        "ไข่ไก่: 3 pcs",
+        "ไส้กรอกโชริโซสับหยาบ: 100 g",
+        "หอมใหญ่สับ: 30 g",
+        "อะโวคาโดหั่นชิ้น: 50 g",
+        "ผักชีซอย: 10 g"
+      ],
+      "ingredients_en": [
+        "Eggs: 3 pcs",
+        "Crumbled Chorizo Sausage: 100 g",
+        "Chopped Onion: 30 g",
+        "Sliced Avocado: 50 g",
+        "Chopped Cilantro: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ไข่ไก่",
+          "name_en": "Eggs",
+          "image": "eggs.webp",
+          "metric": "3 pcs",
+          "imperial": "3 pcs"
+        },
+        {
+          "name_th": "ไส้กรอกโชริโซสับหยาบ",
+          "name_en": "Crumbled Chorizo Sausage",
+          "image": "chorizo.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "หอมใหญ่สับ",
+          "name_en": "Chopped Onion",
+          "image": "onion.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        },
+        {
+          "name_th": "อะโวคาโดหั่นชิ้น",
+          "name_en": "Sliced Avocado",
+          "image": "avocado.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "ผักชีซอย",
+          "name_en": "Chopped Cilantro",
+          "image": "cilantro.webp",
+          "metric": "10 g",
+          "imperial": "0.3 oz"
+        }
+      ],
+      "steps": [
+        "ผัดไส้กรอกโชริโซสับหยาบกับหอมใหญ่ในกระทะไฟกลาง 4-5 นาทีจนสุกหอม",
+        "ตีไข่ไก่ให้เข้ากันแล้วเทลงในกระทะ ลดเป็นไฟอ่อนแล้วคนเบาๆ ให้ไข่เคลือบเครื่องเทศโชริโซจนสุกนุ่ม",
+        "ตักใส่จาน โรยผักชีซอยและเคียงด้วยอะโวคาโดหั่นชิ้น เสิร์ฟร้อนๆ คู่กับแผ่นตอร์ติยา"
+      ],
+      "steps_en": [
+        "Cook crumbled chorizo and chopped onion in a skillet over medium heat for 4-5 minutes until browned.",
+        "Pour in beaten eggs, lower the heat, and gently stir until softly scrambled and coated in spiced chorizo oil.",
+        "Garnish with fresh cilantro and sliced avocado, and serve immediately with warm tortillas."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_087",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "เกซอฟุนดิโด (ชีสเยิ้มอบไส้กรอกโชริโซ)",
+      "title_en": "Queso Fundido with Chorizo",
+      "name_en": "Queso Fundido with Chorizo",
+      "desc_en": "Bubbling skillet of melted stretchy cheese topped with crispy spiced chorizo and served warm with crunchy tortilla chips.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "มอสซาเรลลาชีส",
+      "mainIngredient_en": "Mozzarella Cheese",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "520 kcal",
+      "kcal": 520,
+      "dietaryTags": [
+        "Gluten-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_087.webp",
+      "ingredients": [
+        "มอสซาเรลลาและเชดดาร์ชีสขูด: 180 g",
+        "ไส้กรอกโชริโซสับหยาบ: 100 g",
+        "หอมใหญ่สับ: 30 g",
+        "พริกฮาลาปิโญซอย: 15 g",
+        "แผ่นแป้งตอร์ติยาชิปส์: 80 g"
+      ],
+      "ingredients_en": [
+        "Shredded Mozzarella and Cheddar: 180 g",
+        "Crumbled Chorizo: 100 g",
+        "Chopped Onion: 30 g",
+        "Sliced Jalapeno: 15 g",
+        "Tortilla Chips: 80 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มอสซาเรลลาและเชดดาร์ชีสขูด",
+          "name_en": "Shredded Mozzarella and Cheddar",
+          "image": "mozzarella_cheese.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "ไส้กรอกโชริโซสับหยาบ",
+          "name_en": "Crumbled Chorizo",
+          "image": "chorizo.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "หอมใหญ่สับ",
+          "name_en": "Chopped Onion",
+          "image": "onion.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        },
+        {
+          "name_th": "พริกฮาลาปิโญซอย",
+          "name_en": "Sliced Jalapeno",
+          "image": "jalapeno.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        },
+        {
+          "name_th": "แผ่นแป้งตอร์ติยาชิปส์",
+          "name_en": "Tortilla Chips",
+          "image": "tortilla_chips.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        }
+      ],
+      "steps": [
+        "ผัดไส้กรอกโชริโซกับหอมใหญ่สับในกระทะเหล็กขนาดเล็กจนสุกกรอบ ตักออกครึ่งหนึ่งไว้โรยหน้า",
+        "โรยชีสขูดทั้งหมดลงในกระทะ ปิดฝาใช้ไฟอ่อนหรือนำเข้าอบ 5 นาทีจนชีสละลายเดือดเยิ้ม",
+        "โรยโชริโซที่พักไว้และพริกฮาลาปิโญซอย เสิร์ฟร้อนๆ ทันทีคู่กับตอร์ติยาชิปส์กรอบ"
+      ],
+      "steps_en": [
+        "Brown crumbled chorizo and chopped onion in a small cast-iron skillet, reserving half for garnish.",
+        "Pile the shredded cheeses into the skillet and bake or cover on low heat for 5 minutes until bubbling and gooey.",
+        "Top with the reserved crispy chorizo and sliced jalapenos, and serve immediately with warm tortilla chips."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "mx_pop_088",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "เอ็มปานาดาไก่เครื่องเทศทอดกรอบ",
+      "title_en": "Crispy Mexican Chicken Empanadas",
+      "name_en": "Crispy Mexican Chicken Empanadas",
+      "desc_en": "Golden flaky pastry turnovers stuffed with smoky spiced shredded chicken and melted cheese, served with fresh salsa.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "อกไก่ฉีก",
+      "mainIngredient_en": "Shredded Chicken",
+      "time": "30 นาที",
+      "time_en": "30 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "460 kcal",
+      "kcal": 460,
+      "dietaryTags": [
+        "High-Protein",
+        "Kid-Friendly"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_088.webp",
+      "ingredients": [
+        "แผ่นแป้งพายหรือแป้งเกี๊ยวแผ่นใหญ่: 6 pcs",
+        "อกไก่ต้มฉีกฝอย: 180 g",
+        "ซอสมะเขือเทศเข้มข้น: 40 g",
+        "เชดดาร์ชีสขูด: 50 g",
+        "หอมใหญ่สับ: 40 g"
+      ],
+      "ingredients_en": [
+        "Pastry Dough Rounds: 6 pcs",
+        "Shredded Cooked Chicken: 180 g",
+        "Tomato Sauce: 40 g",
+        "Shredded Cheddar Cheese: 50 g",
+        "Chopped Onion: 40 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แผ่นแป้งพายหรือแป้งเกี๊ยวแผ่นใหญ่",
+          "name_en": "Pastry Dough Rounds",
+          "image": "pastry_dough.webp",
+          "metric": "6 pcs",
+          "imperial": "6 pcs"
+        },
+        {
+          "name_th": "อกไก่ต้มฉีกฝอย",
+          "name_en": "Shredded Cooked Chicken",
+          "image": "shredded_chicken.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "ซอสมะเขือเทศเข้มข้น",
+          "name_en": "Tomato Sauce",
+          "image": "tomato_sauce.webp",
+          "metric": "40 g",
+          "imperial": "2.5 tbsp"
+        },
+        {
+          "name_th": "เชดดาร์ชีสขูด",
+          "name_en": "Shredded Cheddar Cheese",
+          "image": "cheddar_cheese.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "หอมใหญ่สับ",
+          "name_en": "Chopped Onion",
+          "image": "onion.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        }
+      ],
+      "steps": [
+        "ผัดหอมใหญ่สับ อกไก่ฉีก ซอสมะเขือเทศ ผงยี่หร่า และปาปริก้าให้เข้ากัน พักให้คลายร้อนแล้วคลุกเชดดาร์ชีส",
+        "ตักไส้ไก่วางกลางแผ่นแป้ง พับครึ่งเป็นรูปพระจันทร์เสี้ยวแล้วใช้ส้อมกดริมขอบให้ปิดสนิท",
+        "ทอดในน้ำมันร้อนไฟกลางด้านละ 2-3 นาทีจนเหลืองกรอบ พักสะเด็ดน้ำมันแล้วเสิร์ฟคู่กับซัลซ่า"
+      ],
+      "steps_en": [
+        "Saute onion, shredded chicken, tomato sauce, cumin, and paprika until well combined, cool slightly, and mix in cheddar cheese.",
+        "Spoon filling onto pastry rounds, fold into half-moons, and crimp the edges tightly with a fork.",
+        "Fry in medium-hot oil for 2-3 minutes per side until golden and crisp, drain, and serve with fresh salsa."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_089",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "พริกฮาลาปิโญยัดไส้ครีมชีสพันเบคอน",
+      "title_en": "Bacon-Wrapped Jalapeno Poppers",
+      "name_en": "Bacon-Wrapped Jalapeno Poppers",
+      "desc_en": "Roasted green chili halves stuffed with tangy garlic cream cheese and cheddar, wrapped in smoky crispy bacon.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "พริกฮาลาปิโญ",
+      "mainIngredient_en": "Jalapeno Peppers",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "380 kcal",
+      "kcal": 380,
+      "dietaryTags": [
+        "Low-Carb",
+        "Gluten-Free",
+        "Spicy"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_089.webp",
+      "ingredients": [
+        "พริกฮาลาปิโญหรือพริกชี้ฟ้าเขียว: 6 pcs",
+        "ครีมชีส: 100 g",
+        "เชดดาร์ชีสขูด: 50 g",
+        "เบคอนสไลซ์: 6 pcs",
+        "ผงกระเทียม: 5 g"
+      ],
+      "ingredients_en": [
+        "Jalapeno or Green Chili Peppers: 6 pcs",
+        "Cream Cheese: 100 g",
+        "Shredded Cheddar Cheese: 50 g",
+        "Bacon Strips: 6 pcs",
+        "Garlic Powder: 5 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "พริกฮาลาปิโญหรือพริกชี้ฟ้าเขียว",
+          "name_en": "Jalapeno or Green Chili Peppers",
+          "image": "jalapeno.webp",
+          "metric": "6 pcs",
+          "imperial": "6 pcs"
+        },
+        {
+          "name_th": "ครีมชีส",
+          "name_en": "Cream Cheese",
+          "image": "cream_cheese.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "เชดดาร์ชีสขูด",
+          "name_en": "Shredded Cheddar Cheese",
+          "image": "cheddar_cheese.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "เบคอนสไลซ์",
+          "name_en": "Bacon Strips",
+          "image": "bacon.webp",
+          "metric": "6 pcs",
+          "imperial": "6 strips"
+        },
+        {
+          "name_th": "ผงกระเทียม",
+          "name_en": "Garlic Powder",
+          "image": "garlic_powder.webp",
+          "metric": "5 g",
+          "imperial": "1 tsp"
+        }
+      ],
+      "steps": [
+        "ผ่าครึ่งพริกตามยาวและคว้านเมล็ดออกให้หมดเพื่อลดความเผ็ด",
+        "ผสมครีมชีส เชดดาร์ชีส และผงกระเทียมให้เนียนเข้ากัน แล้วตักยัดไส้ลงในพริกแต่ละชิ้น",
+        "พันรอบพริกด้วยเบคอนสไลซ์ครึ่งแผ่น นำเข้าอบหรือหม้อทอดไร้น้ำมันที่ 190 องศาเซลเซียส 15-18 นาทีจนเบคอนกรอบสวย"
+      ],
+      "steps_en": [
+        "Halve the peppers lengthwise and scoop out the seeds and membranes.",
+        "Mix softened cream cheese, shredded cheddar, and garlic powder together, then spoon into each pepper half.",
+        "Wrap each stuffed pepper with half a strip of bacon and bake or air-fry at 190°C for 15-18 minutes until bacon is crisp."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "mx_pop_090",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "น้ำแตงโมปั่นมะนาวสไตล์เม็กซิกัน (อากัวเดซันเดีย)",
+      "title_en": "Mexican Watermelon Agua Fresca (Agua de Sandia)",
+      "name_en": "Mexican Watermelon Agua Fresca (Agua de Sandia)",
+      "desc_en": "Light and cooling Mexican street drink made by blending fresh sweet watermelon with chilled water, lime juice, and mint.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "แตงโมสด",
+      "mainIngredient_en": "Fresh Watermelon",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "110 kcal",
+      "kcal": 110,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Kid-Friendly"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_090.webp",
+      "ingredients": [
+        "เนื้อแตงโมหั่นเต๋า: 400 g",
+        "น้ำเย็นจัด: 250 ml",
+        "น้ำมะนาวสด: 25 ml",
+        "น้ำตาลทรายหรือน้ำผึ้ง: 15 g",
+        "ใบสะระแหน่สด: 10 g"
+      ],
+      "ingredients_en": [
+        "Cubed Fresh Watermelon: 400 g",
+        "Chilled Water: 250 ml",
+        "Fresh Lime Juice: 25 ml",
+        "Sugar or Honey: 15 g",
+        "Fresh Mint Leaves: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อแตงโมหั่นเต๋า",
+          "name_en": "Cubed Fresh Watermelon",
+          "image": "watermelon.webp",
+          "metric": "400 g",
+          "imperial": "14.1 oz"
+        },
+        {
+          "name_th": "น้ำเย็นจัด",
+          "name_en": "Chilled Water",
+          "image": "water.webp",
+          "metric": "250 ml",
+          "imperial": "1 cup"
+        },
+        {
+          "name_th": "น้ำมะนาวสด",
+          "name_en": "Fresh Lime Juice",
+          "image": "lime_juice.webp",
+          "metric": "25 ml",
+          "imperial": "1.5 tbsp"
+        },
+        {
+          "name_th": "น้ำตาลทรายหรือน้ำผึ้ง",
+          "name_en": "Sugar or Honey",
+          "image": "sugar.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "ใบสะระแหน่สด",
+          "name_en": "Fresh Mint Leaves",
+          "image": "mint.webp",
+          "metric": "10 g",
+          "imperial": "0.3 oz"
+        }
+      ],
+      "steps": [
+        "ปั่นเนื้อแตงโม น้ำเย็นจัด น้ำมะนาวสด และน้ำตาลทรายให้ละเอียดเข้ากัน",
+        "กรองผ่านกระชอนตาถี่เพื่อให้น้ำแตงโมเนียนใสสดชื่น",
+        "รินใส่แก้วที่มีน้ำแข็ง ตกแต่งด้วยใบสะระแหน่สดและมะนาวฝานบางพร้อมดื่ม"
+      ],
+      "steps_en": [
+        "Blend cubed watermelon, chilled water, fresh lime juice, and sugar until completely smooth.",
+        "Strain through a fine-mesh sieve for a crisp, light texture.",
+        "Pour over ice and garnish with fresh mint leaves and a lime wheel."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_091",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "ช็อกโกแลตร้อนอบเชยสไตล์เม็กซิกัน",
+      "title_en": "Mexican Spiced Hot Chocolate",
+      "name_en": "Mexican Spiced Hot Chocolate",
+      "desc_en": "Velvety frothy hot chocolate infused with warm cinnamon, rich dark cocoa, vanilla, and a subtle hint of chili.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "ดาร์กช็อกโกแลต",
+      "mainIngredient_en": "Dark Chocolate",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "280 kcal",
+      "kcal": 280,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_091.webp",
+      "ingredients": [
+        "นมสดรสจืด: 350 ml",
+        "ดาร์กช็อกโกแลตสับ: 60 g",
+        "ผงโกโก้: 10 g",
+        "ผงอบเชย: 3 g",
+        "น้ำตาลทรายแดง: 15 g"
+      ],
+      "ingredients_en": [
+        "Whole Milk: 350 ml",
+        "Chopped Dark Chocolate: 60 g",
+        "Cocoa Powder: 10 g",
+        "Ground Cinnamon: 3 g",
+        "Brown Sugar: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "นมสดรสจืด",
+          "name_en": "Whole Milk",
+          "image": "milk.webp",
+          "metric": "350 ml",
+          "imperial": "1.5 cups"
+        },
+        {
+          "name_th": "ดาร์กช็อกโกแลตสับ",
+          "name_en": "Chopped Dark Chocolate",
+          "image": "dark_chocolate.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "ผงโกโก้",
+          "name_en": "Cocoa Powder",
+          "image": "cocoa_powder.webp",
+          "metric": "10 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "ผงอบเชย",
+          "name_en": "Ground Cinnamon",
+          "image": "cinnamon.webp",
+          "metric": "3 g",
+          "imperial": "0.5 tsp"
+        },
+        {
+          "name_th": "น้ำตาลทรายแดง",
+          "name_en": "Brown Sugar",
+          "image": "brown_sugar.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "อุ่นนมสดในหม้อไฟกลางจนเริ่มมีไอร้อนระอุ แต่อย่าให้เดือดพล่าน",
+        "ใส่ดาร์กช็อกโกแลต ผงโกโก้ น้ำตาลทรายแดง ผงอบเชย และพริกป่นปลายช้อนเล็กน้อย",
+        "ใช้ตะกร้อมือตีเร็วๆ จนช็อกโกแลตละลายเนียนและเกิดฟองนุ่มด้านบน รินใส่แก้วเสิร์ฟร้อนๆ"
+      ],
+      "steps_en": [
+        "Warm the milk in a saucepan over medium heat until steaming but not boiling.",
+        "Whisk in chopped dark chocolate, cocoa powder, brown sugar, ground cinnamon, and a tiny pinch of chili powder.",
+        "Whisk briskly until smooth and frothy on top, then pour into mugs and serve hot."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "mx_pop_092",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "กาแฟต้มอบเชยและน้ำตาลอ้อยสไตล์เม็กซิกัน (กาเฟเดโอยา)",
+      "title_en": "Mexican Spiced Clay-Pot Coffee (Cafe de Olla)",
+      "name_en": "Mexican Spiced Clay-Pot Coffee (Cafe de Olla)",
+      "desc_en": "Traditional aromatic Mexican coffee gently simmered with a whole cinnamon stick, dark brown sugar, and a hint of orange peel.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "ผงกาแฟคั่วบด",
+      "mainIngredient_en": "Ground Coffee",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "85 kcal",
+      "kcal": 85,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_092.webp",
+      "ingredients": [
+        "ผงกาแฟคั่วบดหยาบ: 25 g",
+        "น้ำเปล่า: 500 ml",
+        "น้ำตาลอ้อยหรือน้ำตาลทรายแดง: 30 g",
+        "อบเชยแท่ง: 1 pcs",
+        "ผิวส้มสด: 5 g"
+      ],
+      "ingredients_en": [
+        "Coarse Ground Coffee: 25 g",
+        "Water: 500 ml",
+        "Dark Brown Sugar: 30 g",
+        "Cinnamon Stick: 1 pcs",
+        "Fresh Orange Peel: 5 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ผงกาแฟคั่วบดหยาบ",
+          "name_en": "Coarse Ground Coffee",
+          "image": "ground_coffee.webp",
+          "metric": "25 g",
+          "imperial": "4 tbsp"
+        },
+        {
+          "name_th": "น้ำเปล่า",
+          "name_en": "Water",
+          "image": "water.webp",
+          "metric": "500 ml",
+          "imperial": "2 cups"
+        },
+        {
+          "name_th": "น้ำตาลอ้อยหรือน้ำตาลทรายแดง",
+          "name_en": "Dark Brown Sugar",
+          "image": "brown_sugar.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "อบเชยแท่ง",
+          "name_en": "Cinnamon Stick",
+          "image": "cinnamon_stick.webp",
+          "metric": "1 pcs",
+          "imperial": "1 stick"
+        },
+        {
+          "name_th": "ผิวส้มสด",
+          "name_en": "Fresh Orange Peel",
+          "image": "orange_peel.webp",
+          "metric": "5 g",
+          "imperial": "1 strip"
+        }
+      ],
+      "steps": [
+        "ต้มน้ำเปล่า อบเชยแท่ง ผิวส้ม และน้ำตาลทรายแดงในหม้อไฟกลาง 5 นาทีจนกลิ่นหอมและน้ำตาลละลายหมด",
+        "ปิดไฟ ใส่ผงกาแฟคั่วบดลงไปคนเบาๆ แล้วปิดฝาแช่ไว้ 5 นาที",
+        "กรองผ่านกระชอนตาถี่หรือผ้าขาวบาง รินใส่แก้วดินเผาหรือแก้วเซรามิกเสิร์ฟร้อนๆ"
+      ],
+      "steps_en": [
+        "Simmer water, cinnamon stick, orange peel, and dark brown sugar in a pot for 5 minutes until fragrant and dissolved.",
+        "Remove from heat, stir in coarse ground coffee, cover, and steep for 5 minutes.",
+        "Strain through a fine-mesh sieve into mugs and serve hot."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "mx_pop_093",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "มังโกนาดา (มะม่วงปั่นซอสพริกมะนาวสไตล์เม็กซิกัน)",
+      "title_en": "Mexican Mangonada (Spicy Mango Smoothie)",
+      "name_en": "Mexican Mangonada (Spicy Mango Smoothie)",
+      "desc_en": "Sweet, tangy, and mildly spicy frozen mango smoothie swirled with tamarind chili sauce and dusted with chili-lime salt.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "มะม่วงสุกแช่แข็ง",
+      "mainIngredient_en": "Frozen Mango",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "220 kcal",
+      "kcal": 220,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Spicy"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_093.webp",
+      "ingredients": [
+        "มะม่วงสุกแช่แข็ง: 250 g",
+        "น้ำมะม่วงหรือน้ำเปล่าเย็น: 120 ml",
+        "น้ำมะนาวสด: 20 ml",
+        "ซอสมะขามเปียกปรุงรสเปรี้ยวหวาน: 30 ml",
+        "พริกป่นผสมเกลือและผงมะนาว: 5 g"
+      ],
+      "ingredients_en": [
+        "Frozen Ripe Mango: 250 g",
+        "Mango Juice or Cold Water: 120 ml",
+        "Fresh Lime Juice: 20 ml",
+        "Sweet and Tangy Tamarind Sauce: 30 ml",
+        "Chili-Lime Seasoning: 5 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มะม่วงสุกแช่แข็ง",
+          "name_en": "Frozen Ripe Mango",
+          "image": "mango.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "น้ำมะม่วงหรือน้ำเปล่าเย็น",
+          "name_en": "Mango Juice or Cold Water",
+          "image": "mango_juice.webp",
+          "metric": "120 ml",
+          "imperial": "0.5 cup"
+        },
+        {
+          "name_th": "น้ำมะนาวสด",
+          "name_en": "Fresh Lime Juice",
+          "image": "lime_juice.webp",
+          "metric": "20 ml",
+          "imperial": "1.3 tbsp"
+        },
+        {
+          "name_th": "ซอสมะขามเปียกปรุงรสเปรี้ยวหวาน",
+          "name_en": "Sweet and Tangy Tamarind Sauce",
+          "image": "tamarind_sauce.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "พริกป่นผสมเกลือและผงมะนาว",
+          "name_en": "Chili-Lime Seasoning",
+          "image": "chili_powder.webp",
+          "metric": "5 g",
+          "imperial": "1 tsp"
+        }
+      ],
+      "steps": [
+        "ปั่นมะม่วงสุกแช่แข็ง น้ำมะม่วง และน้ำมะนาวสดจนเนียนข้นเป็นเกล็ดหิมะ",
+        "ราดซอสมะขามเปรี้ยวหวานและโรยพริกเกลือที่ก้นแก้วและขอบด้านในของแก้ว",
+        "เทมะม่วงปั่นลงไปสลับชั้นกับซอสมะขาม ท็อปด้วยมะม่วงหั่นเต๋าและโรยพริกเกลือด้านบนพร้อมเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Blend frozen mango, mango juice, and fresh lime juice until thick and slushy.",
+        "Swirl sweet-tangy tamarind sauce and a pinch of chili-lime seasoning along the inside of a chilled glass.",
+        "Layer the mango smoothie with extra tamarind sauce, top with diced mango and chili-lime seasoning, and serve immediately."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "mx_pop_094",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "น้ำแตงกวาและมะนาวเย็นสไตล์เม็กซิกัน (อากัวเดเปปิโน)",
+      "title_en": "Mexican Cucumber Lime Agua Fresca (Agua de Pepino)",
+      "name_en": "Mexican Cucumber Lime Agua Fresca (Agua de Pepino)",
+      "desc_en": "Crisp, ultra-refreshing chilled Mexican beverage of blended cucumber, zesty lime juice, and fresh mint leaves.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "แตงกวา",
+      "mainIngredient_en": "Cucumber",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "75 kcal",
+      "kcal": 75,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_094.webp",
+      "ingredients": [
+        "แตงกวาญี่ปุ่นหั่นชิ้น: 250 g",
+        "น้ำเย็นจัด: 400 ml",
+        "น้ำมะนาวสด: 40 ml",
+        "น้ำตาลทรายหรือน้ำผึ้ง: 20 g",
+        "ใบสะระแหน่สด: 10 g"
+      ],
+      "ingredients_en": [
+        "Sliced Cucumber: 250 g",
+        "Chilled Water: 400 ml",
+        "Fresh Lime Juice: 40 ml",
+        "Sugar or Honey: 20 g",
+        "Fresh Mint Leaves: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แตงกวาญี่ปุ่นหั่นชิ้น",
+          "name_en": "Sliced Cucumber",
+          "image": "cucumber.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "น้ำเย็นจัด",
+          "name_en": "Chilled Water",
+          "image": "water.webp",
+          "metric": "400 ml",
+          "imperial": "1.7 cups"
+        },
+        {
+          "name_th": "น้ำมะนาวสด",
+          "name_en": "Fresh Lime Juice",
+          "image": "lime_juice.webp",
+          "metric": "40 ml",
+          "imperial": "2.5 tbsp"
+        },
+        {
+          "name_th": "น้ำตาลทรายหรือน้ำผึ้ง",
+          "name_en": "Sugar or Honey",
+          "image": "sugar.webp",
+          "metric": "20 g",
+          "imperial": "1.3 tbsp"
+        },
+        {
+          "name_th": "ใบสะระแหน่สด",
+          "name_en": "Fresh Mint Leaves",
+          "image": "mint.webp",
+          "metric": "10 g",
+          "imperial": "0.3 oz"
+        }
+      ],
+      "steps": [
+        "ปั่นแตงกวา น้ำเย็นจัด น้ำมะนาวสด น้ำตาลทราย และใบสะระแหน่ให้ละเอียดเข้ากัน",
+        "กรองผ่านกระชอนตาถี่เพื่อแยกกากออก จะได้น้ำสีเขียวใสหอมสดชื่น",
+        "รินใส่แก้วน้ำแข็ง ตกแต่งด้วยแตงกวาฝานบางและใบสะระแหน่พร้อมดื่ม"
+      ],
+      "steps_en": [
+        "Blend cucumber, chilled water, fresh lime juice, sugar, and mint leaves until smooth.",
+        "Strain through a fine-mesh sieve into a pitcher for a crisp, bright green drink.",
+        "Serve over plenty of ice garnished with thin cucumber rounds and mint."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "mx_pop_095",
+      "packId": "mx_popular",
+      "country": "MX",
+      "cuisine_th": "เม็กซิกัน",
+      "cuisine_en": "Mexican",
+      "title": "กล้วยหอมทอดคาราเมลนมข้นสไตล์เม็กซิกัน (ปลาตาโนสฟริโตส)",
+      "title_en": "Mexican Sweet Fried Plantains (Platanos Fritos)",
+      "name_en": "Mexican Sweet Fried Plantains (Platanos Fritos)",
+      "desc_en": "Golden caramelized pan-fried ripe bananas drizzled with sweet condensed milk and dusted with warm cinnamon.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "กล้วยหอมสุก",
+      "mainIngredient_en": "Ripe Bananas",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "320 kcal",
+      "kcal": 320,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Kid-Friendly"
+      ],
+      "image": "images/packs/mx_popular/mx_pop_095.webp",
+      "ingredients": [
+        "กล้วยหอมสุกหรือกล้วยหักมุก: 2 pcs",
+        "เนยจืด: 20 g",
+        "นมข้นหวาน: 30 ml",
+        "ผงอบเชย: 3 g",
+        "น้ำตาลทรายแดง: 10 g"
+      ],
+      "ingredients_en": [
+        "Ripe Bananas or Plantains: 2 pcs",
+        "Unsalted Butter: 20 g",
+        "Sweetened Condensed Milk: 30 ml",
+        "Ground Cinnamon: 3 g",
+        "Brown Sugar: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "กล้วยหอมสุกหรือกล้วยหักมุก",
+          "name_en": "Ripe Bananas or Plantains",
+          "image": "banana.webp",
+          "metric": "2 pcs",
+          "imperial": "2 pcs"
+        },
+        {
+          "name_th": "เนยจืด",
+          "name_en": "Unsalted Butter",
+          "image": "butter.webp",
+          "metric": "20 g",
+          "imperial": "1.5 tbsp"
+        },
+        {
+          "name_th": "นมข้นหวาน",
+          "name_en": "Sweetened Condensed Milk",
+          "image": "condensed_milk.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "ผงอบเชย",
+          "name_en": "Ground Cinnamon",
+          "image": "cinnamon.webp",
+          "metric": "3 g",
+          "imperial": "0.5 tsp"
+        },
+        {
+          "name_th": "น้ำตาลทรายแดง",
+          "name_en": "Brown Sugar",
+          "image": "brown_sugar.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "ปอกเปลือกกล้วยและหั่นเฉียงเป็นชิ้นหนาประมาณ 1.5 เซนติเมตร",
+        "ตั้งกระทะไฟกลางใส่เนยจืดและน้ำตาลทรายแดง วางกล้วยลงทอดด้านละ 2-3 นาทีจนผิวเป็นคาราเมลสีทองหอม",
+        "จัดใส่จาน ราดนมข้นหวานให้ทั่วแล้วโรยผงอบเชยหอมๆ เสิร์ฟอุ่นๆ"
+      ],
+      "steps_en": [
+        "Peel the ripe bananas or plantains and slice diagonally into thick pieces.",
+        "Melt butter with brown sugar in a skillet over medium heat and pan-fry slices for 2-3 minutes per side until caramelized and golden.",
+        "Transfer to a plate, drizzle generously with sweetened condensed milk, dust with ground cinnamon, and serve warm."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
     }
   ]
 };

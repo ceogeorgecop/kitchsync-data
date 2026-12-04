@@ -1,4 +1,4 @@
-// KitchSync Master Pack: es_popular (58 recipes)
+// KitchSync Master Pack: es_popular (100 recipes)
 window.KITCHSYNC_PACK_DATA = window.KITCHSYNC_PACK_DATA || {};
 window.KITCHSYNC_PACK_DATA.es_popular = {
   "pack_id": "spanish_popular_48",
@@ -8,8 +8,8 @@ window.KITCHSYNC_PACK_DATA.es_popular = {
     "th": "สเปน",
     "en": "Spanish"
   },
-  "version": "2026.11.26.1",
-  "total_recipes": 58,
+  "version": "2026.12.04.2",
+  "total_recipes": 100,
   "recipes": [
     {
       "recipe_id": "es_pop_001",
@@ -4779,6 +4779,3805 @@ window.KITCHSYNC_PACK_DATA.es_popular = {
         "Discard the cinnamon stick and lemon peel, then stir in the sugar and a dab of unsalted butter until smooth and dissolved.",
         "Spoon into terracotta ramekins, let cool, dust lightly with sugar, and caramelize the top with a kitchen torch until crisp and golden."
       ]
+    },
+    {
+      "recipe_id": "es_pop_058",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "หอยตลับผัดซอสไวน์ขาวกระเทียมสไตล์สเปน (อัลเมฮาสอาลามาริเนรา)",
+      "title_en": "Almejas a la Marinera (Clams in Garlic Wine Sauce)",
+      "name_en": "Almejas a la Marinera (Clams in Garlic Wine Sauce)",
+      "desc_en": "Tender clams simmered in a fragrant Spanish garlic, smoked paprika, and white wine marinera sauce.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "หอยตลับสด",
+      "mainIngredient_en": "Fresh Clams",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "240 kcal",
+      "kcal": 240,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein",
+        "Low-Carb"
+      ],
+      "image": "images/packs/es_popular/es_pop_058.webp",
+      "ingredients": [
+        "หอยตลับสด: 400 g",
+        "กระเทียมสับ: 20 g",
+        "หอมใหญ่สับ: 60 g",
+        "ไวน์ขาวหรือน้ำซุปปลา: 100 ml",
+        "น้ำมันมะกอกบริสุทธิ์: 30 ml",
+        "ผงปาปริก้ารมควัน: 5 g"
+      ],
+      "ingredients_en": [
+        "Fresh Clams: 400 g",
+        "Minced Garlic: 20 g",
+        "Chopped Onion: 60 g",
+        "White Wine or Fish Stock: 100 ml",
+        "Extra Virgin Olive Oil: 30 ml",
+        "Smoked Paprika: 5 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "หอยตลับสด",
+          "name_en": "Fresh Clams",
+          "image": "clams.webp",
+          "metric": "400 g",
+          "imperial": "14 oz"
+        },
+        {
+          "name_th": "กระเทียมสับ",
+          "name_en": "Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "20 g",
+          "imperial": "4 cloves"
+        },
+        {
+          "name_th": "หอมใหญ่สับ",
+          "name_en": "Chopped Onion",
+          "image": "onion.webp",
+          "metric": "60 g",
+          "imperial": "2 oz"
+        },
+        {
+          "name_th": "ไวน์ขาวหรือน้ำซุปปลา",
+          "name_en": "White Wine or Fish Stock",
+          "image": "white_wine.webp",
+          "metric": "100 ml",
+          "imperial": "0.4 cup"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "ผงปาปริก้ารมควัน",
+          "name_en": "Smoked Paprika",
+          "image": "paprika.webp",
+          "metric": "5 g",
+          "imperial": "1 tsp"
+        }
+      ],
+      "steps": [
+        "ล้างหอยตลับในน้ำเกลือให้สะอาดและพักให้สะเด็ดน้ำ",
+        "ตั้งกระทะใส่น้ำมันมะกอก ผัดหอมใหญ่และกระเทียมไฟกลางจนหอม ตามด้วยผงปาปริก้ารมควัน",
+        "เทไวน์ขาวหรือน้ำซุปปลาลงไป พอเดือดใส่หอยตลับ ปิดฝาอบ 4-5 นาทีจนหอยอ้าปากทุกตัว",
+        "โรยใบพาร์สลีย์สับและเสิร์ฟร้อนๆ คู่ขนมปังกรอบสำหรับจิ้มซอส"
+      ],
+      "steps_en": [
+        "Rinse fresh clams thoroughly in salted water and drain well.",
+        "Heat olive oil in a skillet, sauté onion and garlic over medium heat until fragrant, then stir in smoked paprika.",
+        "Pour in white wine or fish stock, bring to a boil, add clams, and cover for 4-5 minutes until all shells open.",
+        "Garnish with chopped parsley and serve hot with crusty bread to soak up the sauce."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_059",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "หอยแมลงภู่นึ่งไวน์ขาวและเลมอน (เมฮีโยเนสอัลวาปอร์)",
+      "title_en": "Mejillones al Vapor (Spanish Steamed Mussels)",
+      "name_en": "Mejillones al Vapor (Spanish Steamed Mussels)",
+      "desc_en": "Fresh mussels steamed Spanish-style with white wine, garlic, bay leaf, and bright lemon juice.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "หอยแมลงภู่สด",
+      "mainIngredient_en": "Fresh Mussels",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "220 kcal",
+      "kcal": 220,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein",
+        "Low-Carb"
+      ],
+      "image": "images/packs/es_popular/es_pop_059.webp",
+      "ingredients": [
+        "หอยแมลงภู่สด: 500 g",
+        "ไวน์ขาวหรือน้ำซุปผัก: 120 ml",
+        "กระเทียมบุบ: 15 g",
+        "ใบกระวานแห้ง: 2 ใบ",
+        "เลมอนหั่นซีก: 1 ลูก"
+      ],
+      "ingredients_en": [
+        "Fresh Mussels: 500 g",
+        "White Wine or Vegetable Stock: 120 ml",
+        "Crushed Garlic: 15 g",
+        "Dried Bay Leaves: 2 pcs",
+        "Lemon Wedges: 1 pc"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "หอยแมลงภู่สด",
+          "name_en": "Fresh Mussels",
+          "image": "mussels.webp",
+          "metric": "500 g",
+          "imperial": "1.1 lb"
+        },
+        {
+          "name_th": "ไวน์ขาวหรือน้ำซุปผัก",
+          "name_en": "White Wine or Vegetable Stock",
+          "image": "white_wine.webp",
+          "metric": "120 ml",
+          "imperial": "0.5 cup"
+        },
+        {
+          "name_th": "กระเทียมบุบ",
+          "name_en": "Crushed Garlic",
+          "image": "garlic.webp",
+          "metric": "15 g",
+          "imperial": "3 cloves"
+        },
+        {
+          "name_th": "ใบกระวานแห้ง",
+          "name_en": "Dried Bay Leaves",
+          "image": "bay_leaf.webp",
+          "metric": "2 ใบ",
+          "imperial": "2 leaves"
+        },
+        {
+          "name_th": "เลมอนหั่นซีก",
+          "name_en": "Lemon Wedges",
+          "image": "lemon.webp",
+          "metric": "1 ลูก",
+          "imperial": "1 pc"
+        }
+      ],
+      "steps": [
+        "ขัดเปลือกหอยแมลงภู่และดึงหนวดหอยออกให้สะอาด",
+        "ใส่ไวน์ขาว กระเทียมบุบ และใบกระวานลงในหม้อ ตั้งไฟแรงจนเดือด",
+        "ใส่หอยแมลงภู่ลงไป ปิดฝาอบ 4-5 นาที เขย่าหม้อเบาๆ จนหอยสุกอ้าปาก",
+        "ตักใส่ชาม บีบน้ำเลมอนสดและเสิร์ฟทันทีพร้อมน้ำซุปหอยหอมๆ"
+      ],
+      "steps_en": [
+        "Scrub the mussels thoroughly and remove the beards.",
+        "Combine white wine, crushed garlic, and bay leaves in a large pot and bring to a boil over high heat.",
+        "Add the mussels, cover tightly, and steam for 4-5 minutes, shaking the pot gently until shells open.",
+        "Transfer to a serving bowl, squeeze fresh lemon juice over the top, and serve immediately with the broth."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_060",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ไข่เจียวสเปนซูกินีและหอมใหญ่ (ตอร์ติยาเดอกาลาบาซิน)",
+      "title_en": "Tortilla de Calabacín (Spanish Zucchini Omelette)",
+      "name_en": "Tortilla de Calabacín (Spanish Zucchini Omelette)",
+      "desc_en": "A light and fluffy Spanish-style thick omelette loaded with tender pan-cooked zucchini and sweet onions.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "ไข่ไก่และซูกินี",
+      "mainIngredient_en": "Eggs and Zucchini",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "310 kcal",
+      "kcal": 310,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_060.webp",
+      "ingredients": [
+        "ไข่ไก่: 4 ฟอง",
+        "ซูกินีหั่นแว่นบาง: 200 g",
+        "หอมใหญ่ซอย: 80 g",
+        "น้ำมันมะกอกบริสุทธิ์: 45 ml",
+        "เกลือทะเล: 3 g"
+      ],
+      "ingredients_en": [
+        "Eggs: 4 pcs",
+        "Thinly Sliced Zucchini: 200 g",
+        "Sliced Onion: 80 g",
+        "Extra Virgin Olive Oil: 45 ml",
+        "Sea Salt: 3 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ไข่ไก่",
+          "name_en": "Eggs",
+          "image": "egg.webp",
+          "metric": "4 ฟอง",
+          "imperial": "4 pcs"
+        },
+        {
+          "name_th": "ซูกินีหั่นแว่นบาง",
+          "name_en": "Thinly Sliced Zucchini",
+          "image": "zucchini.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "หอมใหญ่ซอย",
+          "name_en": "Sliced Onion",
+          "image": "onion.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "เกลือทะเล",
+          "name_en": "Sea Salt",
+          "image": "salt.webp",
+          "metric": "3 g",
+          "imperial": "0.5 tsp"
+        }
+      ],
+      "steps": [
+        "ตั้งกระทะใส่น้ำมันมะกอก ผัดหอมใหญ่และซูกินีไฟกลางค่อนอ่อนประมาณ 8 นาทีจนนุ่มสุก",
+        "ตอกไข่ไก่ใส่ชาม ตีกับเกลือทะเลให้เข้ากัน แล้วตักซูกินีและหอมใหญ่ลงไปคลุก",
+        "เทส่วนผสมลงกระทะใบเดิมไฟอ่อน ทอดจนขอบเซ็ตตัวแล้วใช้จานช่วยพลิกกลับด้านทอดอีก 3 นาที",
+        "ตักใส่จานหั่นเป็นชิ้นสามเหลี่ยม เสิร์ฟอุ่นๆ หรืออุณหภูมิห้อง"
+      ],
+      "steps_en": [
+        "Heat olive oil in a nonstick skillet and cook sliced onion and zucchini over medium-low heat for 8 minutes until tender.",
+        "Beat eggs with sea salt in a bowl, then fold in the cooked zucchini and onion.",
+        "Pour mixture back into the skillet over low heat, cook until set on the bottom, flip using a plate, and cook 3 more minutes.",
+        "Slide onto a plate, cut into wedges, and serve warm or at room temperature."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.6"
+    },
+    {
+      "recipe_id": "es_pop_061",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "มันฝรั่งผัดน้ำมันมะกอกพริกหวานและหอมใหญ่ (ปาตาตัสอาโลโปเบร)",
+      "title_en": "Patatas a lo Pobre (Spanish Pan-Fried Potatoes & Peppers)",
+      "name_en": "Patatas a lo Pobre (Spanish Pan-Fried Potatoes & Peppers)",
+      "desc_en": "Classic Andalusian slow-fried sliced potatoes with sweet bell peppers, onions, and fragrant garlic in olive oil.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "มันฝรั่ง",
+      "mainIngredient_en": "Potatoes",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "320 kcal",
+      "kcal": 320,
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_061.webp",
+      "ingredients": [
+        "มันฝรั่งหั่นแว่นบาง: 350 g",
+        "พริกหวานเขียวหั่นเส้น: 100 g",
+        "หอมใหญ่ซอย: 80 g",
+        "กระเทียมบุบ: 15 g",
+        "น้ำมันมะกอกบริสุทธิ์: 60 ml"
+      ],
+      "ingredients_en": [
+        "Thinly Sliced Potatoes: 350 g",
+        "Sliced Green Bell Pepper: 100 g",
+        "Sliced Onion: 80 g",
+        "Crushed Garlic: 15 g",
+        "Extra Virgin Olive Oil: 60 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มันฝรั่งหั่นแว่นบาง",
+          "name_en": "Thinly Sliced Potatoes",
+          "image": "potato.webp",
+          "metric": "350 g",
+          "imperial": "12 oz"
+        },
+        {
+          "name_th": "พริกหวานเขียวหั่นเส้น",
+          "name_en": "Sliced Green Bell Pepper",
+          "image": "bell_pepper.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "หอมใหญ่ซอย",
+          "name_en": "Sliced Onion",
+          "image": "onion.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "กระเทียมบุบ",
+          "name_en": "Crushed Garlic",
+          "image": "garlic.webp",
+          "metric": "15 g",
+          "imperial": "3 cloves"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "60 ml",
+          "imperial": "4 tbsp"
+        }
+      ],
+      "steps": [
+        "ตั้งน้ำมันมะกอกไฟกลาง ใส่มันฝรั่ง พริกหวานเขียว หอมใหญ่ และกระเทียมลงไปผัดคลุกเคล้า",
+        "ลดไฟอ่อน ปิดฝาเคี่ยวประมาณ 12-15 นาที คนเป็นระยะจนมันฝรั่งนุ่มและขอบเริ่มเหลืองทอง",
+        "ปรุงรสด้วยเกลือและพริกไทยดำ ตักสะเด็ดน้ำมันส่วนเกินแล้วเสิร์ฟร้อนๆ"
+      ],
+      "steps_en": [
+        "Heat olive oil over medium heat and toss in sliced potatoes, green bell pepper, onion, and garlic.",
+        "Lower the heat, cover, and cook gently for 12-15 minutes, stirring occasionally until potatoes are tender and golden at the edges.",
+        "Season with salt and black pepper, drain excess oil, and serve hot."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_062",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ผัดถั่วแขกกับแฮมและกระเทียมสไตล์สเปน (ฮูเดียสเบร์เดสกอนฮามอน)",
+      "title_en": "Judías Verdes con Jamón (Spanish Green Beans with Ham)",
+      "name_en": "Judías Verdes con Jamón (Spanish Green Beans with Ham)",
+      "desc_en": "Crisp-tender green beans sautéed with savory cured ham, garlic, and a hint of smoked paprika.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "ถั่วแขกและแฮม",
+      "mainIngredient_en": "Green Beans and Ham",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "210 kcal",
+      "kcal": 210,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/es_popular/es_pop_062.webp",
+      "ingredients": [
+        "ถั่วแขกตัดท่อน: 250 g",
+        "แฮมรมควันหั่นเต๋า: 80 g",
+        "กระเทียมสไลซ์: 15 g",
+        "น้ำมันมะกอกบริสุทธิ์: 30 ml",
+        "ผงปาปริก้าหวาน: 3 g"
+      ],
+      "ingredients_en": [
+        "Trimmed Green Beans: 250 g",
+        "Diced Cured Ham: 80 g",
+        "Sliced Garlic: 15 g",
+        "Extra Virgin Olive Oil: 30 ml",
+        "Sweet Paprika: 3 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ถั่วแขกตัดท่อน",
+          "name_en": "Trimmed Green Beans",
+          "image": "green_beans.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "แฮมรมควันหั่นเต๋า",
+          "name_en": "Diced Cured Ham",
+          "image": "ham.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "กระเทียมสไลซ์",
+          "name_en": "Sliced Garlic",
+          "image": "garlic.webp",
+          "metric": "15 g",
+          "imperial": "3 cloves"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "ผงปาปริก้าหวาน",
+          "name_en": "Sweet Paprika",
+          "image": "paprika.webp",
+          "metric": "3 g",
+          "imperial": "0.5 tsp"
+        }
+      ],
+      "steps": [
+        "ลวกถั่วแขกในน้ำเดือดใส่เกลือเล็กน้อยประมาณ 4 นาทีแล้วตักขึ้นสะเด็ดน้ำ",
+        "ตั้งกระทะใส่น้ำมันมะกอก เจียวกระเทียมสไลซ์และแฮมจนหอมกรอบเล็กน้อย",
+        "ใส่ถั่วแขกและผงปาปริก้าลงผัดคลุกเคล้าเร็วๆ 2 นาที ปรุงรสด้วยพริกไทยดำแล้วเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Blanch trimmed green beans in lightly salted boiling water for 4 minutes, then drain well.",
+        "Heat olive oil in a skillet and sauté sliced garlic and diced ham until fragrant and lightly crisped.",
+        "Toss in the green beans and paprika, stir-fry for 2 minutes, season with black pepper, and serve."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.6"
+    },
+    {
+      "recipe_id": "es_pop_063",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ไส้กรอกโชริโซผัดไซเดอร์แอปเปิล (โชริโซอาลาซิดรา)",
+      "title_en": "Chorizo a la Sidra (Spanish Chorizo in Apple Cider)",
+      "name_en": "Chorizo a la Sidra (Spanish Chorizo in Apple Cider)",
+      "desc_en": "Savory Spanish chorizo sausages simmered in tangy apple cider until glazed and deeply flavorful.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "ไส้กรอกโชริโซ",
+      "mainIngredient_en": "Spanish Chorizo",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "380 kcal",
+      "kcal": 380,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_063.webp",
+      "ingredients": [
+        "ไส้กรอกโชริโซหั่นแว่นหนา: 250 g",
+        "น้ำแอปเปิลไซเดอร์: 200 ml",
+        "กระเทียมบุบ: 10 g",
+        "ใบกระวานแห้ง: 1 ใบ",
+        "ขนมปังบาแก็ตสำหรับเสิร์ฟ: 60 g"
+      ],
+      "ingredients_en": [
+        "Thick-Sliced Spanish Chorizo: 250 g",
+        "Apple Cider: 200 ml",
+        "Crushed Garlic: 10 g",
+        "Dried Bay Leaf: 1 pc",
+        "Crusty Baguette for Serving: 60 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ไส้กรอกโชริโซหั่นแว่นหนา",
+          "name_en": "Thick-Sliced Spanish Chorizo",
+          "image": "chorizo.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "น้ำแอปเปิลไซเดอร์",
+          "name_en": "Apple Cider",
+          "image": "apple_juice.webp",
+          "metric": "200 ml",
+          "imperial": "0.8 cup"
+        },
+        {
+          "name_th": "กระเทียมบุบ",
+          "name_en": "Crushed Garlic",
+          "image": "garlic.webp",
+          "metric": "10 g",
+          "imperial": "2 cloves"
+        },
+        {
+          "name_th": "ใบกระวานแห้ง",
+          "name_en": "Dried Bay Leaf",
+          "image": "bay_leaf.webp",
+          "metric": "1 ใบ",
+          "imperial": "1 leaf"
+        },
+        {
+          "name_th": "ขนมปังบาแก็ตสำหรับเสิร์ฟ",
+          "name_en": "Crusty Baguette for Serving",
+          "image": "baguette.webp",
+          "metric": "60 g",
+          "imperial": "2 oz"
+        }
+      ],
+      "steps": [
+        "นำไส้กรอกโชริโซลงจี่ในกระทะไฟกลางจนมีน้ำมันหอมออกมาและผิวเกรียมเล็กน้อย",
+        "ใส่กระเทียมบุบ ใบกระวาน และเทน้ำแอปเปิลไซเดอร์ลงไป",
+        "เคี่ยวไฟกลางประมาณ 8-10 นาทีจนซอสไซเดอร์งวดข้นเคลือบชิ้นไส้กรอก แล้วเสิร์ฟพร้อมขนมปังบาแก็ต"
+      ],
+      "steps_en": [
+        "Sear sliced chorizo in a skillet over medium heat until its paprika oil releases and edges brown slightly.",
+        "Add crushed garlic, bay leaf, and pour in the apple cider.",
+        "Simmer over medium heat for 8-10 minutes until the cider reduces into a glossy glaze, then serve with baguette."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_064",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ข้าวผัดสเปนผักรวมและถั่วขาว (ปาเอย่าเดอเบร์ดูรัส)",
+      "title_en": "Paella de Verduras (Spanish Vegetable Paella)",
+      "name_en": "Paella de Verduras (Spanish Vegetable Paella)",
+      "desc_en": "A vibrant saffron-infused Spanish vegetable paella packed with bell peppers, green beans, zucchini, and tomatoes.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "ข้าวเมล็ดสั้นและผักรวม",
+      "mainIngredient_en": "Short-Grain Rice and Mixed Vegetables",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "390 kcal",
+      "kcal": 390,
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_064.webp",
+      "ingredients": [
+        "ข้าวเมล็ดสั้นหรือข้าวญี่ปุ่น: 220 g",
+        "พริกหวานแดงหั่นเส้น: 80 g",
+        "ถั่วแขกและซูกินีหั่นชิ้น: 150 g",
+        "มะเขือเทศขูดละเอียด: 100 g",
+        "น้ำซุปผักผสมหญ้าฝรั่นหรือขมิ้น: 550 ml",
+        "ผงปาปริก้ารมควัน: 5 g"
+      ],
+      "ingredients_en": [
+        "Short-Grain Rice: 220 g",
+        "Sliced Red Bell Pepper: 80 g",
+        "Green Beans and Zucchini: 150 g",
+        "Grated Tomato: 100 g",
+        "Vegetable Stock with Saffron: 550 ml",
+        "Smoked Paprika: 5 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ข้าวเมล็ดสั้นหรือข้าวญี่ปุ่น",
+          "name_en": "Short-Grain Rice",
+          "image": "rice.webp",
+          "metric": "220 g",
+          "imperial": "1.1 cups"
+        },
+        {
+          "name_th": "พริกหวานแดงหั่นเส้น",
+          "name_en": "Sliced Red Bell Pepper",
+          "image": "bell_pepper.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ถั่วแขกและซูกินีหั่นชิ้น",
+          "name_en": "Green Beans and Zucchini",
+          "image": "zucchini.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "มะเขือเทศขูดละเอียด",
+          "name_en": "Grated Tomato",
+          "image": "tomato.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "น้ำซุปผักผสมหญ้าฝรั่นหรือขมิ้น",
+          "name_en": "Vegetable Stock with Saffron",
+          "image": "vegetable_stock.webp",
+          "metric": "550 ml",
+          "imperial": "2.3 cups"
+        },
+        {
+          "name_th": "ผงปาปริก้ารมควัน",
+          "name_en": "Smoked Paprika",
+          "image": "paprika.webp",
+          "metric": "5 g",
+          "imperial": "1 tsp"
+        }
+      ],
+      "steps": [
+        "ผัดพริกหวาน ถั่วแขก และซูกินีในกระทะก้นกว้างด้วยน้ำมันมะกอกจนสุกหอม",
+        "ใส่มะเขือเทศขูดและผงปาปริก้ารมควัน ผัดจนซอสข้นแล้วเทข้าวเมล็ดสั้นลงคลุกให้เคลือบซอส",
+        "เติมน้ำซุปผักผสมหญ้าฝรั่น เกลี่ยข้าวให้เสมอกัน เคี่ยวไฟกลาง 18 นาทีโดยไม่ต้องคนจนน้ำงวดและก้นกระทะเกรียมกรอบ",
+        "ปิดไฟพักไว้ 5 นาที เสิร์ฟพร้อมเลมอนหั่นซีก"
+      ],
+      "steps_en": [
+        "Sauté red bell pepper, green beans, and zucchini in a wide pan with olive oil until lightly browned.",
+        "Stir in grated tomato and smoked paprika until thickened, then add short-grain rice and coat evenly.",
+        "Pour in saffron-infused vegetable stock, spread rice evenly, and simmer untouched for 18 minutes until absorbed with a crisp crust.",
+        "Rest off heat for 5 minutes and serve with fresh lemon wedges."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_065",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ข้าวผัดสเปนสไตล์บาเลนเซียไก่และถั่วแขก (ปาเอย่าบาเลนเซียนา)",
+      "title_en": "Paella Valenciana (Traditional Chicken & Bean Paella)",
+      "name_en": "Paella Valenciana (Traditional Chicken & Bean Paella)",
+      "desc_en": "Authentic Valencian paella cooked with browned chicken pieces, green beans, white beans, and aromatic rosemary.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "น่องไก่และข้าวเมล็ดสั้น",
+      "mainIngredient_en": "Chicken and Short-Grain Rice",
+      "time": "40 นาที",
+      "time_en": "40 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "520 kcal",
+      "kcal": 520,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_065.webp",
+      "ingredients": [
+        "เนื้อสะโพกไก่หั่นชิ้น: 300 g",
+        "ข้าวเมล็ดสั้น: 220 g",
+        "ถั่วแขกและถั่วขาวต้ม: 140 g",
+        "มะเขือเทศบด: 100 g",
+        "น้ำซุปไก่ผสมหญ้าฝรั่น: 600 ml",
+        "ใบโรสแมรีสด: 1 กิ่ง"
+      ],
+      "ingredients_en": [
+        "Chicken Thigh Pieces: 300 g",
+        "Short-Grain Rice: 220 g",
+        "Green Beans and White Beans: 140 g",
+        "Crushed Tomato: 100 g",
+        "Saffron Chicken Stock: 600 ml",
+        "Fresh Rosemary Sprig: 1 pc"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อสะโพกไก่หั่นชิ้น",
+          "name_en": "Chicken Thigh Pieces",
+          "image": "chicken.webp",
+          "metric": "300 g",
+          "imperial": "10.5 oz"
+        },
+        {
+          "name_th": "ข้าวเมล็ดสั้น",
+          "name_en": "Short-Grain Rice",
+          "image": "rice.webp",
+          "metric": "220 g",
+          "imperial": "1.1 cups"
+        },
+        {
+          "name_th": "ถั่วแขกและถั่วขาวต้ม",
+          "name_en": "Green Beans and White Beans",
+          "image": "green_beans.webp",
+          "metric": "140 g",
+          "imperial": "5 oz"
+        },
+        {
+          "name_th": "มะเขือเทศบด",
+          "name_en": "Crushed Tomato",
+          "image": "tomato.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "น้ำซุปไก่ผสมหญ้าฝรั่น",
+          "name_en": "Saffron Chicken Stock",
+          "image": "chicken_stock.webp",
+          "metric": "600 ml",
+          "imperial": "2.5 cups"
+        },
+        {
+          "name_th": "ใบโรสแมรีสด",
+          "name_en": "Fresh Rosemary Sprig",
+          "image": "rosemary.webp",
+          "metric": "1 กิ่ง",
+          "imperial": "1 sprig"
+        }
+      ],
+      "steps": [
+        "ทอดเนื้อไก่ในกระทะก้นกว้างด้วยน้ำมันมะกอกจนผิวเหลืองทองทั่วชิ้น",
+        "ใส่ถั่วแขก ถั่วขาว มะเขือเทศบด และผงปาปริก้า ผัดให้เข้ากันจนหอม",
+        "เติมข้าวเมล็ดสั้นและน้ำซุปไก่ผสมหญ้าฝรั่น วางกิ่งโรสแมรีด้านบน เคี่ยวไฟกลาง 18 นาทีจนข้าวสุกแห้ง",
+        "ปิดไฟพัก 5 นาทีก่อนตักเสิร์ฟร้อนๆ"
+      ],
+      "steps_en": [
+        "Brown chicken pieces thoroughly in a wide paella pan with olive oil.",
+        "Add green beans, white beans, crushed tomato, and paprika, cooking until fragrant.",
+        "Stir in rice, pour in saffron chicken stock, place rosemary sprig on top, and simmer 18 minutes without stirring until absorbed.",
+        "Rest for 5 minutes off the heat before serving."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "es_pop_066",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ข้าวต้มขลุกขลิกเห็ดหอมและไวน์ขาว (อาร์รอซเมโลโซกอนเซตัส)",
+      "title_en": "Arroz Meloso con Setas (Creamy Spanish Mushroom Rice)",
+      "name_en": "Arroz Meloso con Setas (Creamy Spanish Mushroom Rice)",
+      "desc_en": "Rich and velvety Spanish brothy rice simmered with mixed mushrooms, garlic, white wine, and smoky paprika.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "เห็ดรวมและข้าวเมล็ดสั้น",
+      "mainIngredient_en": "Mixed Mushrooms and Short-Grain Rice",
+      "time": "30 นาที",
+      "time_en": "30 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "410 kcal",
+      "kcal": 410,
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_066.webp",
+      "ingredients": [
+        "ข้าวเมล็ดสั้น: 200 g",
+        "เห็ดหอมสดและเห็ดแชมปิญองหั่นชิ้น: 220 g",
+        "หอมใหญ่และกระเทียมสับ: 70 g",
+        "ไวน์ขาว: 60 ml",
+        "น้ำซุปผักร้อน: 750 ml"
+      ],
+      "ingredients_en": [
+        "Short-Grain Rice: 200 g",
+        "Sliced Shiitake & Button Mushrooms: 220 g",
+        "Chopped Onion & Garlic: 70 g",
+        "White Wine: 60 ml",
+        "Hot Vegetable Stock: 750 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ข้าวเมล็ดสั้น",
+          "name_en": "Short-Grain Rice",
+          "image": "rice.webp",
+          "metric": "200 g",
+          "imperial": "1 cup"
+        },
+        {
+          "name_th": "เห็ดหอมสดและเห็ดแชมปิญองหั่นชิ้น",
+          "name_en": "Sliced Shiitake & Button Mushrooms",
+          "image": "mushroom.webp",
+          "metric": "220 g",
+          "imperial": "7.7 oz"
+        },
+        {
+          "name_th": "หอมใหญ่และกระเทียมสับ",
+          "name_en": "Chopped Onion & Garlic",
+          "image": "onion.webp",
+          "metric": "70 g",
+          "imperial": "2.5 oz"
+        },
+        {
+          "name_th": "ไวน์ขาว",
+          "name_en": "White Wine",
+          "image": "white_wine.webp",
+          "metric": "60 ml",
+          "imperial": "0.25 cup"
+        },
+        {
+          "name_th": "น้ำซุปผักร้อน",
+          "name_en": "Hot Vegetable Stock",
+          "image": "vegetable_stock.webp",
+          "metric": "750 ml",
+          "imperial": "3.1 cups"
+        }
+      ],
+      "steps": [
+        "ผัดเห็ดรวมในน้ำมันมะกอกไฟแรงจนหอมเกรียม ตักพักไว้บางส่วนสำหรับแต่งหน้า",
+        "ผัดหอมใหญ่และกระเทียมในหม้อใบเดิม ใส่ข้าวเมล็ดสั้นผัดพอใสแล้วเทไวน์ขาวลงไป",
+        "ค่อยๆ เติมน้ำซุปผักร้อน เคี่ยวไฟกลางประมาณ 18 นาทีจนข้าวสุกนุ่มและน้ำซุปขลุกขลิกแบบครีมมี่",
+        "โรยเห็ดย่างและใบพาร์สลีย์สับ เสิร์ฟทันทีขณะร้อน"
+      ],
+      "steps_en": [
+        "Sauté mixed mushrooms in olive oil over high heat until deeply browned; set a few aside for garnish.",
+        "Cook onion and garlic in the same pot, toast the short-grain rice briefly, and deglaze with white wine.",
+        "Pour in hot vegetable stock and simmer over medium heat for 18 minutes until rice is tender and brothy-creamy.",
+        "Top with reserved mushrooms and chopped parsley, and serve immediately."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_067",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ข้าวสเปนราดซอสมะเขือเทศไข่ดาวและกล้วยทอด (อาร์รอซอาลาคูบานา)",
+      "title_en": "Arroz a la Cubana (Spanish Tomato Rice with Fried Egg)",
+      "name_en": "Arroz a la Cubana (Spanish Tomato Rice with Fried Egg)",
+      "desc_en": "Beloved Spanish comfort food featuring garlicky white rice topped with homemade tomato sauce, a crispy fried egg, and caramelized fried banana.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "ข้าวสวยและไข่ไก่",
+      "mainIngredient_en": "White Rice and Eggs",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "480 kcal",
+      "kcal": 480,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_067.webp",
+      "ingredients": [
+        "ข้าวสวยหุงสุก: 300 g",
+        "ไข่ไก่: 2 ฟอง",
+        "ซอสมะเขือเทศโฮมเมดเข้มข้น: 150 g",
+        "กล้วยหอมสุกหั่นครึ่งตามยาว: 1 ลูก",
+        "กระเทียมบุบและน้ำมันมะกอก: 30 ml"
+      ],
+      "ingredients_en": [
+        "Cooked White Rice: 300 g",
+        "Eggs: 2 pcs",
+        "Spanish Tomato Sauce: 150 g",
+        "Ripe Banana (Halved Lengthwise): 1 pc",
+        "Garlic and Olive Oil: 30 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ข้าวสวยหุงสุก",
+          "name_en": "Cooked White Rice",
+          "image": "rice.webp",
+          "metric": "300 g",
+          "imperial": "1.5 cups"
+        },
+        {
+          "name_th": "ไข่ไก่",
+          "name_en": "Eggs",
+          "image": "egg.webp",
+          "metric": "2 ฟอง",
+          "imperial": "2 pcs"
+        },
+        {
+          "name_th": "ซอสมะเขือเทศโฮมเมดเข้มข้น",
+          "name_en": "Spanish Tomato Sauce",
+          "image": "tomato_sauce.webp",
+          "metric": "150 g",
+          "imperial": "0.6 cup"
+        },
+        {
+          "name_th": "กล้วยหอมสุกหั่นครึ่งตามยาว",
+          "name_en": "Ripe Banana (Halved Lengthwise)",
+          "image": "banana.webp",
+          "metric": "1 ลูก",
+          "imperial": "1 pc"
+        },
+        {
+          "name_th": "กระเทียมบุบและน้ำมันมะกอก",
+          "name_en": "Garlic and Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "ผัดข้าวสวยกับกระเทียมบุบในน้ำมันมะกอกเล็กน้อยให้หอม อัดใส่ถ้วยแล้วคว่ำลงจาน",
+        "อุ่นซอสมะเขือเทศให้ร้อนและทอดกล้วยหอมในน้ำมันเล็กน้อยจนผิวสีทองหวานหอม",
+        "ทอดไข่ดาวขอบกรอบไข่แดงเยิ้ม วางโปะบนข้าว ราดซอสมะเขือเทศร้อนๆ และวางกล้วยทอดเคียงข้าง"
+      ],
+      "steps_en": [
+        "Toss cooked white rice briefly in olive oil with garlic, pack into a small bowl, and unmold onto a plate.",
+        "Warm the tomato sauce and pan-fry the halved banana until golden and caramelized.",
+        "Fry eggs with crisp edges and runny yolks, place over the rice, spoon warm tomato sauce over, and serve with fried banana."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_068",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "พาสต้าเส้นสั้นผัดไก่และซี่โครงหมูสไตล์คาตาลัน (ฟิเดอัวเดอการ์เน)",
+      "title_en": "Fideuà de Carne (Catalan Chicken & Pork Noodle Paella)",
+      "name_en": "Fideuà de Carne (Catalan Chicken & Pork Noodle Paella)",
+      "desc_en": "Toasted short vermicelli noodles simmered paella-style with browned pork ribs, chicken, peppers, and rich stock.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "เส้นพาสต้าสั้นและหมูไก่",
+      "mainIngredient_en": "Short Noodles, Pork and Chicken",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "540 kcal",
+      "kcal": 540,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_068.webp",
+      "ingredients": [
+        "เส้นพาสต้าฟิเดโอหรือสปาเก็ตตี้หักสั้น: 200 g",
+        "เนื้อสะโพกไก่และซี่โครงหมูอ่อน: 280 g",
+        "พริกหวานและหอมใหญ่สับ: 100 g",
+        "ซอสมะเขือเทศเข้มข้น: 60 g",
+        "น้ำซุปไก่ร้อน: 550 ml"
+      ],
+      "ingredients_en": [
+        "Short Fideo or Broken Spaghetti Noodles: 200 g",
+        "Chicken Thigh & Pork Ribs: 280 g",
+        "Chopped Bell Pepper & Onion: 100 g",
+        "Tomato Passata: 60 g",
+        "Hot Chicken Stock: 550 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เส้นพาสต้าฟิเดโอหรือสปาเก็ตตี้หักสั้น",
+          "name_en": "Short Fideo or Broken Spaghetti Noodles",
+          "image": "pasta.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "เนื้อสะโพกไก่และซี่โครงหมูอ่อน",
+          "name_en": "Chicken Thigh & Pork Ribs",
+          "image": "pork.webp",
+          "metric": "280 g",
+          "imperial": "10 oz"
+        },
+        {
+          "name_th": "พริกหวานและหอมใหญ่สับ",
+          "name_en": "Chopped Bell Pepper & Onion",
+          "image": "bell_pepper.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "ซอสมะเขือเทศเข้มข้น",
+          "name_en": "Tomato Passata",
+          "image": "tomato_sauce.webp",
+          "metric": "60 g",
+          "imperial": "4 tbsp"
+        },
+        {
+          "name_th": "น้ำซุปไก่ร้อน",
+          "name_en": "Hot Chicken Stock",
+          "image": "chicken_stock.webp",
+          "metric": "550 ml",
+          "imperial": "2.3 cups"
+        }
+      ],
+      "steps": [
+        "คั่วเส้นพาสต้าสั้นในน้ำมันมะกอกเล็กน้อยจนสีทองอ่อนแล้วตักพักไว้",
+        "ทอดซี่โครงหมูและไก่ในกระทะใบเดิมจนเกรียมหอม ใส่หอมใหญ่ พริกหวาน และซอสมะเขือเทศผัดให้เข้ากัน",
+        "ใส่เส้นพาสต้าคั่วลงไป เติมน้ำซุปไก่ร้อน เคี่ยวไฟกลาง 12 นาทีจนเส้นดูดน้ำซุปจนแห้งและปลายเส้นตั้งกรอบ",
+        "พักไว้ 3 นาทีแล้วเสิร์ฟพร้อมซอสกระเทียมอาลีโอลี"
+      ],
+      "steps_en": [
+        "Toast the short noodles in a little olive oil until lightly golden, then set aside.",
+        "Brown pork ribs and chicken in the same pan, then sauté onion, bell pepper, and tomato passata until fragrant.",
+        "Return toasted noodles to the pan, pour in hot chicken stock, and simmer 12 minutes until liquid is absorbed and noodles crisp at the edges.",
+        "Rest 3 minutes and serve with garlic alioli on the side."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_069",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ข้าวอบซุปปลาและซอสกระเทียมอาลีโอลี (อาร์รอซอาบันดา)",
+      "title_en": "Arroz a Banda (Spanish Fish Broth Rice with Alioli)",
+      "name_en": "Arroz a Banda (Spanish Fish Broth Rice with Alioli)",
+      "desc_en": "Alicante's iconic coastal rice dish cooked exclusively in intense saffron fish broth and served with creamy garlic alioli.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "ข้าวเมล็ดสั้นและปลาหมึก",
+      "mainIngredient_en": "Short-Grain Rice and Squid",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "450 kcal",
+      "kcal": 450,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_069.webp",
+      "ingredients": [
+        "ข้าวเมล็ดสั้น: 220 g",
+        "ปลาหมึกหั่นเต๋า: 150 g",
+        "น้ำซุปปลาเข้มข้นผสมหญ้าฝรั่น: 600 ml",
+        "มะเขือเทศขูดและกระเทียมสับ: 90 g",
+        "มายองเนสกระเทียมอาลีโอลี: 45 g"
+      ],
+      "ingredients_en": [
+        "Short-Grain Rice: 220 g",
+        "Diced Squid: 150 g",
+        "Rich Saffron Fish Stock: 600 ml",
+        "Grated Tomato & Minced Garlic: 90 g",
+        "Garlic Alioli: 45 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ข้าวเมล็ดสั้น",
+          "name_en": "Short-Grain Rice",
+          "image": "rice.webp",
+          "metric": "220 g",
+          "imperial": "1.1 cups"
+        },
+        {
+          "name_th": "ปลาหมึกหั่นเต๋า",
+          "name_en": "Diced Squid",
+          "image": "squid.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "น้ำซุปปลาเข้มข้นผสมหญ้าฝรั่น",
+          "name_en": "Rich Saffron Fish Stock",
+          "image": "fish_stock.webp",
+          "metric": "600 ml",
+          "imperial": "2.5 cups"
+        },
+        {
+          "name_th": "มะเขือเทศขูดและกระเทียมสับ",
+          "name_en": "Grated Tomato & Minced Garlic",
+          "image": "tomato.webp",
+          "metric": "90 g",
+          "imperial": "3.2 oz"
+        },
+        {
+          "name_th": "มายองเนสกระเทียมอาลีโอลี",
+          "name_en": "Garlic Alioli",
+          "image": "mayonnaise.webp",
+          "metric": "45 g",
+          "imperial": "3 tbsp"
+        }
+      ],
+      "steps": [
+        "ผัดปลาหมึกหั่นเต๋ากับน้ำมันมะกอกไฟแรง 2 นาที ตามด้วยกระเทียมและมะเขือเทศขูดผัดจนหอม",
+        "ใส่ข้าวเมล็ดสั้นและผงปาปริก้าหวาน ผัดให้เข้ากันแล้วเติมน้ำซุปปลาผสมหญ้าฝรั่น",
+        "เคี่ยวไฟกลางค่อนแรง 10 นาที แล้วลดไฟอ่อนอีก 8 นาทีจนน้ำแห้งและก้นกระทะเกิดข้าวกรอบโซการ์รัต",
+        "พักไว้ 5 นาที เสิร์ฟคู่กับซอสกระเทียมอาลีโอลีและเลมอน"
+      ],
+      "steps_en": [
+        "Sauté diced squid in olive oil over high heat for 2 minutes, then stir in garlic and grated tomato until reduced.",
+        "Add short-grain rice and sweet paprika, stir to coat, and pour in the hot saffron fish stock.",
+        "Simmer over medium-high heat for 10 minutes, then low heat for 8 minutes until dry with a crisp socarrat crust.",
+        "Rest 5 minutes and serve with generous dollops of garlic alioli."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_070",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "หมูเสียบไม้ย่างเครื่องเทศมัวร์ (ปินโชสมอรูโนส)",
+      "title_en": "Pinchos Morunos (Spanish Spiced Pork Skewers)",
+      "name_en": "Pinchos Morunos (Spanish Spiced Pork Skewers)",
+      "desc_en": "Juicy grilled pork skewers marinated in smoked paprika, cumin, coriander, garlic, and olive oil.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "หมูสันคอ",
+      "mainIngredient_en": "Pork Shoulder",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "390 kcal",
+      "kcal": 390,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_070.webp",
+      "ingredients": [
+        "หมูสันคอหั่นเต๋า: 350 g",
+        "ผงปาปริก้ารมควันและยี่หร่าป่น: 10 g",
+        "กระเทียมสับละเอียด: 15 g",
+        "น้ำมันมะกอกบริสุทธิ์: 45 ml",
+        "น้ำเลมอนสด: 15 ml"
+      ],
+      "ingredients_en": [
+        "Cubed Pork Shoulder: 350 g",
+        "Smoked Paprika & Ground Cumin: 10 g",
+        "Minced Garlic: 15 g",
+        "Extra Virgin Olive Oil: 45 ml",
+        "Fresh Lemon Juice: 15 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "หมูสันคอหั่นเต๋า",
+          "name_en": "Cubed Pork Shoulder",
+          "image": "pork.webp",
+          "metric": "350 g",
+          "imperial": "12 oz"
+        },
+        {
+          "name_th": "ผงปาปริก้ารมควันและยี่หร่าป่น",
+          "name_en": "Smoked Paprika & Ground Cumin",
+          "image": "paprika.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "กระเทียมสับละเอียด",
+          "name_en": "Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "15 g",
+          "imperial": "3 cloves"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "น้ำเลมอนสด",
+          "name_en": "Fresh Lemon Juice",
+          "image": "lemon.webp",
+          "metric": "15 ml",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "ผสมน้ำมันมะกอก ผงปาปริก้ารมควัน ยี่หร่า กระเทียม น้ำเลมอน และเกลือ หมักหมูสันคออย่างน้อย 30 นาที",
+        "นำหมูเสียบไม้แล้วนำไปย่างบนกระทะย่างหรือเตาถ่านไฟกลางค่อนแรง",
+        "พลิกย่างด้านละ 3-4 นาทีจนหมูสุกฉ่ำและมีรอยเกรียมหอม เสิร์ฟร้อนๆ คู่เลมอน"
+      ],
+      "steps_en": [
+        "Whisk olive oil, smoked paprika, cumin, garlic, lemon juice, and salt, then marinate cubed pork for at least 30 minutes.",
+        "Thread the marinated pork onto skewers and place on a hot grill or grill pan.",
+        "Grill 3-4 minutes per side until charred at the edges and juicy inside, then serve hot with lemon."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_071",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ปลาหมึกย่างกระทะกระเทียมพาร์สลีย์ (เซเปียอาลาปลันชา)",
+      "title_en": "Sepia a la Plancha (Griddled Cuttlefish with Garlic Oil)",
+      "name_en": "Sepia a la Plancha (Griddled Cuttlefish with Garlic Oil)",
+      "desc_en": "Tender sear-griddled cuttlefish or squid drizzled with bright green Spanish garlic and parsley olive oil.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "ปลาหมึกกระดอง",
+      "mainIngredient_en": "Cuttlefish / Squid",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "250 kcal",
+      "kcal": 250,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_071.webp",
+      "ingredients": [
+        "ปลาหมึกกระดองหรือปลาหมึกกล้วย: 350 g",
+        "น้ำมันมะกอกบริสุทธิ์: 45 ml",
+        "กระเทียมสับละเอียด: 15 g",
+        "ใบพาร์สลีย์สดสับ: 15 g",
+        "เลมอนหั่นซีก: 1 ลูก"
+      ],
+      "ingredients_en": [
+        "Cuttlefish or Squid: 350 g",
+        "Extra Virgin Olive Oil: 45 ml",
+        "Minced Garlic: 15 g",
+        "Chopped Fresh Parsley: 15 g",
+        "Lemon Wedges: 1 pc"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ปลาหมึกกระดองหรือปลาหมึกกล้วย",
+          "name_en": "Cuttlefish or Squid",
+          "image": "squid.webp",
+          "metric": "350 g",
+          "imperial": "12 oz"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "กระเทียมสับละเอียด",
+          "name_en": "Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "15 g",
+          "imperial": "3 cloves"
+        },
+        {
+          "name_th": "ใบพาร์สลีย์สดสับ",
+          "name_en": "Chopped Fresh Parsley",
+          "image": "parsley.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        },
+        {
+          "name_th": "เลมอนหั่นซีก",
+          "name_en": "Lemon Wedges",
+          "image": "lemon.webp",
+          "metric": "1 ลูก",
+          "imperial": "1 pc"
+        }
+      ],
+      "steps": [
+        "ผสมน้ำมันมะกอก กระเทียมสับ ใบพาร์สลีย์ และเกลือเล็กน้อยทำเป็นซอสน้ำมันเขียวพักไว้",
+        "ซับปลาหมึกให้แห้ง บั้งเป็นตาราง แล้วลงย่างบนกระทะร้อนจัดด้านละ 2 นาทีจนสุกเด้ง",
+        "หั่นปลาหมึกเป็นชิ้นพอดีคำ ราดซอสน้ำมันกระเทียมพาร์สลีย์ให้ทั่ว และเสิร์ฟพร้อมเลมอน"
+      ],
+      "steps_en": [
+        "Stir olive oil, minced garlic, chopped parsley, and a pinch of salt together to make the green dressing.",
+        "Pat cuttlefish dry, score lightly, and sear on a screaming-hot griddle for 2 minutes per side until tender and browned.",
+        "Slice into bite-sized pieces, spoon the garlic-parsley oil generously over the top, and serve with lemon wedges."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_072",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "หมูสันคอผัดซอสมะเขือเทศพริกหวาน (มาโกรกอนโตมาเต)",
+      "title_en": "Magro con Tomate (Spanish Pork in Rich Tomato Sauce)",
+      "name_en": "Magro con Tomate (Spanish Pork in Rich Tomato Sauce)",
+      "desc_en": "Tender pan-seared pork chunks braised in a savory Spanish sofrito of ripe tomatoes, bell peppers, and white wine.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "หมูสันคอ",
+      "mainIngredient_en": "Lean Pork",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "430 kcal",
+      "kcal": 430,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_072.webp",
+      "ingredients": [
+        "หมูสันคอหั่นเต๋า: 350 g",
+        "มะเขือเทศบดเข้มข้น: 300 g",
+        "พริกหวานเขียวและหอมใหญ่หั่นเต๋า: 120 g",
+        "ไวน์ขาว: 80 ml",
+        "น้ำมันมะกอกบริสุทธิ์: 30 ml"
+      ],
+      "ingredients_en": [
+        "Cubed Pork Shoulder: 350 g",
+        "Crushed Tomatoes: 300 g",
+        "Diced Green Bell Pepper & Onion: 120 g",
+        "White Wine: 80 ml",
+        "Extra Virgin Olive Oil: 30 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "หมูสันคอหั่นเต๋า",
+          "name_en": "Cubed Pork Shoulder",
+          "image": "pork.webp",
+          "metric": "350 g",
+          "imperial": "12 oz"
+        },
+        {
+          "name_th": "มะเขือเทศบดเข้มข้น",
+          "name_en": "Crushed Tomatoes",
+          "image": "tomato_sauce.webp",
+          "metric": "300 g",
+          "imperial": "1.2 cups"
+        },
+        {
+          "name_th": "พริกหวานเขียวและหอมใหญ่หั่นเต๋า",
+          "name_en": "Diced Green Bell Pepper & Onion",
+          "image": "bell_pepper.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "ไวน์ขาว",
+          "name_en": "White Wine",
+          "image": "white_wine.webp",
+          "metric": "80 ml",
+          "imperial": "0.3 cup"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "ผัดหมูสันคอในน้ำมันมะกอกไฟแรงจนด้านนอกเหลืองสวยแล้วตักพักไว้",
+        "ผัดหอมใหญ่และพริกหวานในกระทะเดิมจนนุ่ม ใส่ไวน์ขาวเคี่ยวให้แอลกอฮอล์ระเหย",
+        "ใส่มะเขือเทศบดและหมูกลับลงไป ปรุงรสด้วยเกลือและน้ำตาลเล็กน้อย ปิดฝาเคี่ยวไฟอ่อน 25 นาทีจนหมูนุ่มและซอสข้น"
+      ],
+      "steps_en": [
+        "Sear cubed pork in olive oil over high heat until browned on all sides, then set aside.",
+        "Sauté onion and green bell pepper in the same pan until soft, then deglaze with white wine.",
+        "Add crushed tomatoes and return the pork, season with salt and a pinch of sugar, cover, and simmer 25 minutes until tender."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_073",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ไก่ผัดซอสอัลมอนด์และหญ้าฝรั่น (โปโยเอนเปปิโตเรีย)",
+      "title_en": "Pollo en Pepitoria (Spanish Chicken in Almond Saffron Sauce)",
+      "name_en": "Pollo en Pepitoria (Spanish Chicken in Almond Saffron Sauce)",
+      "desc_en": "Classic Castilian braised chicken simmered in a velvety golden sauce of toasted almonds, garlic, saffron, and white wine.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "น่องไก่และอัลมอนด์",
+      "mainIngredient_en": "Chicken and Almonds",
+      "time": "40 นาที",
+      "time_en": "40 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "460 kcal",
+      "kcal": 460,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_073.webp",
+      "ingredients": [
+        "น่องไก่หรือสะโพกไก่: 400 g",
+        "อัลมอนด์อบบดละเอียด: 45 g",
+        "หอมใหญ่และกระเทียม: 90 g",
+        "ไวน์ขาวและน้ำซุปไก่: 250 ml",
+        "ไข่ต้มสับสำหรับโรยหน้า: 1 ฟอง"
+      ],
+      "ingredients_en": [
+        "Chicken Drumsticks or Thighs: 400 g",
+        "Toasted Ground Almonds: 45 g",
+        "Onion and Garlic: 90 g",
+        "White Wine and Chicken Stock: 250 ml",
+        "Chopped Hard-Boiled Egg: 1 pc"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "น่องไก่หรือสะโพกไก่",
+          "name_en": "Chicken Drumsticks or Thighs",
+          "image": "chicken.webp",
+          "metric": "400 g",
+          "imperial": "14 oz"
+        },
+        {
+          "name_th": "อัลมอนด์อบบดละเอียด",
+          "name_en": "Toasted Ground Almonds",
+          "image": "almond.webp",
+          "metric": "45 g",
+          "imperial": "1.6 oz"
+        },
+        {
+          "name_th": "หอมใหญ่และกระเทียม",
+          "name_en": "Onion and Garlic",
+          "image": "onion.webp",
+          "metric": "90 g",
+          "imperial": "3.2 oz"
+        },
+        {
+          "name_th": "ไวน์ขาวและน้ำซุปไก่",
+          "name_en": "White Wine and Chicken Stock",
+          "image": "chicken_stock.webp",
+          "metric": "250 ml",
+          "imperial": "1 cup"
+        },
+        {
+          "name_th": "ไข่ต้มสับสำหรับโรยหน้า",
+          "name_en": "Chopped Hard-Boiled Egg",
+          "image": "egg.webp",
+          "metric": "1 ฟอง",
+          "imperial": "1 pc"
+        }
+      ],
+      "steps": [
+        "ทอดน่องไก่ในน้ำมันมะกอกจนหนังเหลืองกรอบแล้วตักพักไว้",
+        "ผัดหอมใหญ่และกระเทียมจนนุ่ม ใส่อัลมอนด์บดและหญ้าฝรั่นลงผัดให้หอม",
+        "เติมไวน์ขาวและน้ำซุปไก่ ใส่ไก่กลับลงไป เคี่ยวไฟอ่อน 25 นาทีจนไก่นุ่มและซอสอัลมอนด์ข้นเนียน",
+        "ตักเสิร์ฟและโรยหน้าด้วยไข่ต้มสับละเอียด"
+      ],
+      "steps_en": [
+        "Brown chicken pieces in olive oil until skin is golden, then set aside.",
+        "Sauté onion and garlic until soft, then stir in ground toasted almonds and saffron.",
+        "Pour in white wine and chicken stock, return chicken to the pan, and simmer gently for 25 minutes until tender and saucy.",
+        "Serve hot garnished with finely chopped hard-boiled egg."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_074",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ปลากะพงอบเกลือสไตล์เมดิเตอร์เรเนียน (ลูบินาอาลาซัล)",
+      "title_en": "Lubina a la Sal (Spanish Salt-Baked Sea Bass)",
+      "name_en": "Lubina a la Sal (Spanish Salt-Baked Sea Bass)",
+      "desc_en": "Whole sea bass baked inside a coarse sea salt crust to lock in moisture, served with extra virgin olive oil and lemon.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "ปลากะพงทั้งตัว",
+      "mainIngredient_en": "Whole Sea Bass",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "290 kcal",
+      "kcal": 290,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_074.webp",
+      "ingredients": [
+        "ปลากะพงทั้งตัวควักไส้ไม่ขอดเกล็ด: 600 g",
+        "เกลือทะเลเม็ดหยาบ: 800 g",
+        "ไข่ขาว: 1 ฟอง",
+        "น้ำมันมะกอกบริสุทธิ์สำหรับราด: 30 ml",
+        "เลมอนสด: 1 ลูก"
+      ],
+      "ingredients_en": [
+        "Whole Sea Bass (Gutted, Scales On): 600 g",
+        "Coarse Sea Salt: 800 g",
+        "Egg White: 1 pc",
+        "Extra Virgin Olive Oil: 30 ml",
+        "Fresh Lemon: 1 pc"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ปลากะพงทั้งตัวควักไส้ไม่ขอดเกล็ด",
+          "name_en": "Whole Sea Bass (Gutted, Scales On)",
+          "image": "sea_bass.webp",
+          "metric": "600 g",
+          "imperial": "1.3 lb"
+        },
+        {
+          "name_th": "เกลือทะเลเม็ดหยาบ",
+          "name_en": "Coarse Sea Salt",
+          "image": "salt.webp",
+          "metric": "800 g",
+          "imperial": "1.7 lb"
+        },
+        {
+          "name_th": "ไข่ขาว",
+          "name_en": "Egg White",
+          "image": "egg.webp",
+          "metric": "1 ฟอง",
+          "imperial": "1 pc"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์สำหรับราด",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "เลมอนสด",
+          "name_en": "Fresh Lemon",
+          "image": "lemon.webp",
+          "metric": "1 ลูก",
+          "imperial": "1 pc"
+        }
+      ],
+      "steps": [
+        "คลุกเกลือทะเลเม็ดหยาบกับไข่ขาวและน้ำเล็กน้อยพอชื้นเหมือนทรายเปียก",
+        "ปูเกลือรองถาดอบ วางปลากะพงลงไปแล้วพอกเกลือทับให้มิดทั้งตัว",
+        "นำเข้าอบที่อุณหภูมิ 200°C ประมาณ 25 นาทีจนเปลือกเกลือแข็ง",
+        "เคาะเปลือกเกลือออก ลอกหนังปลาออก ตักเนื้อปลาเสิร์ฟราดน้ำมันมะกอกบริสุทธิ์และบีบเลมอน"
+      ],
+      "steps_en": [
+        "Mix coarse sea salt with egg white and a splash of water until it resembles damp sand.",
+        "Spread a bed of salt on a baking tray, place the sea bass on top, and pack the remaining salt completely over the fish.",
+        "Bake at 200°C (400°F) for 25 minutes until the salt crust hardens.",
+        "Crack open the salt crust, peel back the skin, and serve the moist fillets drizzled with olive oil and lemon."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "es_pop_075",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ซุปซีฟู้ดและอัลมอนด์สไตล์สเปน (โซปาเดอมาริสโก)",
+      "title_en": "Sopa de Marisco (Spanish Seafood Soup)",
+      "name_en": "Sopa de Marisco (Spanish Seafood Soup)",
+      "desc_en": "A rich Spanish coastal soup brimming with shrimp, clams, and white fish in a tomato-saffron broth.",
+      "category": "ซุป/แกง",
+      "universalCategory": "soups_curries",
+      "mainIngredient": "ซีฟู้ดรวม",
+      "mainIngredient_en": "Mixed Seafood",
+      "time": "30 นาที",
+      "time_en": "30 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "310 kcal",
+      "kcal": 310,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_075.webp",
+      "ingredients": [
+        "กุ้งสดและหอยตลับ: 250 g",
+        "เนื้อปลากะพงหั่นเต๋า: 150 g",
+        "มะเขือเทศบดและหอมใหญ่: 150 g",
+        "น้ำซุปปลาผสมหญ้าฝรั่น: 700 ml",
+        "อัลมอนด์บดและกระเทียม: 25 g"
+      ],
+      "ingredients_en": [
+        "Shrimp and Clams: 250 g",
+        "Cubed Sea Bass Fillet: 150 g",
+        "Crushed Tomato & Onion: 150 g",
+        "Saffron Fish Stock: 700 ml",
+        "Ground Almonds & Garlic: 25 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "กุ้งสดและหอยตลับ",
+          "name_en": "Shrimp and Clams",
+          "image": "shrimp.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "เนื้อปลากะพงหั่นเต๋า",
+          "name_en": "Cubed Sea Bass Fillet",
+          "image": "sea_bass.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "มะเขือเทศบดและหอมใหญ่",
+          "name_en": "Crushed Tomato & Onion",
+          "image": "tomato.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "น้ำซุปปลาผสมหญ้าฝรั่น",
+          "name_en": "Saffron Fish Stock",
+          "image": "fish_stock.webp",
+          "metric": "700 ml",
+          "imperial": "3 cups"
+        },
+        {
+          "name_th": "อัลมอนด์บดและกระเทียม",
+          "name_en": "Ground Almonds & Garlic",
+          "image": "almond.webp",
+          "metric": "25 g",
+          "imperial": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "ผัดหอมใหญ่ กระเทียม และมะเขือเทศบดในน้ำมันมะกอกจนข้นหอม เติมอัลมอนด์บดและผงปาปริก้า",
+        "เทน้ำซุปปลาผสมหญ้าฝรั่นลงไป เคี่ยวไฟกลาง 10 นาทีจนรสชาติเข้ากัน",
+        "ใส่เนื้อปลากะพง กุ้ง และหอยตลับ ต้มต่อ 5 นาทีจนซีฟู้ดสุกและหอยอ้าปาก",
+        "โรยใบพาร์สลีย์สับ เสิร์ฟร้อนๆ คู่ขนมปังกรอบ"
+      ],
+      "steps_en": [
+        "Sauté onion, garlic, and crushed tomato in olive oil until thick, then stir in ground almonds and paprika.",
+        "Pour in saffron fish stock and simmer over medium heat for 10 minutes to blend the flavors.",
+        "Add sea bass cubes, shrimp, and clams, cooking 5 minutes until seafood is cooked through and clams open.",
+        "Garnish with chopped parsley and serve steaming hot with crusty bread."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_076",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ซุปผักใบเขียวและถั่วขาวสไตล์กาลิเซีย (กัลโดกาเยโก)",
+      "title_en": "Caldo Gallego (Galician Greens & White Bean Soup)",
+      "name_en": "Caldo Gallego (Galician Greens & White Bean Soup)",
+      "desc_en": "Hearty northwestern Spanish soup made with tender white beans, potatoes, leafy greens, and savory ham.",
+      "category": "ซุป/แกง",
+      "universalCategory": "soups_curries",
+      "mainIngredient": "ถั่วขาวและผักใบเขียว",
+      "mainIngredient_en": "White Beans and Leafy Greens",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "340 kcal",
+      "kcal": 340,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Fiber"
+      ],
+      "image": "images/packs/es_popular/es_pop_076.webp",
+      "ingredients": [
+        "ถั่วขาวต้มสุก: 200 g",
+        "มันฝรั่งหั่นเต๋า: 180 g",
+        "คะน้าใบหรือผักเคลหั่นหยาบ: 120 g",
+        "แฮมหรือเบคอนหั่นเต๋า: 80 g",
+        "น้ำซุปหมูหรือไก่: 800 ml"
+      ],
+      "ingredients_en": [
+        "Cooked White Beans: 200 g",
+        "Diced Potatoes: 180 g",
+        "Chopped Kale or Collard Greens: 120 g",
+        "Diced Ham or Bacon: 80 g",
+        "Pork or Chicken Stock: 800 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ถั่วขาวต้มสุก",
+          "name_en": "Cooked White Beans",
+          "image": "white_beans.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "มันฝรั่งหั่นเต๋า",
+          "name_en": "Diced Potatoes",
+          "image": "potato.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "คะน้าใบหรือผักเคลหั่นหยาบ",
+          "name_en": "Chopped Kale or Collard Greens",
+          "image": "kale.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "แฮมหรือเบคอนหั่นเต๋า",
+          "name_en": "Diced Ham or Bacon",
+          "image": "ham.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "น้ำซุปหมูหรือไก่",
+          "name_en": "Pork or Chicken Stock",
+          "image": "chicken_stock.webp",
+          "metric": "800 ml",
+          "imperial": "3.4 cups"
+        }
+      ],
+      "steps": [
+        "ผัดแฮมหรือเบคอนในหม้อให้หอม ใส่มันฝรั่งและน้ำซุปต้มไฟกลาง 15 นาทีจนมันฝรั่งนุ่ม",
+        "ใส่ถั่วขาวต้มและผักใบเขียวหั่นหยาบลงไป ต้มต่ออีก 10 นาทีจนผักนุ่มและซุปเข้มข้น",
+        "ปรุงรสด้วยเกลือและพริกไทยดำเล็กน้อย ตักเสิร์ฟอุ่นๆ"
+      ],
+      "steps_en": [
+        "Sauté diced ham or bacon in a pot until fragrant, add potatoes and stock, and simmer 15 minutes until potatoes are tender.",
+        "Stir in cooked white beans and chopped leafy greens, simmering another 10 minutes until greens wilt and broth thickens.",
+        "Season lightly with salt and black pepper and ladle into warm bowls."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.6"
+    },
+    {
+      "recipe_id": "es_pop_077",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "สตูว์มันฝรั่งและไส้กรอกโชริโซสไตล์ริโอฆา (ปาตาตัสอาลาริโอฮานา)",
+      "title_en": "Patatas a la Riojana (Riojan Potato & Chorizo Stew)",
+      "name_en": "Patatas a la Riojana (Riojan Potato & Chorizo Stew)",
+      "desc_en": "Comforting northern Spanish stew of fork-tender potatoes and smoky chorizo simmered in a paprika-scented broth.",
+      "category": "ซุป/แกง",
+      "universalCategory": "soups_curries",
+      "mainIngredient": "มันฝรั่งและไส้กรอกโชริโซ",
+      "mainIngredient_en": "Potatoes and Chorizo",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "440 kcal",
+      "kcal": 440,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_077.webp",
+      "ingredients": [
+        "มันฝรั่งหั่นชิ้นพอดีคำ: 400 g",
+        "ไส้กรอกโชริโซหั่นแว่น: 180 g",
+        "หอมใหญ่และพริกหวานแดงสับ: 100 g",
+        "ผงปาปริก้ารมควัน: 8 g",
+        "น้ำซุปไก่หรือน้ำเปล่า: 600 ml"
+      ],
+      "ingredients_en": [
+        "Chunked Potatoes: 400 g",
+        "Sliced Spanish Chorizo: 180 g",
+        "Chopped Onion & Red Bell Pepper: 100 g",
+        "Smoked Paprika: 8 g",
+        "Chicken Stock or Water: 600 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มันฝรั่งหั่นชิ้นพอดีคำ",
+          "name_en": "Chunked Potatoes",
+          "image": "potato.webp",
+          "metric": "400 g",
+          "imperial": "14 oz"
+        },
+        {
+          "name_th": "ไส้กรอกโชริโซหั่นแว่น",
+          "name_en": "Sliced Spanish Chorizo",
+          "image": "chorizo.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "หอมใหญ่และพริกหวานแดงสับ",
+          "name_en": "Chopped Onion & Red Bell Pepper",
+          "image": "onion.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "ผงปาปริก้ารมควัน",
+          "name_en": "Smoked Paprika",
+          "image": "paprika.webp",
+          "metric": "8 g",
+          "imperial": "1.5 tsp"
+        },
+        {
+          "name_th": "น้ำซุปไก่หรือน้ำเปล่า",
+          "name_en": "Chicken Stock or Water",
+          "image": "chicken_stock.webp",
+          "metric": "600 ml",
+          "imperial": "2.5 cups"
+        }
+      ],
+      "steps": [
+        "ผัดหอมใหญ่ พริกหวานแดง และไส้กรอกโชริโซในหม้อด้วยน้ำมันมะกอกเล็กน้อยจนหอม",
+        "ใส่มันฝรั่งและผงปาปริก้ารมควัน ผัดคลุกเคล้าให้ทั่วแล้วเติมน้ำซุปพอท่วม",
+        "เคี่ยวไฟกลางค่อนอ่อนประมาณ 25 นาทีจนมันฝรั่งสุกนุ่มและแป้งจากมันฝรั่งช่วยให้น้ำซุปข้นหอม"
+      ],
+      "steps_en": [
+        "Sauté onion, red bell pepper, and sliced chorizo in a pot with a splash of olive oil until aromatic.",
+        "Add potato chunks and smoked paprika, stir to coat, and pour in stock just to cover.",
+        "Simmer gently for 25 minutes until potatoes are tender and naturally thicken the rich paprika broth."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_078",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "สตูว์ปลาหมึกตุ๋นหอมใหญ่และไวน์ขาว (กาลามาเรสเอนซัลซ่า)",
+      "title_en": "Calamares en Salsa (Spanish Braised Squid Stew)",
+      "name_en": "Calamares en Salsa (Spanish Braised Squid Stew)",
+      "desc_en": "Melt-in-your-mouth squid rings slow-braised in a sweet caramelized onion, tomato, and white wine sauce.",
+      "category": "ซุป/แกง",
+      "universalCategory": "soups_curries",
+      "mainIngredient": "ปลาหมึกกล้วย",
+      "mainIngredient_en": "Squid",
+      "time": "40 นาที",
+      "time_en": "40 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "290 kcal",
+      "kcal": 290,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_078.webp",
+      "ingredients": [
+        "ปลาหมึกกล้วยหั่นแว่น: 400 g",
+        "หอมใหญ่ซอยละเอียด: 150 g",
+        "มะเขือเทศบด: 150 g",
+        "ไวน์ขาว: 100 ml",
+        "กระเทียมและน้ำมันมะกอก: 45 ml"
+      ],
+      "ingredients_en": [
+        "Sliced Squid Rings: 400 g",
+        "Finely Sliced Onion: 150 g",
+        "Crushed Tomatoes: 150 g",
+        "White Wine: 100 ml",
+        "Garlic and Olive Oil: 45 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ปลาหมึกกล้วยหั่นแว่น",
+          "name_en": "Sliced Squid Rings",
+          "image": "squid.webp",
+          "metric": "400 g",
+          "imperial": "14 oz"
+        },
+        {
+          "name_th": "หอมใหญ่ซอยละเอียด",
+          "name_en": "Finely Sliced Onion",
+          "image": "onion.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "มะเขือเทศบด",
+          "name_en": "Crushed Tomatoes",
+          "image": "tomato_sauce.webp",
+          "metric": "150 g",
+          "imperial": "0.6 cup"
+        },
+        {
+          "name_th": "ไวน์ขาว",
+          "name_en": "White Wine",
+          "image": "white_wine.webp",
+          "metric": "100 ml",
+          "imperial": "0.4 cup"
+        },
+        {
+          "name_th": "กระเทียมและน้ำมันมะกอก",
+          "name_en": "Garlic and Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        }
+      ],
+      "steps": [
+        "ผัดหอมใหญ่และกระเทียมในน้ำมันมะกอกไฟอ่อนประมาณ 10 นาทีจนนุ่มหวานและเป็นสีทอง",
+        "ใส่มะเขือเทศบดและปลาหมึกลงผัดให้เข้ากัน ตามด้วยไวน์ขาวและน้ำเปล่าเล็กน้อย",
+        "ปิดฝาตุ๋นไฟอ่อนประมาณ 25 นาทีจนปลาหมึกนุ่มละลายและซอสเข้มข้น เสิร์ฟคู่ข้าวสวยหรือขนมปัง"
+      ],
+      "steps_en": [
+        "Sweat sliced onion and garlic in olive oil over low heat for 10 minutes until sweet and golden.",
+        "Stir in crushed tomatoes and squid rings, then pour in white wine and a splash of water.",
+        "Cover and braise gently for 25 minutes until the squid is tender and the sauce is rich; serve with rice or crusty bread."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_079",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "สตูว์เนื้อตุ๋นเห็ดและอัลมอนด์สไตล์คาตาลัน (ฟริกันโด)",
+      "title_en": "Fricandó (Catalan Braised Beef with Mushrooms)",
+      "name_en": "Fricandó (Catalan Braised Beef with Mushrooms)",
+      "desc_en": "Thin slices of beef braised slowly in a savory Catalan tomato, wine, mushroom, and toasted almond sauce.",
+      "category": "ซุป/แกง",
+      "universalCategory": "soups_curries",
+      "mainIngredient": "เนื้อวัวและเห็ด",
+      "mainIngredient_en": "Beef and Mushrooms",
+      "time": "50 นาที",
+      "time_en": "50 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "470 kcal",
+      "kcal": 470,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_079.webp",
+      "ingredients": [
+        "เนื้อวัวแล่ชิ้นบาง: 400 g",
+        "เห็ดหอมสดหรือเห็ดรวม: 180 g",
+        "หอมใหญ่และมะเขือเทศบด: 180 g",
+        "น้ำซุปเนื้อและไวน์ขาว: 350 ml",
+        "อัลมอนด์อบบดและกระเทียม: 30 g"
+      ],
+      "ingredients_en": [
+        "Thinly Sliced Beef: 400 g",
+        "Fresh Shiitake or Mixed Mushrooms: 180 g",
+        "Onion and Crushed Tomato: 180 g",
+        "Beef Stock and White Wine: 350 ml",
+        "Ground Toasted Almonds & Garlic: 30 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อวัวแล่ชิ้นบาง",
+          "name_en": "Thinly Sliced Beef",
+          "image": "beef.webp",
+          "metric": "400 g",
+          "imperial": "14 oz"
+        },
+        {
+          "name_th": "เห็ดหอมสดหรือเห็ดรวม",
+          "name_en": "Fresh Shiitake or Mixed Mushrooms",
+          "image": "mushroom.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "หอมใหญ่และมะเขือเทศบด",
+          "name_en": "Onion and Crushed Tomato",
+          "image": "tomato.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "น้ำซุปเนื้อและไวน์ขาว",
+          "name_en": "Beef Stock and White Wine",
+          "image": "beef_stock.webp",
+          "metric": "350 ml",
+          "imperial": "1.5 cups"
+        },
+        {
+          "name_th": "อัลมอนด์อบบดและกระเทียม",
+          "name_en": "Ground Toasted Almonds & Garlic",
+          "image": "almond.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "คลุกเนื้อวัวแล่บางกับแป้งสาลีเล็กน้อยแล้วนาบในกระทะน้ำมันมะกอกจนสุกเหลือง ตักพักไว้",
+        "ผัดหอมใหญ่และมะเขือเทศบดในหม้อเดิม เติมไวน์ขาวและน้ำซุปเนื้อ ใส่เนื้อวัวกลับลงไปเคี่ยวไฟอ่อน 30 นาที",
+        "ใส่เห็ดและอัลมอนด์บดกระเทียม เคี่ยวต่ออีก 10 นาทีจนซอสข้นหอมและเนื้อนุ่ม"
+      ],
+      "steps_en": [
+        "Lightly dust beef slices with flour, sear quickly in olive oil until browned, and set aside.",
+        "Sauté onion and crushed tomato in the same pot, pour in white wine and beef stock, return beef, and simmer gently for 30 minutes.",
+        "Add mushrooms and the toasted almond-garlic paste, simmering 10 more minutes until beef is tender and sauce is glossy."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_080",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "สลัดมะเขือเทศ พริกหวาน และแตงกวาสไตล์อันดาลูเซีย (ปิปรีรานา)",
+      "title_en": "Pipirrana (Andalusian Chopped Tomato & Pepper Salad)",
+      "name_en": "Pipirrana (Andalusian Chopped Tomato & Pepper Salad)",
+      "desc_en": "Refreshing Andalusian diced salad of ripe tomatoes, crisp cucumber, green bell pepper, and onion dressed in extra virgin olive oil.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "มะเขือเทศและแตงกวา",
+      "mainIngredient_en": "Tomatoes and Cucumber",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "190 kcal",
+      "kcal": 190,
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/es_popular/es_pop_080.webp",
+      "ingredients": [
+        "มะเขือเทศสุกหั่นเต๋าเล็ก: 250 g",
+        "แตงกวาญี่ปุ่นหั่นเต๋าเล็ก: 120 g",
+        "พริกหวานเขียวหั่นเต๋าเล็ก: 80 g",
+        "หอมแดงซอยละเอียด: 30 g",
+        "น้ำมันมะกอกบริสุทธิ์และน้ำส้มสายชูไวน์แดง: 35 ml"
+      ],
+      "ingredients_en": [
+        "Finely Diced Ripe Tomatoes: 250 g",
+        "Finely Diced Cucumber: 120 g",
+        "Finely Diced Green Bell Pepper: 80 g",
+        "Finely Diced Red Onion: 30 g",
+        "Extra Virgin Olive Oil & Wine Vinegar: 35 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มะเขือเทศสุกหั่นเต๋าเล็ก",
+          "name_en": "Finely Diced Ripe Tomatoes",
+          "image": "tomato.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "แตงกวาญี่ปุ่นหั่นเต๋าเล็ก",
+          "name_en": "Finely Diced Cucumber",
+          "image": "cucumber.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "พริกหวานเขียวหั่นเต๋าเล็ก",
+          "name_en": "Finely Diced Green Bell Pepper",
+          "image": "bell_pepper.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "หอมแดงซอยละเอียด",
+          "name_en": "Finely Diced Red Onion",
+          "image": "red_onion.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์และน้ำส้มสายชูไวน์แดง",
+          "name_en": "Extra Virgin Olive Oil & Wine Vinegar",
+          "image": "olive_oil.webp",
+          "metric": "35 ml",
+          "imperial": "2.5 tbsp"
+        }
+      ],
+      "steps": [
+        "หั่นมะเขือเทศ แตงกวา พริกหวานเขียว และหอมแดงเป็นลูกเต๋าเล็กเท่าๆ กันใส่ชามผสม",
+        "ราดน้ำมันมะกอกบริสุทธิ์ น้ำส้มสายชูไวน์แดง และโรยเกลือทะเล",
+        "คลุกเคล้าเบาๆ แช่เย็น 15 นาทีก่อนเสิร์ฟเพื่อความสดชื่น"
+      ],
+      "steps_en": [
+        "Finely dice tomatoes, cucumber, green bell pepper, and red onion into uniform cubes and combine in a bowl.",
+        "Drizzle with extra virgin olive oil and red wine vinegar, then season with sea salt.",
+        "Toss gently and chill for 15 minutes before serving cold."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_081",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "สลัดถั่วขาว ปลาทูน่า และมะกอกดำสไตล์คาตาลัน (เอมเปดรัต)",
+      "title_en": "Empedrat (Catalan White Bean & Tuna Salad)",
+      "name_en": "Empedrat (Catalan White Bean & Tuna Salad)",
+      "desc_en": "Protein-rich Catalan salad tossing creamy white beans, flaky tuna, tomatoes, olives, and crisp peppers in olive oil.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "ถั่วขาวและปลาทูน่า",
+      "mainIngredient_en": "White Beans and Tuna",
+      "time": "12 นาที",
+      "time_en": "12 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "320 kcal",
+      "kcal": 320,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein",
+        "High-Fiber"
+      ],
+      "image": "images/packs/es_popular/es_pop_081.webp",
+      "ingredients": [
+        "ถั่วขาวต้มสุก: 200 g",
+        "ปลาทูน่าในน้ำแร่หรือน้ำมันมะกอก: 120 g",
+        "มะเขือเทศและพริกหวานหั่นเต๋า: 120 g",
+        "มะกอกดำและหอมแดง: 50 g",
+        "น้ำมันมะกอกบริสุทธิ์และน้ำส้มสายชู: 30 ml"
+      ],
+      "ingredients_en": [
+        "Cooked White Beans: 200 g",
+        "Flaked Tuna: 120 g",
+        "Diced Tomato & Bell Pepper: 120 g",
+        "Black Olives & Red Onion: 50 g",
+        "Extra Virgin Olive Oil & Vinegar: 30 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ถั่วขาวต้มสุก",
+          "name_en": "Cooked White Beans",
+          "image": "white_beans.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "ปลาทูน่าในน้ำแร่หรือน้ำมันมะกอก",
+          "name_en": "Flaked Tuna",
+          "image": "tuna.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "มะเขือเทศและพริกหวานหั่นเต๋า",
+          "name_en": "Diced Tomato & Bell Pepper",
+          "image": "tomato.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "มะกอกดำและหอมแดง",
+          "name_en": "Black Olives & Red Onion",
+          "image": "olives.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์และน้ำส้มสายชู",
+          "name_en": "Extra Virgin Olive Oil & Vinegar",
+          "image": "olive_oil.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "ล้างถั่วขาวต้มให้สะอาดสะเด็ดน้ำ ใส่ชามผสมพร้อมมะเขือเทศ พริกหวาน หอมแดง และมะกอกดำ",
+        "วางปลาทูน่ายีเป็นชิ้นพอดีคำด้านบน",
+        "ราดน้ำมันมะกอกบริสุทธิ์ น้ำส้มสายชู เกลือ และพริกไทยดำ คลุกเบาๆ แล้วเสิร์ฟเย็น"
+      ],
+      "steps_en": [
+        "Rinse and drain cooked white beans, then combine in a bowl with diced tomato, bell pepper, red onion, and black olives.",
+        "Add flaked tuna gently on top.",
+        "Drizzle with olive oil and vinegar, season with salt and black pepper, toss lightly, and serve chilled."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_082",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "หน่อไม้ฝรั่งย่างซอสอัลมอนด์โรเมสโก (เอสปาร์ราโกสกอนโรเมสโก)",
+      "title_en": "Espárragos con Salsa Romesco (Grilled Asparagus with Romesco)",
+      "name_en": "Espárragos con Salsa Romesco (Grilled Asparagus with Romesco)",
+      "desc_en": "Char-grilled green asparagus served with Catalonia's smoky roasted red pepper, tomato, and toasted almond romesco sauce.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "หน่อไม้ฝรั่งและอัลมอนด์",
+      "mainIngredient_en": "Asparagus and Almonds",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "260 kcal",
+      "kcal": 260,
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_082.webp",
+      "ingredients": [
+        "หน่อไม้ฝรั่งสดตัดโคน: 250 g",
+        "พริกหวานแดงย่าง: 120 g",
+        "อัลมอนด์อบ: 40 g",
+        "มะเขือเทศย่างและกระเทียม: 80 g",
+        "น้ำมันมะกอกบริสุทธิ์และน้ำส้มสายชูเชอร์รี: 45 ml"
+      ],
+      "ingredients_en": [
+        "Trimmed Fresh Asparagus: 250 g",
+        "Roasted Red Bell Pepper: 120 g",
+        "Toasted Almonds: 40 g",
+        "Roasted Tomato & Garlic: 80 g",
+        "Extra Virgin Olive Oil & Vinegar: 45 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "หน่อไม้ฝรั่งสดตัดโคน",
+          "name_en": "Trimmed Fresh Asparagus",
+          "image": "asparagus.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "พริกหวานแดงย่าง",
+          "name_en": "Roasted Red Bell Pepper",
+          "image": "bell_pepper.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "อัลมอนด์อบ",
+          "name_en": "Toasted Almonds",
+          "image": "almond.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        },
+        {
+          "name_th": "มะเขือเทศย่างและกระเทียม",
+          "name_en": "Roasted Tomato & Garlic",
+          "image": "tomato.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์และน้ำส้มสายชูเชอร์รี",
+          "name_en": "Extra Virgin Olive Oil & Vinegar",
+          "image": "olive_oil.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        }
+      ],
+      "steps": [
+        "ปั่นพริกหวานแดงย่าง มะเขือเทศย่าง กระเทียม อัลมอนด์อบ ผงปาปริก้า น้ำมันมะกอก และน้ำส้มสายชูจนเนียนข้นเป็นซอสโรเมสโก",
+        "คลุกหน่อไม้ฝรั่งกับน้ำมันมะกอกและเกลือเล็กน้อย นำลงย่างบนกระทะไฟแรง 4-5 นาทีจนสุกกรอบมีรอยเกรียม",
+        "จัดหน่อไม้ฝรั่งลงจาน ราดหรือวางซอสโรเมสโกเคียงข้างแล้วเสิร์ฟทันที"
+      ],
+      "steps_en": [
+        "Blend roasted red pepper, roasted tomato, garlic, toasted almonds, paprika, olive oil, and vinegar into a thick romesco sauce.",
+        "Toss asparagus with olive oil and salt, then char-grill over high heat for 4-5 minutes until crisp-tender.",
+        "Arrange grilled asparagus on a platter and serve generously topped or paired with romesco sauce."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_083",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "สลัดมันฝรั่งอุ่นน้ำส้มสายชูและพาร์สลีย์ (ปาตาตัสอาลีญาดัส)",
+      "title_en": "Patatas Aliñadas (Andalusian Herbed Potato Salad)",
+      "name_en": "Patatas Aliñadas (Andalusian Herbed Potato Salad)",
+      "desc_en": "Light, mayo-free Andalusian potato salad tossed warm with sweet onion, fresh parsley, sherry vinegar, and olive oil.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "มันฝรั่งและพาร์สลีย์",
+      "mainIngredient_en": "Potatoes and Parsley",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "270 kcal",
+      "kcal": 270,
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_083.webp",
+      "ingredients": [
+        "มันฝรั่งต้มสุกหั่นชิ้น: 350 g",
+        "ต้นหอมหรือหอมใหญ่สับ: 40 g",
+        "ใบพาร์สลีย์สดสับละเอียด: 15 g",
+        "น้ำมันมะกอกบริสุทธิ์: 45 ml",
+        "น้ำส้มสายชูไวน์ขาวหรือเชอร์รี: 15 ml"
+      ],
+      "ingredients_en": [
+        "Boiled Chunked Potatoes: 350 g",
+        "Chopped Spring Onion: 40 g",
+        "Finely Chopped Fresh Parsley: 15 g",
+        "Extra Virgin Olive Oil: 45 ml",
+        "Sherry or White Wine Vinegar: 15 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มันฝรั่งต้มสุกหั่นชิ้น",
+          "name_en": "Boiled Chunked Potatoes",
+          "image": "potato.webp",
+          "metric": "350 g",
+          "imperial": "12 oz"
+        },
+        {
+          "name_th": "ต้นหอมหรือหอมใหญ่สับ",
+          "name_en": "Chopped Spring Onion",
+          "image": "spring_onion.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        },
+        {
+          "name_th": "ใบพาร์สลีย์สดสับละเอียด",
+          "name_en": "Finely Chopped Fresh Parsley",
+          "image": "parsley.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "น้ำส้มสายชูไวน์ขาวหรือเชอร์รี",
+          "name_en": "Sherry or White Wine Vinegar",
+          "image": "vinegar.webp",
+          "metric": "15 ml",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "ต้มมันฝรั่งทั้งเปลือกในน้ำเกลือประมาณ 18 นาทีจนสุกนุ่ม ปอกเปลือกและหั่นชิ้นขณะยังอุ่น",
+        "ใส่มันฝรั่งอุ่นลงชาม ตามด้วยต้นหอมสับ ใบพาร์สลีย์ และเกลือทะเล",
+        "ราดน้ำส้มสายชูและน้ำมันมะกอกบริสุทธิ์ คลุกเคล้าเบาๆ ให้มันฝรั่งดูดซับน้ำสลัดแล้วเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Boil potatoes with skins on in salted water for 18 minutes until tender, then peel and cut into chunks while still warm.",
+        "Place warm potatoes in a bowl with chopped spring onion, fresh parsley, and sea salt.",
+        "Drizzle with vinegar and extra virgin olive oil, toss gently so the potatoes absorb the dressing, and serve."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.6"
+    },
+    {
+      "recipe_id": "es_pop_084",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ยำซีฟู้ดพริกหวานน้ำส้มสายชูสไตล์สเปน (ซัลปิกอนเดอมาริสโก)",
+      "title_en": "Salpicón de Marisco (Spanish Chilled Seafood Salad)",
+      "name_en": "Salpicón de Marisco (Spanish Chilled Seafood Salad)",
+      "desc_en": "Chilled Spanish seafood medley of poached shrimp, mussels, and squid tossed with crisp diced peppers in zesty vinaigrette.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "กุ้งและหอยแมลงภู่",
+      "mainIngredient_en": "Shrimp and Mussels",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "250 kcal",
+      "kcal": 250,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein",
+        "Low-Carb"
+      ],
+      "image": "images/packs/es_popular/es_pop_084.webp",
+      "ingredients": [
+        "กุ้งสดและหอยแมลงภู่ลวกสุก: 250 g",
+        "ปลาหมึกลวกหั่นชิ้น: 100 g",
+        "พริกหวานแดงและเขียวหั่นเต๋าเล็ก: 100 g",
+        "หอมแดงและไข่ต้มสับ: 70 g",
+        "น้ำมันมะกอกบริสุทธิ์และน้ำส้มสายชูไวน์ขาว: 45 ml"
+      ],
+      "ingredients_en": [
+        "Poached Shrimp & Mussels: 250 g",
+        "Poached Squid Pieces: 100 g",
+        "Finely Diced Red & Green Peppers: 100 g",
+        "Red Onion & Chopped Boiled Egg: 70 g",
+        "Olive Oil & White Wine Vinegar: 45 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "กุ้งสดและหอยแมลงภู่ลวกสุก",
+          "name_en": "Poached Shrimp & Mussels",
+          "image": "shrimp.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "ปลาหมึกลวกหั่นชิ้น",
+          "name_en": "Poached Squid Pieces",
+          "image": "squid.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "พริกหวานแดงและเขียวหั่นเต๋าเล็ก",
+          "name_en": "Finely Diced Red & Green Peppers",
+          "image": "bell_pepper.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "หอมแดงและไข่ต้มสับ",
+          "name_en": "Red Onion & Chopped Boiled Egg",
+          "image": "egg.webp",
+          "metric": "70 g",
+          "imperial": "2.5 oz"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์และน้ำส้มสายชูไวน์ขาว",
+          "name_en": "Olive Oil & White Wine Vinegar",
+          "image": "olive_oil.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        }
+      ],
+      "steps": [
+        "หั่นกุ้ง หอยแมลงภู่ และปลาหมึกลวกสุกเป็นชิ้นพอดีคำ ใส่ลงในชามผสม",
+        "เติมพริกหวานแดง เขียว หอมแดง และไข่ต้มสับละเอียดลงไป",
+        "ตีน้ำมันมะกอก น้ำส้มสายชู เกลือ และพริกไทยให้เข้ากัน ราดคลุกเคล้าแล้วแช่เย็น 20 นาทีก่อนเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Chop poached shrimp, mussels, and squid into bite-sized pieces and place in a mixing bowl.",
+        "Add finely diced red and green bell peppers, red onion, and chopped hard-boiled egg.",
+        "Whisk olive oil, white wine vinegar, salt, and pepper, toss with the seafood, and chill 20 minutes before serving."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_085",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "แซนด์วิชปลาหมึกทอดกรอบสไตล์มาดริด (โบกาดิโยเดอกาลามาเรส)",
+      "title_en": "Bocadillo de Calamares (Madrid Fried Calamari Sandwich)",
+      "name_en": "Bocadillo de Calamares (Madrid Fried Calamari Sandwich)",
+      "desc_en": "Madrid's legendary crusty baguette sandwich stuffed generously with hot crispy fried calamari rings and lemon alioli.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "ปลาหมึกและขนมปังบาแก็ต",
+      "mainIngredient_en": "Calamari and Baguette",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "510 kcal",
+      "kcal": 510,
+      "dietaryTags": [
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_085.webp",
+      "ingredients": [
+        "ขนมปังบาแก็ตผ่าครึ่ง: 1 ท่อน",
+        "ปลาหมึกหั่นแว่น: 200 g",
+        "แป้งสาลีอเนกประสงค์: 60 g",
+        "มายองเนสกระเทียมอาลีโอลี: 30 g",
+        "เลมอนสด: 0.5 ลูก"
+      ],
+      "ingredients_en": [
+        "Split Crusty Baguette: 1 pc",
+        "Squid Rings: 200 g",
+        "All-Purpose Flour: 60 g",
+        "Garlic Alioli: 30 g",
+        "Fresh Lemon: 0.5 pc"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ขนมปังบาแก็ตผ่าครึ่ง",
+          "name_en": "Split Crusty Baguette",
+          "image": "baguette.webp",
+          "metric": "1 ท่อน",
+          "imperial": "1 roll"
+        },
+        {
+          "name_th": "ปลาหมึกหั่นแว่น",
+          "name_en": "Squid Rings",
+          "image": "squid.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "แป้งสาลีอเนกประสงค์",
+          "name_en": "All-Purpose Flour",
+          "image": "flour.webp",
+          "metric": "60 g",
+          "imperial": "0.5 cup"
+        },
+        {
+          "name_th": "มายองเนสกระเทียมอาลีโอลี",
+          "name_en": "Garlic Alioli",
+          "image": "mayonnaise.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "เลมอนสด",
+          "name_en": "Fresh Lemon",
+          "image": "lemon.webp",
+          "metric": "0.5 ลูก",
+          "imperial": "0.5 pc"
+        }
+      ],
+      "steps": [
+        "ปรุงรสปลาหมึกด้วยเกลือ คลุกแป้งสาลีบางๆ ให้ทั่วแล้วเคาะแป้งส่วนเกินออก",
+        "ทอดปลาหมึกในน้ำมันร้อนจัดประมาณ 2 นาทีจนเหลืองกรอบ ตักขึ้นซับน้ำมัน",
+        "ทาอาลีโอลีบนขนมปังบาแก็ต ใส่ปลาหมึกทอดร้อนๆ ให้แน่น บีบเลมอนเล็กน้อยแล้วประกบเสิร์ฟทันที"
+      ],
+      "steps_en": [
+        "Season squid rings with salt, dredge lightly in flour, and shake off any excess.",
+        "Fry squid in hot oil for 2 minutes until golden and crispy, then drain on paper towels.",
+        "Spread garlic alioli inside the split baguette, pile in the hot calamari, squeeze fresh lemon over, and serve immediately."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_086",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ไข่คนเห็ดหอมและกระเทียมสไตล์สเปน (เรบวยโตเดอเซตัส)",
+      "title_en": "Revuelto de Setas (Spanish Scrambled Eggs with Mushrooms)",
+      "name_en": "Revuelto de Setas (Spanish Scrambled Eggs with Mushrooms)",
+      "desc_en": "Soft, silky Spanish scrambled eggs folded with garlicky sautéed mushrooms and served over toasted bread.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "ไข่ไก่และเห็ดหอม",
+      "mainIngredient_en": "Eggs and Mushrooms",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "320 kcal",
+      "kcal": 320,
+      "dietaryTags": [
+        "Vegetarian",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_086.webp",
+      "ingredients": [
+        "ไข่ไก่สด: 3 ฟอง",
+        "เห็ดหอมสดและเห็ดนางรมหั่นชิ้น: 180 g",
+        "กระเทียมสับ: 10 g",
+        "น้ำมันมะกอกบริสุทธิ์: 30 ml",
+        "ขนมปังปิ้งกรอบ: 2 แผ่น"
+      ],
+      "ingredients_en": [
+        "Fresh Eggs: 3 pcs",
+        "Sliced Shiitake & Oyster Mushrooms: 180 g",
+        "Minced Garlic: 10 g",
+        "Extra Virgin Olive Oil: 30 ml",
+        "Toasted Bread Slices: 2 slices"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ไข่ไก่สด",
+          "name_en": "Fresh Eggs",
+          "image": "egg.webp",
+          "metric": "3 ฟอง",
+          "imperial": "3 pcs"
+        },
+        {
+          "name_th": "เห็ดหอมสดและเห็ดนางรมหั่นชิ้น",
+          "name_en": "Sliced Shiitake & Oyster Mushrooms",
+          "image": "mushroom.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "กระเทียมสับ",
+          "name_en": "Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "10 g",
+          "imperial": "2 cloves"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "ขนมปังปิ้งกรอบ",
+          "name_en": "Toasted Bread Slices",
+          "image": "bread.webp",
+          "metric": "2 แผ่น",
+          "imperial": "2 slices"
+        }
+      ],
+      "steps": [
+        "ผัดเห็ดรวมและกระเทียมในน้ำมันมะกอกไฟกลางจนเห็ดสุกหอมและน้ำแห้ง",
+        "ลดไฟอ่อน ตอกไข่ไก่ลงกระทะโดยตรง ปรุงรสเกลือและพริกไทย แล้วคนเบาๆ จนไข่จับตัวนุ่มเยิ้ม",
+        "ตักราดบนขนมปังปิ้งกรอบ โรยใบพาร์สลีย์สับแล้วเสิร์ฟร้อนๆ"
+      ],
+      "steps_en": [
+        "Sauté mushrooms and minced garlic in olive oil over medium heat until browned and dry.",
+        "Lower heat, crack eggs directly into the skillet, season with salt and pepper, and stir gently until softly curded.",
+        "Spoon over warm toasted bread, garnish with parsley, and serve immediately."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_087",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "เครปบางสเปนสไตล์กาลิเซีย (ฟีโยอัส)",
+      "title_en": "Filloas (Galician Thin Crepes)",
+      "name_en": "Filloas (Galician Thin Crepes)",
+      "desc_en": "Delicate, lacy Galician breakfast crepes lightly scented with lemon zest and served warm with honey or sugar.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "แป้งสาลีและไข่ไก่",
+      "mainIngredient_en": "Flour and Eggs",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "290 kcal",
+      "kcal": 290,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/es_popular/es_pop_087.webp",
+      "ingredients": [
+        "แป้งสาลีอเนกประสงค์: 120 g",
+        "นมสดรสจืด: 300 ml",
+        "ไข่ไก่: 2 ฟอง",
+        "ผิวเลมอนขูดและน้ำตาลทราย: 25 g",
+        "เนยจืดสำหรับทากระทะ: 15 g"
+      ],
+      "ingredients_en": [
+        "All-Purpose Flour: 120 g",
+        "Whole Milk: 300 ml",
+        "Eggs: 2 pcs",
+        "Lemon Zest & Sugar: 25 g",
+        "Unsalted Butter for Pan: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งสาลีอเนกประสงค์",
+          "name_en": "All-Purpose Flour",
+          "image": "flour.webp",
+          "metric": "120 g",
+          "imperial": "1 cup"
+        },
+        {
+          "name_th": "นมสดรสจืด",
+          "name_en": "Whole Milk",
+          "image": "milk.webp",
+          "metric": "300 ml",
+          "imperial": "1.25 cups"
+        },
+        {
+          "name_th": "ไข่ไก่",
+          "name_en": "Eggs",
+          "image": "egg.webp",
+          "metric": "2 ฟอง",
+          "imperial": "2 pcs"
+        },
+        {
+          "name_th": "ผิวเลมอนขูดและน้ำตาลทราย",
+          "name_en": "Lemon Zest & Sugar",
+          "image": "sugar.webp",
+          "metric": "25 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "เนยจืดสำหรับทากระทะ",
+          "name_en": "Unsalted Butter for Pan",
+          "image": "butter.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "ตีแป้งสาลี นมสด ไข่ไก่ น้ำตาล ผิวเลมอน และเกลือหยิบมือจนเนื้อเนียนเป็นน้ำเหลว พักไว้ 10 นาที",
+        "ทากระทะบางๆ ด้วยเนย ตักแป้งหยอดแล้วกลอกให้เป็นแผ่นบาง ทอดไฟกลางด้านละ 1 นาทีจนขอบเกรียมสวย",
+        "พับหรือม้วนแผ่นเครป โรยน้ำตาลหรือราดน้ำผึ้งแล้วเสิร์ฟอุ่นๆ"
+      ],
+      "steps_en": [
+        "Whisk flour, milk, eggs, sugar, lemon zest, and a pinch of salt into a smooth thin batter and rest 10 minutes.",
+        "Lightly butter a hot skillet, swirl in a thin layer of batter, and cook 1 minute per side until lacy and golden.",
+        "Fold or roll the crepes, dust with sugar or drizzle with honey, and serve warm."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_088",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ขนมปังสเปนแบนอบหน้าผักย่างสไตล์คาตาลัน (โกกาเดอเรกาปเต)",
+      "title_en": "Coca de Recapte (Catalan Roasted Vegetable Flatbread)",
+      "name_en": "Coca de Recapte (Catalan Roasted Vegetable Flatbread)",
+      "desc_en": "Crisp Catalan olive-oil flatbread baked with sweet roasted red peppers, eggplant, and caramelized onions.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "แป้งขนมปังและผักย่าง",
+      "mainIngredient_en": "Flatbread Dough and Roasted Vegetables",
+      "time": "40 นาที",
+      "time_en": "40 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "370 kcal",
+      "kcal": 370,
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_088.webp",
+      "ingredients": [
+        "แป้งพิซซ่าหรือแป้งขนมปังสเปน: 250 g",
+        "พริกหวานแดงหั่นเส้น: 120 g",
+        "มะเขือม่วงหั่นเส้น: 120 g",
+        "หอมใหญ่ซอย: 80 g",
+        "น้ำมันมะกอกบริสุทธิ์: 45 ml"
+      ],
+      "ingredients_en": [
+        "Flatbread or Pizza Dough: 250 g",
+        "Sliced Red Bell Pepper: 120 g",
+        "Sliced Eggplant: 120 g",
+        "Sliced Onion: 80 g",
+        "Extra Virgin Olive Oil: 45 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งพิซซ่าหรือแป้งขนมปังสเปน",
+          "name_en": "Flatbread or Pizza Dough",
+          "image": "flour.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "พริกหวานแดงหั่นเส้น",
+          "name_en": "Sliced Red Bell Pepper",
+          "image": "bell_pepper.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "มะเขือม่วงหั่นเส้น",
+          "name_en": "Sliced Eggplant",
+          "image": "eggplant.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "หอมใหญ่ซอย",
+          "name_en": "Sliced Onion",
+          "image": "onion.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        }
+      ],
+      "steps": [
+        "คลุกพริกหวาน มะเขือม่วง และหอมใหญ่กับน้ำมันมะกอกและเกลือ นำเข้าอบ 200°C ประมาณ 15 นาทีจนนุ่มหอม",
+        "รีดแป้งเป็นแผ่นสี่เหลี่ยมผืนผ้าบางบนถาดอบ ทาน้ำมันมะกอกบางๆ แล้วเรียงผักย่างให้ทั่วหน้า",
+        "นำเข้าอบที่ 210°C อีก 15-18 นาทีจนขอบแป้งกรอบเหลืองทอง ตัดเป็นชิ้นสี่เหลี่ยมเสิร์ฟอุ่นๆ"
+      ],
+      "steps_en": [
+        "Toss sliced red pepper, eggplant, and onion with olive oil and salt, and roast at 200°C (400°F) for 15 minutes until tender.",
+        "Roll dough into a thin rectangle on a baking sheet, brush with olive oil, and arrange the roasted vegetables evenly on top.",
+        "Bake at 210°C (410°F) for 15-18 minutes until crisp and golden, then slice into squares and serve warm."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_089",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ขนมปังปิ้งน้ำมันมะกอกและน้ำผึ้งสไตล์อันดาลูเซีย (โตสตาดาเดออาเซย์เต)",
+      "title_en": "Tostada con Aceite (Andalusian Olive Oil Breakfast Toast)",
+      "name_en": "Tostada con Aceite (Andalusian Olive Oil Breakfast Toast)",
+      "desc_en": "Simple southern Spanish morning toast drizzled with fruity extra virgin olive oil, flaky sea salt, and raw honey.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "ขนมปังซาวโดวจ์และน้ำมันมะกอก",
+      "mainIngredient_en": "Crusty Bread and Olive Oil",
+      "time": "8 นาที",
+      "time_en": "8 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "260 kcal",
+      "kcal": 260,
+      "dietaryTags": [
+        "Vegetarian",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_089.webp",
+      "ingredients": [
+        "ขนมปังซาวโดวจ์หรือขนมปังฝรั่งเศสหั่นหนา: 2 แผ่น",
+        "น้ำมันมะกอกบริสุทธิ์พิเศษ: 30 ml",
+        "น้ำผึ้งดอกไม้ป่า: 20 g",
+        "เกลือทะเลเม็ดเกล็ด: 2 g"
+      ],
+      "ingredients_en": [
+        "Thick-Sliced Crusty Bread: 2 slices",
+        "Extra Virgin Olive Oil: 30 ml",
+        "Wildflower Honey: 20 g",
+        "Flaky Sea Salt: 2 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ขนมปังซาวโดวจ์หรือขนมปังฝรั่งเศสหั่นหนา",
+          "name_en": "Thick-Sliced Crusty Bread",
+          "image": "bread.webp",
+          "metric": "2 แผ่น",
+          "imperial": "2 slices"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์พิเศษ",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "น้ำผึ้งดอกไม้ป่า",
+          "name_en": "Wildflower Honey",
+          "image": "honey.webp",
+          "metric": "20 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "เกลือทะเลเม็ดเกล็ด",
+          "name_en": "Flaky Sea Salt",
+          "image": "salt.webp",
+          "metric": "2 g",
+          "imperial": "0.25 tsp"
+        }
+      ],
+      "steps": [
+        "ปิ้งขนมปังจนด้านนอกกรอบเหลืองทองและด้านในยังนุ่ม",
+        "ราดน้ำมันมะกอกบริสุทธิ์พิเศษให้ชุ่มทั่วแผ่นขณะขนมปังยังร้อน",
+        "ราดน้ำผึ้งและโรยเกลือทะเลเกล็ดเล็กน้อย เสิร์ฟทันทีคู่กาแฟร้อน"
+      ],
+      "steps_en": [
+        "Toast thick slices of crusty bread until golden and crisp on the outside.",
+        "Drizzle generously with fruity extra virgin olive oil while the toast is still hot.",
+        "Finish with a drizzle of honey and a pinch of flaky sea salt, and serve immediately with coffee."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.6"
+    },
+    {
+      "recipe_id": "es_pop_090",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "เค้กฟองน้ำเลมอนและโยเกิร์ตสไตล์สเปน (บิซโกโชเดอลิมอน)",
+      "title_en": "Bizcocho de Limón (Spanish Lemon Yogurt Sponge Cake)",
+      "name_en": "Bizcocho de Limón (Spanish Lemon Yogurt Sponge Cake)",
+      "desc_en": "Spain's beloved everyday breakfast sponge cake baked with yogurt, olive oil, and fragrant fresh lemon zest.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "แป้งเค้กและโยเกิร์ต",
+      "mainIngredient_en": "Flour and Yogurt",
+      "time": "45 นาที",
+      "time_en": "45 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "330 kcal",
+      "kcal": 330,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/es_popular/es_pop_090.webp",
+      "ingredients": [
+        "แป้งสาลีอเนกประสงค์และผงฟู: 200 g",
+        "โยเกิร์ตรสธรรมชาติ: 125 g",
+        "ไข่ไก่: 3 ฟอง",
+        "น้ำตาลทราย: 150 g",
+        "น้ำมันมะกอกอ่อนและผิวเลมอนขูด: 80 ml"
+      ],
+      "ingredients_en": [
+        "All-Purpose Flour & Baking Powder: 200 g",
+        "Plain Yogurt: 125 g",
+        "Eggs: 3 pcs",
+        "Granulated Sugar: 150 g",
+        "Mild Olive Oil & Lemon Zest: 80 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งสาลีอเนกประสงค์และผงฟู",
+          "name_en": "All-Purpose Flour & Baking Powder",
+          "image": "flour.webp",
+          "metric": "200 g",
+          "imperial": "1.6 cups"
+        },
+        {
+          "name_th": "โยเกิร์ตรสธรรมชาติ",
+          "name_en": "Plain Yogurt",
+          "image": "yogurt.webp",
+          "metric": "125 g",
+          "imperial": "0.5 cup"
+        },
+        {
+          "name_th": "ไข่ไก่",
+          "name_en": "Eggs",
+          "image": "egg.webp",
+          "metric": "3 ฟอง",
+          "imperial": "3 pcs"
+        },
+        {
+          "name_th": "น้ำตาลทราย",
+          "name_en": "Granulated Sugar",
+          "image": "sugar.webp",
+          "metric": "150 g",
+          "imperial": "0.75 cup"
+        },
+        {
+          "name_th": "น้ำมันมะกอกอ่อนและผิวเลมอนขูด",
+          "name_en": "Mild Olive Oil & Lemon Zest",
+          "image": "lemon.webp",
+          "metric": "80 ml",
+          "imperial": "0.33 cup"
+        }
+      ],
+      "steps": [
+        "ตีไข่ไก่กับน้ำตาลทรายจนฟูสีอ่อน ใส่โยเกิร์ต น้ำมันมะกอก และผิวเลมอนขูดผสมให้เข้ากัน",
+        "ร่อนแป้งและผงฟูลงไป ตะล่อมเบาๆ จนเนื้อเนียนไม่เป็นเม็ด",
+        "เทลงพิมพ์เค้กที่รองกระดาษไข อบที่ 180°C ประมาณ 35 นาทีจนสุกฟู หั่นเสิร์ฟอุ่นๆ"
+      ],
+      "steps_en": [
+        "Beat eggs and sugar until pale and fluffy, then mix in yogurt, olive oil, and fresh lemon zest.",
+        "Sift in flour and baking powder, folding gently until smooth with no lumps.",
+        "Pour into a lined cake pan and bake at 180°C (350°F) for 35 minutes until golden and springy."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_091",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "มะเขือม่วงทอดกรอบราดน้ำผึ้งสไตล์กอร์โดบา (เบเรนเฮนัสกอนเมียล)",
+      "title_en": "Berenjenas con Miel (Crispy Fried Eggplant with Honey)",
+      "name_en": "Berenjenas con Miel (Crispy Fried Eggplant with Honey)",
+      "desc_en": "Andalusian tapas favorite of paper-thin fried eggplant chips drizzled generously with sweet amber honey.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "มะเขือม่วงและน้ำผึ้ง",
+      "mainIngredient_en": "Eggplant and Honey",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "290 kcal",
+      "kcal": 290,
+      "dietaryTags": [
+        "Vegetarian",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_091.webp",
+      "ingredients": [
+        "มะเขือม่วงหั่นแว่นบาง: 250 g",
+        "แป้งสาลีอเนกประสงค์: 60 g",
+        "นมสดหรือน้ำเย็นจัด: 100 ml",
+        "น้ำผึ้งหรือน้ำเชื่อมโมลาส: 40 g",
+        "เกลือทะเล: 3 g"
+      ],
+      "ingredients_en": [
+        "Thinly Sliced Eggplant: 250 g",
+        "All-Purpose Flour: 60 g",
+        "Milk or Ice Water: 100 ml",
+        "Honey or Cane Molasses: 40 g",
+        "Sea Salt: 3 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มะเขือม่วงหั่นแว่นบาง",
+          "name_en": "Thinly Sliced Eggplant",
+          "image": "eggplant.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "แป้งสาลีอเนกประสงค์",
+          "name_en": "All-Purpose Flour",
+          "image": "flour.webp",
+          "metric": "60 g",
+          "imperial": "0.5 cup"
+        },
+        {
+          "name_th": "นมสดหรือน้ำเย็นจัด",
+          "name_en": "Milk or Ice Water",
+          "image": "milk.webp",
+          "metric": "100 ml",
+          "imperial": "0.4 cup"
+        },
+        {
+          "name_th": "น้ำผึ้งหรือน้ำเชื่อมโมลาส",
+          "name_en": "Honey or Cane Molasses",
+          "image": "honey.webp",
+          "metric": "40 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "เกลือทะเล",
+          "name_en": "Sea Salt",
+          "image": "salt.webp",
+          "metric": "3 g",
+          "imperial": "0.5 tsp"
+        }
+      ],
+      "steps": [
+        "แช่มะเขือม่วงหั่นแว่นในนมสดหรือน้ำเกลือเย็น 10 นาที แล้วซับให้แห้ง",
+        "คลุกมะเขือม่วงกับแป้งสาลีบางๆ ทอดในน้ำมันร้อนจัดจนเหลืองกรอบทั้งสองด้านแล้วซับน้ำมัน",
+        "จัดใส่จาน โรยเกลือทะเลเล็กน้อยและราดน้ำผึ้งให้ทั่ว เสิร์ฟทันทีขณะกรอบ"
+      ],
+      "steps_en": [
+        "Soak thinly sliced eggplant in cold milk or salted water for 10 minutes, then pat dry.",
+        "Dust lightly with flour and fry in hot oil until crisp and golden brown on both sides, then drain.",
+        "Arrange on a plate, sprinkle with a pinch of sea salt, drizzle generously with honey, and serve immediately."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_092",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "มันฝรั่งต้มเกลือสไตล์คานารีและซอสโมโฮแดง (ปาปัสอาร์ลูกาดัส)",
+      "title_en": "Papas Arrugadas con Mojo Rojo (Canarian Wrinkled Potatoes)",
+      "name_en": "Papas Arrugadas con Mojo Rojo (Canarian Wrinkled Potatoes)",
+      "desc_en": "Salt-crusted Canarian baby potatoes paired with a bold garlicky red pepper, cumin, and paprika mojo rojo sauce.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "มันฝรั่งลูกเล็ก",
+      "mainIngredient_en": "Baby Potatoes",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "280 kcal",
+      "kcal": 280,
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_092.webp",
+      "ingredients": [
+        "มันฝรั่งลูกเล็กทั้งเปลือก: 400 g",
+        "เกลือทะเลหยาบสำหรับต้ม: 60 g",
+        "พริกหวานแดงและกระเทียม: 80 g",
+        "ผงปาปริก้าและยี่หร่าป่น: 8 g",
+        "น้ำมันมะกอกบริสุทธิ์และน้ำส้มสายชู: 60 ml"
+      ],
+      "ingredients_en": [
+        "Whole Baby Potatoes: 400 g",
+        "Coarse Sea Salt (for Boiling): 60 g",
+        "Red Bell Pepper & Garlic: 80 g",
+        "Paprika & Ground Cumin: 8 g",
+        "Olive Oil & Wine Vinegar: 60 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มันฝรั่งลูกเล็กทั้งเปลือก",
+          "name_en": "Whole Baby Potatoes",
+          "image": "potato.webp",
+          "metric": "400 g",
+          "imperial": "14 oz"
+        },
+        {
+          "name_th": "เกลือทะเลหยาบสำหรับต้ม",
+          "name_en": "Coarse Sea Salt (for Boiling)",
+          "image": "salt.webp",
+          "metric": "60 g",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "พริกหวานแดงและกระเทียม",
+          "name_en": "Red Bell Pepper & Garlic",
+          "image": "bell_pepper.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ผงปาปริก้าและยี่หร่าป่น",
+          "name_en": "Paprika & Ground Cumin",
+          "image": "paprika.webp",
+          "metric": "8 g",
+          "imperial": "1.5 tsp"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์และน้ำส้มสายชู",
+          "name_en": "Olive Oil & Wine Vinegar",
+          "image": "olive_oil.webp",
+          "metric": "60 ml",
+          "imperial": "4 tbsp"
+        }
+      ],
+      "steps": [
+        "ต้มมันฝรั่งลูกเล็กกับน้ำพอท่วมและเกลือทะเลหยาบประมาณ 18 นาทีจนสุก แล้วเทน้ำออกให้หมด",
+        "นำหม้อมันฝรั่งตั้งไฟอ่อนต่ออีก 2 นาที เขย่าเบาๆ จนเปลือกมันฝรั่งแห้งย่นและมีคราบเกลือบางๆ เคลือบ",
+        "ปั่นพริกหวานแดง กระเทียม ปาปริก้า ยี่หร่า น้ำมันมะกอก และน้ำส้มสายชูเป็นซอสโมโฮแดง เสิร์ฟจิ้มคู่กับมันฝรั่งอุ่นๆ"
+      ],
+      "steps_en": [
+        "Boil baby potatoes in just enough water with coarse sea salt for 18 minutes until tender, then drain completely.",
+        "Return the pot to low heat for 2 minutes, shaking gently until the skins wrinkle with a light white salt crust.",
+        "Blend red pepper, garlic, paprika, cumin, olive oil, and vinegar into mojo rojo sauce, and serve with the warm potatoes."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_093",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "ทาปาสเสียบไม้มะกอก แองโชวี และพริกดองสไตล์บาสก์ (กิลดา)",
+      "title_en": "Gilda (Basque Olive, Anchovy & Pepper Pintxo)",
+      "name_en": "Gilda (Basque Olive, Anchovy & Pepper Pintxo)",
+      "desc_en": "San Sebastián's iconic no-cook pintxo skewering plump green olives, pickled guindilla peppers, and salty anchovies.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "มะกอกเขียวและแองโชวี",
+      "mainIngredient_en": "Green Olives and Anchovies",
+      "time": "8 นาที",
+      "time_en": "8 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "140 kcal",
+      "kcal": 140,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Keto",
+        "Low-Carb"
+      ],
+      "image": "images/packs/es_popular/es_pop_093.webp",
+      "ingredients": [
+        "มะกอกเขียวไร้เมล็ด: 12 ลูก",
+        "ปลาแองโชวีในน้ำมันมะกอก: 6 ชิ้น",
+        "พริกเขียวดองหรือพริกดองเปรี้ยว: 6 เม็ด",
+        "น้ำมันมะกอกบริสุทธิ์สำหรับราด: 15 ml"
+      ],
+      "ingredients_en": [
+        "Pitted Green Olives: 12 pcs",
+        "Oil-Packed Anchovy Fillets: 6 pcs",
+        "Pickled Green Peppers: 6 pcs",
+        "Extra Virgin Olive Oil: 15 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มะกอกเขียวไร้เมล็ด",
+          "name_en": "Pitted Green Olives",
+          "image": "olives.webp",
+          "metric": "12 ลูก",
+          "imperial": "12 pcs"
+        },
+        {
+          "name_th": "ปลาแองโชวีในน้ำมันมะกอก",
+          "name_en": "Oil-Packed Anchovy Fillets",
+          "image": "anchovy.webp",
+          "metric": "6 ชิ้น",
+          "imperial": "6 fillets"
+        },
+        {
+          "name_th": "พริกเขียวดองหรือพริกดองเปรี้ยว",
+          "name_en": "Pickled Green Peppers",
+          "image": "pickled_chili.webp",
+          "metric": "6 เม็ด",
+          "imperial": "6 pcs"
+        },
+        {
+          "name_th": "น้ำมันมะกอกบริสุทธิ์สำหรับราด",
+          "name_en": "Extra Virgin Olive Oil",
+          "image": "olive_oil.webp",
+          "metric": "15 ml",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "ซับน้ำดองจากมะกอกเขียวและพริกเขียวดองให้หมาด",
+        "ใช้ไม้จิ้มฟันเสียบมะกอกเขียว พริกเขียวดอง ปลาแองโชวีพับครึ่ง และปิดท้ายด้วยมะกอกเขียวอีก 1 ลูก",
+        "จัดเรียงบนจาน ราดน้ำมันมะกอกบริสุทธิ์เล็กน้อยแล้วเสิร์ฟเย็นเป็นทาปาสเรียกน้ำย่อย"
+      ],
+      "steps_en": [
+        "Pat green olives and pickled green peppers dry.",
+        "Thread a green olive, pickled pepper, folded anchovy fillet, and a second green olive onto each toothpick.",
+        "Arrange on a plate, drizzle lightly with extra virgin olive oil, and serve chilled."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.6"
+    },
+    {
+      "recipe_id": "es_pop_094",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "โครเก็ตไก่ครีมมี่ทอดกรอบสไตล์สเปน (โกรเกตัสเดอโปโย)",
+      "title_en": "Croquetas de Pollo (Spanish Creamy Chicken Croquettes)",
+      "name_en": "Croquetas de Pollo (Spanish Creamy Chicken Croquettes)",
+      "desc_en": "Golden breaded Spanish croquettes filled with a velvety nutmeg-scented chicken béchamel center.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "เนื้อไก่ฉีกและนมสด",
+      "mainIngredient_en": "Shredded Chicken and Milk",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "390 kcal",
+      "kcal": 390,
+      "dietaryTags": [
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_094.webp",
+      "ingredients": [
+        "เนื้อไก่ต้มฉีกละเอียด: 180 g",
+        "เนยจืดและแป้งสาลีอเนกประสงค์: 70 g",
+        "นมสดรสจืด: 300 ml",
+        "เกล็ดขนมปังป่นละเอียด: 80 g",
+        "ไข่ไก่สำหรับชุบทอด: 1 ฟอง"
+      ],
+      "ingredients_en": [
+        "Finely Shredded Cooked Chicken: 180 g",
+        "Butter & All-Purpose Flour: 70 g",
+        "Whole Milk: 300 ml",
+        "Fine Breadcrumbs: 80 g",
+        "Egg (for Breading): 1 pc"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อไก่ต้มฉีกละเอียด",
+          "name_en": "Finely Shredded Cooked Chicken",
+          "image": "chicken.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "เนยจืดและแป้งสาลีอเนกประสงค์",
+          "name_en": "Butter & All-Purpose Flour",
+          "image": "butter.webp",
+          "metric": "70 g",
+          "imperial": "2.5 oz"
+        },
+        {
+          "name_th": "นมสดรสจืด",
+          "name_en": "Whole Milk",
+          "image": "milk.webp",
+          "metric": "300 ml",
+          "imperial": "1.25 cups"
+        },
+        {
+          "name_th": "เกล็ดขนมปังป่นละเอียด",
+          "name_en": "Fine Breadcrumbs",
+          "image": "breadcrumbs.webp",
+          "metric": "80 g",
+          "imperial": "0.7 cup"
+        },
+        {
+          "name_th": "ไข่ไก่สำหรับชุบทอด",
+          "name_en": "Egg (for Breading)",
+          "image": "egg.webp",
+          "metric": "1 ฟอง",
+          "imperial": "1 pc"
+        }
+      ],
+      "steps": [
+        "ผัดเนยและแป้งสาลีไฟอ่อนจนหอม ค่อยๆ เทนมสดคนจนข้นเนียน ใส่ไก่ฉีก เกลือ และลูกจันทน์เทศป่นเล็กน้อย",
+        "พักส่วนผสมให้เย็นและแช่ตู้เย็นจนเซ็ตตัว ปั้นเป็นทรงรีพอดีคำ",
+        "ชุบไข่ไก่และคลุกเกล็ดขนมปัง ทอดในน้ำมันร้อนจนสีทองกรอบทั้งชิ้นแล้วเสิร์ฟร้อนๆ"
+      ],
+      "steps_en": [
+        "Cook butter and flour over low heat, whisk in milk gradually until thick, then fold in shredded chicken, salt, and a pinch of nutmeg.",
+        "Cool and chill the mixture until firm enough to shape into oval croquettes.",
+        "Dip in beaten egg, coat in fine breadcrumbs, and fry in hot oil until crisp and golden brown."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_095",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "พายแป้งทอดไส้ทูน่าและไข่ต้มสไตล์สเปน (เอมปานาดิยัสเดออาตูน)",
+      "title_en": "Empanadillas de Atún (Spanish Crispy Tuna Turnovers)",
+      "name_en": "Empanadillas de Atún (Spanish Crispy Tuna Turnovers)",
+      "desc_en": "Flaky half-moon Spanish pastry turnovers stuffed with savory tomato tuna, sautéed onion, and chopped hard-boiled egg.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "ปลาทูน่าและแผ่นแป้งพาย",
+      "mainIngredient_en": "Tuna and Pastry Rounds",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "360 kcal",
+      "kcal": 360,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_095.webp",
+      "ingredients": [
+        "แผ่นแป้งเกี๊ยวหรือแป้งพายกลม: 10 แผ่น",
+        "ปลาทูน่ากระป๋องสะเด็ดน้ำ: 150 g",
+        "ซอสมะเขือเทศเข้มข้น: 80 g",
+        "ไข่ต้มสับละเอียด: 1 ฟอง",
+        "พริกหวานแดงและหอมใหญ่สับ: 60 g"
+      ],
+      "ingredients_en": [
+        "Round Pastry or Empanada Wrappers: 10 pcs",
+        "Drained Canned Tuna: 150 g",
+        "Tomato Sauce: 80 g",
+        "Chopped Hard-Boiled Egg: 1 pc",
+        "Diced Red Bell Pepper & Onion: 60 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แผ่นแป้งเกี๊ยวหรือแป้งพายกลม",
+          "name_en": "Round Pastry or Empanada Wrappers",
+          "image": "pastry.webp",
+          "metric": "10 แผ่น",
+          "imperial": "10 sheets"
+        },
+        {
+          "name_th": "ปลาทูน่ากระป๋องสะเด็ดน้ำ",
+          "name_en": "Drained Canned Tuna",
+          "image": "tuna.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "ซอสมะเขือเทศเข้มข้น",
+          "name_en": "Tomato Sauce",
+          "image": "tomato_sauce.webp",
+          "metric": "80 g",
+          "imperial": "0.33 cup"
+        },
+        {
+          "name_th": "ไข่ต้มสับละเอียด",
+          "name_en": "Chopped Hard-Boiled Egg",
+          "image": "egg.webp",
+          "metric": "1 ฟอง",
+          "imperial": "1 pc"
+        },
+        {
+          "name_th": "พริกหวานแดงและหอมใหญ่สับ",
+          "name_en": "Diced Red Bell Pepper & Onion",
+          "image": "bell_pepper.webp",
+          "metric": "60 g",
+          "imperial": "2 oz"
+        }
+      ],
+      "steps": [
+        "ผัดหอมใหญ่และพริกหวานจนนุ่ม ใส่ซอสมะเขือเทศ ปลาทูน่า และไข่ต้มสับคลุกเคล้าให้เข้ากัน พักไว้ให้เย็น",
+        "ตักไส้วางกลางแผ่นแป้ง พับครึ่งเป็นรูปพระจันทร์เสี้ยวแล้วใช้ส้อมกดริมแป้งให้แน่น",
+        "ทอดในน้ำมันร้อนไฟกลางจนแป้งพองกรอบสีเหลืองทอง ซับน้ำมันแล้วเสิร์ฟอุ่นๆ"
+      ],
+      "steps_en": [
+        "Sauté onion and red pepper until soft, then stir in tomato sauce, drained tuna, and chopped boiled egg; cool completely.",
+        "Spoon filling onto each pastry round, fold into a half-moon, and crimp the edges firmly with a fork.",
+        "Fry in medium-hot oil until puffed and golden brown, drain, and serve warm."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_096",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "แพนเค้กกุ้งทอดกรอบสไตล์กาดิซ (ตอร์ติยิตัสเดอกามาโรเนส)",
+      "title_en": "Tortillitas de Camarones (Andalusian Crispy Shrimp Fritters)",
+      "name_en": "Tortillitas de Camarones (Andalusian Crispy Shrimp Fritters)",
+      "desc_en": "Paper-thin, ultra-crispy Cádiz chickpea-flour fritters studded with sweet chopped shrimp, spring onion, and parsley.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "กุ้งสับและแป้งถั่วลูกไก่",
+      "mainIngredient_en": "Chopped Shrimp and Chickpea Flour",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "310 kcal",
+      "kcal": 310,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/es_popular/es_pop_096.webp",
+      "ingredients": [
+        "กุ้งสดสับหยาบ: 180 g",
+        "แป้งสาลีและแป้งถั่วลูกไก่ (หรือแป้งทอดกรอบ): 100 g",
+        "ต้นหอมและใบพาร์สลีย์ซอย: 30 g",
+        "น้ำเย็นจัด: 180 ml",
+        "เกลือทะเล: 3 g"
+      ],
+      "ingredients_en": [
+        "Roughly Chopped Shrimp: 180 g",
+        "Wheat & Chickpea Flour: 100 g",
+        "Chopped Spring Onion & Parsley: 30 g",
+        "Ice-Cold Water: 180 ml",
+        "Sea Salt: 3 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "กุ้งสดสับหยาบ",
+          "name_en": "Roughly Chopped Shrimp",
+          "image": "shrimp.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "แป้งสาลีและแป้งถั่วลูกไก่ (หรือแป้งทอดกรอบ)",
+          "name_en": "Wheat & Chickpea Flour",
+          "image": "flour.webp",
+          "metric": "100 g",
+          "imperial": "0.8 cup"
+        },
+        {
+          "name_th": "ต้นหอมและใบพาร์สลีย์ซอย",
+          "name_en": "Chopped Spring Onion & Parsley",
+          "image": "spring_onion.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        },
+        {
+          "name_th": "น้ำเย็นจัด",
+          "name_en": "Ice-Cold Water",
+          "image": "water.webp",
+          "metric": "180 ml",
+          "imperial": "0.75 cup"
+        },
+        {
+          "name_th": "เกลือทะเล",
+          "name_en": "Sea Salt",
+          "image": "salt.webp",
+          "metric": "3 g",
+          "imperial": "0.5 tsp"
+        }
+      ],
+      "steps": [
+        "ผสมแป้ง เกลือ และน้ำเย็นจัดคนให้เป็นแป้งเหลวเนื้อเนียน ใส่กุ้งสับ ต้นหอม และพาร์สลีย์ลงไปคลุก",
+        "ตั้งน้ำมันในกระทะก้นแบนให้ร้อน ตักแป้งหยอดแผ่ให้เป็นแผ่นบางๆ",
+        "ทอดด้านละ 1-2 นาทีจนขอบเป็นลูกไม้กรอบเหลืองทอง ตักซับน้ำมันและเสิร์ฟร้อนๆ"
+      ],
+      "steps_en": [
+        "Whisk flour, salt, and ice-cold water into a thin batter, then fold in chopped shrimp, spring onion, and parsley.",
+        "Heat oil in a wide skillet and spoon in thin rounds of batter.",
+        "Fry 1-2 minutes per side until lacy, golden, and crisp, then drain and serve hot."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_097",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "คัสตาร์ดครีมอบเชยและบิสกิตสไตล์สเปน (นาตียัส)",
+      "title_en": "Natillas (Spanish Cinnamon Vanilla Custard)",
+      "name_en": "Natillas (Spanish Cinnamon Vanilla Custard)",
+      "desc_en": "Silky, spoonable Spanish custard infused with cinnamon stick and lemon peel, traditionally topped with a Maria biscuit.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "นมสดและไข่แดง",
+      "mainIngredient_en": "Milk and Egg Yolks",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "260 kcal",
+      "kcal": 260,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/es_popular/es_pop_097.webp",
+      "ingredients": [
+        "นมสดรสจืด: 500 ml",
+        "ไข่แดง: 4 ฟอง",
+        "น้ำตาลทราย: 80 g",
+        "แป้งข้าวโพด: 15 g",
+        "อบเชยแท่ง ผิวเลมอน และบิสกิตมารี: 4 ชิ้น"
+      ],
+      "ingredients_en": [
+        "Whole Milk: 500 ml",
+        "Egg Yolks: 4 pcs",
+        "Granulated Sugar: 80 g",
+        "Cornstarch: 15 g",
+        "Cinnamon Stick, Lemon Peel & Maria Biscuits: 4 pcs"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "นมสดรสจืด",
+          "name_en": "Whole Milk",
+          "image": "milk.webp",
+          "metric": "500 ml",
+          "imperial": "2.1 cups"
+        },
+        {
+          "name_th": "ไข่แดง",
+          "name_en": "Egg Yolks",
+          "image": "egg.webp",
+          "metric": "4 ฟอง",
+          "imperial": "4 yolks"
+        },
+        {
+          "name_th": "น้ำตาลทราย",
+          "name_en": "Granulated Sugar",
+          "image": "sugar.webp",
+          "metric": "80 g",
+          "imperial": "0.4 cup"
+        },
+        {
+          "name_th": "แป้งข้าวโพด",
+          "name_en": "Cornstarch",
+          "image": "cornstarch.webp",
+          "metric": "15 g",
+          "imperial": "1.5 tbsp"
+        },
+        {
+          "name_th": "อบเชยแท่ง ผิวเลมอน และบิสกิตมารี",
+          "name_en": "Cinnamon Stick, Lemon Peel & Maria Biscuits",
+          "image": "cinnamon.webp",
+          "metric": "4 ชิ้น",
+          "imperial": "4 pcs"
+        }
+      ],
+      "steps": [
+        "ต้มนมสดกับอบเชยแท่งและผิวเลมอนไฟอ่อนพอเดือดขอบหม้อ ยกลงพัก 10 นาทีแล้วกรองออก",
+        "ตีไข่แดง น้ำตาลทราย และแป้งข้าวโพดให้เข้ากัน ค่อยๆ เทนมอุ่นลงผสมแล้วนำขึ้นตั้งไฟอ่อนคนตลอดจนคัสตาร์ดข้นเนียน",
+        "ตักใส่ถ้วย แช่เย็นอย่างน้อย 2 ชั่วโมง ก่อนเสิร์ฟวางบิสกิต 1 แผ่นและโรยผงอบเชยด้านบน"
+      ],
+      "steps_en": [
+        "Scald whole milk with a cinnamon stick and lemon peel, steep 10 minutes, then strain.",
+        "Whisk egg yolks, sugar, and cornstarch together, temper with warm milk, and cook over low heat stirring constantly until thick and silky.",
+        "Pour into ramekins, chill at least 2 hours, and top each with a crisp biscuit and a dusting of cinnamon before serving."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "es_pop_098",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "เครื่องดื่มองุ่นแดงโซดาเลมอนไร้แอลกอฮอล์ (ตินโตเดอเบราโน)",
+      "title_en": "Tinto de Verano Sin Alcohol (Spanish Sparkling Grape Citrus)",
+      "name_en": "Tinto de Verano Sin Alcohol (Spanish Sparkling Grape Citrus)",
+      "desc_en": "Spain's ultra-refreshing summer cooler blending chilled red grape juice with sparkling lemon soda and fresh citrus slices.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "น้ำองุ่นแดงและเลมอนโซดา",
+      "mainIngredient_en": "Red Grape Juice and Lemon Soda",
+      "time": "5 นาที",
+      "time_en": "5 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "120 kcal",
+      "kcal": 120,
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/es_popular/es_pop_098.webp",
+      "ingredients": [
+        "น้ำองุ่นแดง 100% แช่เย็น: 150 ml",
+        "น้ำเลมอนโซดาหรือสไปรท์: 150 ml",
+        "ส้มและเลมอนหั่นแว่น: 4 แว่น",
+        "น้ำแข็งก้อน: 1 ถ้วย"
+      ],
+      "ingredients_en": [
+        "Chilled 100% Red Grape Juice: 150 ml",
+        "Sparkling Lemon Soda: 150 ml",
+        "Sliced Orange & Lemon: 4 slices",
+        "Ice Cubes: 1 cup"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "น้ำองุ่นแดง 100% แช่เย็น",
+          "name_en": "Chilled 100% Red Grape Juice",
+          "image": "grape.webp",
+          "metric": "150 ml",
+          "imperial": "5 fl oz"
+        },
+        {
+          "name_th": "น้ำเลมอนโซดาหรือสไปรท์",
+          "name_en": "Sparkling Lemon Soda",
+          "image": "soda.webp",
+          "metric": "150 ml",
+          "imperial": "5 fl oz"
+        },
+        {
+          "name_th": "ส้มและเลมอนหั่นแว่น",
+          "name_en": "Sliced Orange & Lemon",
+          "image": "orange.webp",
+          "metric": "4 แว่น",
+          "imperial": "4 slices"
+        },
+        {
+          "name_th": "น้ำแข็งก้อน",
+          "name_en": "Ice Cubes",
+          "image": "ice.webp",
+          "metric": "1 ถ้วย",
+          "imperial": "1 cup"
+        }
+      ],
+      "steps": [
+        "ใส่น้ำแข็งก้อน ส้มหั่นแว่น และเลมอนหั่นแว่นลงในแก้วทรงสูง",
+        "เทน้ำองุ่นแดงแช่เย็นลงไปครึ่งแก้ว ตามด้วยน้ำเลมอนโซดาจนเต็ม",
+        "คนเบาๆ 1 ครั้งให้เข้ากันและเสิร์ฟเย็นทันที"
+      ],
+      "steps_en": [
+        "Fill a tall glass with ice cubes and fresh orange and lemon slices.",
+        "Pour in chilled red grape juice halfway, then top up with sparkling lemon soda.",
+        "Stir once gently and serve ice-cold immediately."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "es_pop_099",
+      "packId": "es_popular",
+      "country": "ES",
+      "cuisine_th": "สเปน",
+      "cuisine_en": "Spanish",
+      "title": "พุดดิ้งขนมปังคาราเมลสไตล์มูร์เซีย (ปันเดอกาลาตราบา)",
+      "title_en": "Pan de Calatrava (Spanish Caramel Bread Pudding)",
+      "name_en": "Pan de Calatrava (Spanish Caramel Bread Pudding)",
+      "desc_en": "Velvety Murcian baked flan-style bread pudding drenched in glossy amber caramel with hints of lemon and cinnamon.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "ขนมปังและนมสด",
+      "mainIngredient_en": "Bread and Milk",
+      "time": "55 นาที",
+      "time_en": "55 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "350 kcal",
+      "kcal": 350,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/es_popular/es_pop_099.webp",
+      "ingredients": [
+        "ขนมปังเนื้อนุ่มหรือบริยอชหั่นเต๋า: 150 g",
+        "นมสดรสจืด: 450 ml",
+        "ไข่ไก่: 4 ฟอง",
+        "น้ำตาลทราย (สำหรับคัสตาร์ดและคาราเมล): 150 g",
+        "ผิวเลมอนและอบเชยแท่ง: 1 ชุด"
+      ],
+      "ingredients_en": [
+        "Cubed Soft Bread or Brioche: 150 g",
+        "Whole Milk: 450 ml",
+        "Eggs: 4 pcs",
+        "Granulated Sugar (Custard & Caramel): 150 g",
+        "Lemon Peel & Cinnamon Stick: 1 set"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ขนมปังเนื้อนุ่มหรือบริยอชหั่นเต๋า",
+          "name_en": "Cubed Soft Bread or Brioche",
+          "image": "bread.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "นมสดรสจืด",
+          "name_en": "Whole Milk",
+          "image": "milk.webp",
+          "metric": "450 ml",
+          "imperial": "1.9 cups"
+        },
+        {
+          "name_th": "ไข่ไก่",
+          "name_en": "Eggs",
+          "image": "egg.webp",
+          "metric": "4 ฟอง",
+          "imperial": "4 pcs"
+        },
+        {
+          "name_th": "น้ำตาลทราย (สำหรับคัสตาร์ดและคาราเมล)",
+          "name_en": "Granulated Sugar (Custard & Caramel)",
+          "image": "sugar.webp",
+          "metric": "150 g",
+          "imperial": "0.75 cup"
+        },
+        {
+          "name_th": "ผิวเลมอนและอบเชยแท่ง",
+          "name_en": "Lemon Peel & Cinnamon Stick",
+          "image": "cinnamon.webp",
+          "metric": "1 ชุด",
+          "imperial": "1 set"
+        }
+      ],
+      "steps": [
+        "เคี่ยวน้ำตาล 70 กรัมกับน้ำเล็กน้อยจนเป็นคาราเมลสีอำพัน เทเคลือบก้นพิมพ์อบแล้วพักไว้",
+        "อุ่นนมสดกับผิวเลมอนและอบเชยแท่งจนหอม กรองออกแล้วผสมกับไข่ไก่และน้ำตาลที่เหลือ",
+        "เรียงขนมปังหั่นเต๋าลงในพิมพ์คาราเมล เทส่วนผสมคัสตาร์ดลงให้ชุ่ม นำเข้าอบรองน้ำร้อนที่ 170°C ประมาณ 45 นาทีจนเซ็ตตัว",
+        "พักให้เย็นและแช่ตู้เย็นอย่างน้อย 3 ชั่วโมง ก่อนคว่ำออกจากพิมพ์ตัดเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Melt 70 g sugar with a splash of water into amber caramel and coat the bottom of a loaf pan.",
+        "Warm milk with lemon peel and cinnamon stick, strain, and whisk with eggs and the remaining sugar.",
+        "Place cubed bread in the caramel-lined pan, pour custard over, and bake in a water bath at 170°C (340°F) for 45 minutes until set.",
+        "Cool completely and chill at least 3 hours before unmolding and slicing to serve."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
     }
   ]
 };

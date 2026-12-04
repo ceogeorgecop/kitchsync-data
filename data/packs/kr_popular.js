@@ -1,4 +1,4 @@
-// KitchSync Master Pack: kr_popular (62 recipes)
+// KitchSync Master Pack: kr_popular (100 recipes)
 window.KITCHSYNC_PACK_DATA = window.KITCHSYNC_PACK_DATA || {};
 window.KITCHSYNC_PACK_DATA.kr_popular = {
   "pack_id": "korean_popular_48",
@@ -8,8 +8,8 @@ window.KITCHSYNC_PACK_DATA.kr_popular = {
     "th": "เกาหลี",
     "en": "Korean"
   },
-  "version": "2026.11.26.1",
-  "total_recipes": 62,
+  "version": "2026.12.04.2",
+  "total_recipes": 100,
   "recipes": [
     {
       "recipe_id": "kr_pop_001",
@@ -5031,6 +5031,3871 @@ window.KITCHSYNC_PACK_DATA.kr_popular = {
         "Preheat a walnut-shaped mold or takoyaki pan, fill halfway with batter, and place red bean paste and roasted walnut pieces in the center.",
         "Top with more batter and bake or griddle over low heat until golden brown and fragrant on both sides.",
         "Serve warm for tender sponge cake paired with smooth red bean and nutty walnut crunch."
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_059",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ไข่ดองซีอิ๊วเกาหลี (มายักคเยรัน)",
+      "title_en": "Korean Marinated Soft-Boiled Eggs (Mayak Gyeran)",
+      "name_en": "Korean Marinated Soft-Boiled Eggs (Mayak Gyeran)",
+      "desc_en": "Jammy soft-boiled eggs marinated overnight in a savory-sweet soy sauce infused with garlic, scallions, chili, and toasted sesame seeds.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "ไข่ไก่",
+      "mainIngredient_en": "Egg",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "260 kcal",
+      "kcal": 260,
+      "dietaryTags": [
+        "Vegetarian",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_059.webp",
+      "ingredients": [
+        "ไข่ไก่: 6 ฟอง",
+        "ซอสถั่วเหลืองเกาหลี: 100 ml",
+        "น้ำเชื่อมหรือน้ำผึ้ง: 45 ml",
+        "กระเทียมสับ: 15 g",
+        "ต้นหอมและพริกซอย: 30 g",
+        "งาขาวคั่ว: 10 g"
+      ],
+      "ingredients_en": [
+        "Eggs: 6 pcs",
+        "Korean Soy Sauce: 100 ml",
+        "Honey or Syrup: 45 ml",
+        "Minced Garlic: 15 g",
+        "Chopped Scallions and Chili: 30 g",
+        "Toasted Sesame Seeds: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ไข่ไก่",
+          "name_en": "Eggs",
+          "image": "egg.webp",
+          "metric": "6 pcs",
+          "imperial": "6 pcs"
+        },
+        {
+          "name_th": "ซอสถั่วเหลืองเกาหลี",
+          "name_en": "Korean Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "100 ml",
+          "imperial": "3.4 fl oz"
+        },
+        {
+          "name_th": "น้ำเชื่อมหรือน้ำผึ้ง",
+          "name_en": "Honey or Syrup",
+          "image": "honey.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "กระเทียมสับ",
+          "name_en": "Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        },
+        {
+          "name_th": "ต้นหอมและพริกซอย",
+          "name_en": "Chopped Scallions and Chili",
+          "image": "scallions.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        },
+        {
+          "name_th": "งาขาวคั่ว",
+          "name_en": "Toasted Sesame Seeds",
+          "image": "sesame_seeds.webp",
+          "metric": "10 g",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "ต้มไข่ไก่ในน้ำเดือดจัด 6 นาทีครึ่ง จากนั้นนำลงแช่น้ำเย็นจัดทันทีแล้วปอกเปลือกอย่างเบามือ",
+        "ผสมซอสถั่วเหลือง น้ำเปล่า 100 มล. น้ำผึ้ง กระเทียมสับ ต้นหอม พริกซอย และงาขาวคั่วในกล่องมีฝาปิด",
+        "วางไข่ต้มลงในน้ำดองให้ท่วม ปิดฝาแช่เย็นอย่างน้อย 4 ชั่วโมงหรือข้ามคืน",
+        "ตักเสิร์ฟคู่ข้าวสวยร้อนๆ ราดน้ำดองและน้ำมันงาเล็กน้อย"
+      ],
+      "steps_en": [
+        "Boil eggs in rapidly boiling water for 6 minutes 30 seconds, plunge immediately into an ice bath, and gently peel.",
+        "Mix soy sauce, 100 ml water, honey, minced garlic, scallions, sliced chili, and toasted sesame seeds in an airtight container.",
+        "Submerge the peeled eggs in the marinade, cover, and refrigerate for at least 4 hours or overnight.",
+        "Serve over hot steamed rice with a spoonful of the marinade and a drizzle of sesame oil."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "จานด่วน",
+        "ทำง่าย"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_060",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ออมุกผัดซอสซีอิ๊วหวาน (ออมุกบกกึม)",
+      "title_en": "Korean Stir-Fried Fish Cakes (Eomuk-bokkeum)",
+      "name_en": "Korean Stir-Fried Fish Cakes (Eomuk-bokkeum)",
+      "desc_en": "Tender Korean fish cake strips stir-fried with onions and carrots in a glossy savory-sweet soy glaze.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "ออมุก (ลูกชิ้นปลาแผ่นเกาหลี)",
+      "mainIngredient_en": "Korean Fish Cake",
+      "time": "12 นาที",
+      "time_en": "12 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "290 kcal",
+      "kcal": 290,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_060.webp",
+      "ingredients": [
+        "ออมุกแผ่นหั่นชิ้น: 200 g",
+        "หอมใหญ่ซอย: 60 g",
+        "แครอทหั่นเส้น: 40 g",
+        "ซอสถั่วเหลือง: 20 ml",
+        "น้ำเชื่อมข้าวโพดหรือน้ำตาล: 15 ml",
+        "น้ำมันงาและงาขาวคั่ว: 10 ml"
+      ],
+      "ingredients_en": [
+        "Sliced Korean Fish Cakes: 200 g",
+        "Sliced Onion: 60 g",
+        "Julienne Carrot: 40 g",
+        "Soy Sauce: 20 ml",
+        "Corn Syrup or Sugar: 15 ml",
+        "Sesame Oil and Sesame Seeds: 10 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ออมุกแผ่นหั่นชิ้น",
+          "name_en": "Sliced Korean Fish Cakes",
+          "image": "fish_cake.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "หอมใหญ่ซอย",
+          "name_en": "Sliced Onion",
+          "image": "onion.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "แครอทหั่นเส้น",
+          "name_en": "Julienne Carrot",
+          "image": "carrot.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        },
+        {
+          "name_th": "ซอสถั่วเหลือง",
+          "name_en": "Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "20 ml",
+          "imperial": "4 tsp"
+        },
+        {
+          "name_th": "น้ำเชื่อมข้าวโพดหรือน้ำตาล",
+          "name_en": "Corn Syrup or Sugar",
+          "image": "honey.webp",
+          "metric": "15 ml",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "น้ำมันงาและงาขาวคั่ว",
+          "name_en": "Sesame Oil and Sesame Seeds",
+          "image": "sesame_oil.webp",
+          "metric": "10 ml",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "ลวกออมุกแผ่นหั่นชิ้นในน้ำร้อน 15 วินาทีเพื่อลดความมันแล้วสะเด็ดน้ำ",
+        "ตั้งกระทะใส่น้ำมันเล็กน้อย ผัดหอมใหญ่และแครอทด้วยไฟกลางจนเริ่มนิ่ม",
+        "ใส่ออมุก ซอสถั่วเหลือง น้ำเชื่อม และน้ำเปล่า 2 ช้อนโต๊ะ ผัดคลุกเคล้าจนซอสเคลือบเงา",
+        "ปิดไฟ ราดน้ำมันงาและโรยงาขาวคั่ว ตักเสิร์ฟเป็นกับข้าวหรือเครื่องเคียง"
+      ],
+      "steps_en": [
+        "Blanch the sliced fish cakes in hot water for 15 seconds to remove excess oil, then drain well.",
+        "Heat a little oil in a skillet and stir-fry the onion and carrot over medium heat until slightly softened.",
+        "Add the fish cakes, soy sauce, syrup, and 2 tablespoons of water, tossing until evenly glazed.",
+        "Turn off the heat, drizzle with sesame oil, sprinkle with sesame seeds, and serve."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "จานด่วน",
+        "เครื่องเคียง"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_061",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ไข่นกกระทาต้มซีอิ๊วเกาหลี (เมชูรีอัลจังโจริม)",
+      "title_en": "Korean Soy-Braised Quail Eggs (Mechurial Jangjorim)",
+      "name_en": "Korean Soy-Braised Quail Eggs (Mechurial Jangjorim)",
+      "desc_en": "Bite-sized quail eggs gently simmered with garlic cloves in a sweet and savory soy sauce glaze.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "ไข่นกกระทา",
+      "mainIngredient_en": "Quail Eggs",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "250 kcal",
+      "kcal": 250,
+      "dietaryTags": [
+        "Vegetarian",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_061.webp",
+      "ingredients": [
+        "ไข่นกกระทาต้มสุกปอกเปลือก: 250 g",
+        "ซอสถั่วเหลือง: 45 ml",
+        "น้ำตาลทรายหรือน้ำผึ้ง: 25 g",
+        "กระเทียมกลีบปอกเปลือก: 25 g",
+        "พริกชี้ฟ้าเขียวหั่นท่อน: 20 g"
+      ],
+      "ingredients_en": [
+        "Peeled Boiled Quail Eggs: 250 g",
+        "Soy Sauce: 45 ml",
+        "Sugar or Honey: 25 g",
+        "Whole Peeled Garlic Cloves: 25 g",
+        "Sliced Green Chili: 20 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ไข่นกกระทาต้มสุกปอกเปลือก",
+          "name_en": "Peeled Boiled Quail Eggs",
+          "image": "egg.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "ซอสถั่วเหลือง",
+          "name_en": "Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "น้ำตาลทรายหรือน้ำผึ้ง",
+          "name_en": "Sugar or Honey",
+          "image": "sugar.webp",
+          "metric": "25 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "กระเทียมกลีบปอกเปลือก",
+          "name_en": "Whole Peeled Garlic Cloves",
+          "image": "garlic.webp",
+          "metric": "25 g",
+          "imperial": "0.9 oz"
+        },
+        {
+          "name_th": "พริกชี้ฟ้าเขียวหั่นท่อน",
+          "name_en": "Sliced Green Chili",
+          "image": "green_chili.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        }
+      ],
+      "steps": [
+        "ตั้งหม้อใส่น้ำเปล่า 200 มล. ซอสถั่วเหลือง และน้ำตาลทราย ต้มให้เดือดจนน้ำตาลละลาย",
+        "ใส่ไข่นกกระทาต้มสุกและกระเทียมกลีบลงไป เคี่ยวด้วยไฟกลางค่อนอ่อน 10-12 นาทีจนไข่สีน้ำตาลสวย",
+        "ใส่พริกชี้ฟ้าเขียวลงต้มต่ออีก 2 นาทีให้น้ำซอสข้นเคลือบเงา",
+        "ตักเสิร์ฟโรยงาขาวคั่ว ทานได้ทั้งร้อนและเย็นคู่กับข้าวสวย"
+      ],
+      "steps_en": [
+        "Combine 200 ml water, soy sauce, and sugar in a saucepan and bring to a boil until dissolved.",
+        "Add the peeled quail eggs and garlic cloves, simmering over medium-low heat for 10-12 minutes until richly colored.",
+        "Toss in the sliced green chili and simmer 2 minutes more until the glaze thickens.",
+        "Sprinkle with toasted sesame seeds and serve warm or chilled alongside steamed rice."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "จานด่วน",
+        "เด็กชอบ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_062",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "มันฝรั่งตุ๋นซอสซีอิ๊วหวาน (คัมจาโจริม)",
+      "title_en": "Korean Soy-Braised Potatoes (Gamja-jorim)",
+      "name_en": "Korean Soy-Braised Potatoes (Gamja-jorim)",
+      "desc_en": "Tender potato cubes braised in a sticky, glossy Korean soy-and-honey glaze finished with sesame oil.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "มันฝรั่ง",
+      "mainIngredient_en": "Potato",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "270 kcal",
+      "kcal": 270,
+      "dietaryTags": [
+        "Vegan",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_062.webp",
+      "ingredients": [
+        "มันฝรั่งหั่นเต๋า: 350 g",
+        "ซอสถั่วเหลือง: 45 ml",
+        "น้ำเชื่อมหรือน้ำตาลทรายแดง: 30 g",
+        "กระเทียมสับ: 10 g",
+        "น้ำมันงาและงาขาวคั่ว: 10 ml"
+      ],
+      "ingredients_en": [
+        "Cubed Potatoes: 350 g",
+        "Soy Sauce: 45 ml",
+        "Syrup or Brown Sugar: 30 g",
+        "Minced Garlic: 10 g",
+        "Sesame Oil and Sesame Seeds: 10 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มันฝรั่งหั่นเต๋า",
+          "name_en": "Cubed Potatoes",
+          "image": "potato.webp",
+          "metric": "350 g",
+          "imperial": "12.3 oz"
+        },
+        {
+          "name_th": "ซอสถั่วเหลือง",
+          "name_en": "Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "น้ำเชื่อมหรือน้ำตาลทรายแดง",
+          "name_en": "Syrup or Brown Sugar",
+          "image": "brown_sugar.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "กระเทียมสับ",
+          "name_en": "Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "น้ำมันงาและงาขาวคั่ว",
+          "name_en": "Sesame Oil and Sesame Seeds",
+          "image": "sesame_oil.webp",
+          "metric": "10 ml",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "ล้างมันฝรั่งหั่นเต๋าเพื่อลดแป้งส่วนเกินแล้วซับให้แห้ง",
+        "ผัดมันฝรั่งกับน้ำมันพืชเล็กน้อยในกระทะไฟกลาง 3 นาทีให้ผิวนอกตึงไม่เละ",
+        "เติมน้ำเปล่า 150 มล. ซอสถั่วเหลือง น้ำตาล และกระเทียมสับ ปิดฝาเคี่ยว 10-12 นาทีจนมันฝรั่งสุกนุ่มและน้ำซอสเหนียวเงา",
+        "ปิดไฟ ราดน้ำมันงาและโรยงาขาวคั่ว เสิร์ฟคู่ข้าวสวย"
+      ],
+      "steps_en": [
+        "Rinse the cubed potatoes to remove excess starch and pat dry.",
+        "Saute the potatoes in a lightly oiled pan over medium heat for 3 minutes so the edges hold their shape.",
+        "Add 150 ml water, soy sauce, sugar, and minced garlic; cover and simmer 10-12 minutes until tender and glazed.",
+        "Remove from heat, drizzle with sesame oil, top with sesame seeds, and serve."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7",
+      "tags": [
+        "เกาหลี",
+        "จานด่วน",
+        "มังสวิรัติ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_063",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "แฮมสแปมผัดกิมจิด่วน (สแปมกิมจิบกกึม)",
+      "title_en": "Quick Korean Spam and Kimchi Stir-Fry (Spam Kimchi-bokkeum)",
+      "name_en": "Quick Korean Spam and Kimchi Stir-Fry (Spam Kimchi-bokkeum)",
+      "desc_en": "Crispy golden Spam slices stir-fried with tangy aged kimchi, onions, and a touch of sesame oil for an effortless weeknight dish.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "แฮมสแปมและกิมจิ",
+      "mainIngredient_en": "Spam & Kimchi",
+      "time": "12 นาที",
+      "time_en": "12 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "410 kcal",
+      "kcal": 410,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_063.webp",
+      "ingredients": [
+        "แฮมสแปมหั่นชิ้น: 180 g",
+        "กิมจิผักกาดขาวหั่นชิ้น: 200 g",
+        "หอมใหญ่ซอย: 60 g",
+        "น้ำตาลทราย: 10 g",
+        "น้ำมันงาและต้นหอมซอย: 15 ml"
+      ],
+      "ingredients_en": [
+        "Sliced Spam: 180 g",
+        "Chopped Napa Cabbage Kimchi: 200 g",
+        "Sliced Onion: 60 g",
+        "Sugar: 10 g",
+        "Sesame Oil and Scallions: 15 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แฮมสแปมหั่นชิ้น",
+          "name_en": "Sliced Spam",
+          "image": "ham.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "กิมจิผักกาดขาวหั่นชิ้น",
+          "name_en": "Chopped Napa Cabbage Kimchi",
+          "image": "kimchi.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "หอมใหญ่ซอย",
+          "name_en": "Sliced Onion",
+          "image": "onion.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "น้ำตาลทราย",
+          "name_en": "Sugar",
+          "image": "sugar.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "น้ำมันงาและต้นหอมซอย",
+          "name_en": "Sesame Oil and Scallions",
+          "image": "sesame_oil.webp",
+          "metric": "15 ml",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "ตั้งกระทะไฟกลาง ทอดแฮมสแปมจนขอบเกรียมกรอบสีทองทั้งสองด้านแล้วดันไว้ข้างกระทะ",
+        "ใส่กิมจิพร้อมน้ำกิมจิเล็กน้อยและหอมใหญ่ซอยลงผัดจนหอมนุ่ม",
+        "เติมน้ำตาลทรายเล็กน้อยเพื่อตัดรสเปรี้ยว ผัดคลุกเคล้าให้เข้ากันกับแฮมสแปม",
+        "ปิดไฟ ราดน้ำมันงาและโรยต้นหอมซอย ตักเสิร์ฟคู่ข้าวสวยร้อนๆ"
+      ],
+      "steps_en": [
+        "Pan-fry the Spam slices over medium heat until golden and crisp at the edges, then push to one side.",
+        "Add the chopped kimchi with a splash of its juice and sliced onion, stir-frying until fragrant and softened.",
+        "Season with a pinch of sugar to balance the tanginess and toss everything together.",
+        "Remove from heat, finish with sesame oil and chopped scallions, and serve with steamed rice."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "จานด่วน",
+        "รสจัด"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_064",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ข้าวคลุกไข่ดาวซีอิ๊วเนยเกาหลี (คเยรันกังจังบับ)",
+      "title_en": "Korean Soy Butter Egg Rice (Gyeran Ganjang-bap)",
+      "name_en": "Korean Soy Butter Egg Rice (Gyeran Ganjang-bap)",
+      "desc_en": "Steaming hot rice topped with a crispy-edged runny fried egg, melting butter, Korean soy sauce, sesame oil, and roasted seaweed.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "ไข่ไก่และข้าวสวย",
+      "mainIngredient_en": "Egg & Rice",
+      "time": "8 นาที",
+      "time_en": "8 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "420 kcal",
+      "kcal": 420,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_064.webp",
+      "ingredients": [
+        "ข้าวสวยร้อนๆ: 200 g",
+        "ไข่ไก่: 2 ฟอง",
+        "เนยจืด: 15 g",
+        "ซอสถั่วเหลืองเกาหลี: 15 ml",
+        "น้ำมันงา: 5 ml",
+        "สาหร่ายเกาหลีโรยหน้า: 10 g"
+      ],
+      "ingredients_en": [
+        "Hot Steamed Rice: 200 g",
+        "Eggs: 2 pcs",
+        "Unsalted Butter: 15 g",
+        "Korean Soy Sauce: 15 ml",
+        "Sesame Oil: 5 ml",
+        "Crumbled Roasted Seaweed: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ข้าวสวยร้อนๆ",
+          "name_en": "Hot Steamed Rice",
+          "image": "rice.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "ไข่ไก่",
+          "name_en": "Eggs",
+          "image": "egg.webp",
+          "metric": "2 pcs",
+          "imperial": "2 pcs"
+        },
+        {
+          "name_th": "เนยจืด",
+          "name_en": "Unsalted Butter",
+          "image": "butter.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "ซอสถั่วเหลืองเกาหลี",
+          "name_en": "Korean Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "15 ml",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "น้ำมันงา",
+          "name_en": "Sesame Oil",
+          "image": "sesame_oil.webp",
+          "metric": "5 ml",
+          "imperial": "1 tsp"
+        },
+        {
+          "name_th": "สาหร่ายเกาหลีโรยหน้า",
+          "name_en": "Crumbled Roasted Seaweed",
+          "image": "seaweed.webp",
+          "metric": "10 g",
+          "imperial": "0.35 oz"
+        }
+      ],
+      "steps": [
+        "ทอดไข่ดาวในกระทะไฟกลางจนไข่ขาวกรอบขอบและไข่แดงยังเยิ้มเป็นยางมะตูม",
+        "ตักข้าวสวยร้อนๆ ใส่ชาม วางเนยจืดลงกลางข้าวเพื่อให้ความร้อนละลายเนย",
+        "วางไข่ดาวลงบนข้าว ราดซอสถั่วเหลืองและน้ำมันงาให้ทั่ว",
+        "โรยสาหร่ายเกาหลีและงาขาวคั่ว คลุกเคล้าให้เข้ากันก่อนทาน"
+      ],
+      "steps_en": [
+        "Fry the eggs over medium heat until the whites are crisp at the edges and the yolks remain runny.",
+        "Scoop hot steamed rice into a bowl and tuck the butter into the center so it melts.",
+        "Top with the fried eggs and drizzle evenly with soy sauce and toasted sesame oil.",
+        "Garnish with crumbled roasted seaweed and sesame seeds, then mix well before eating."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "จานด่วน",
+        "งบน้อย"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_065",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "บะหมี่คลุกซอสเผ็ดเย็นเกาหลี (บิบิมกุกซู)",
+      "title_en": "Korean Spicy Mixed Cold Noodles (Bibim-guksu)",
+      "name_en": "Korean Spicy Mixed Cold Noodles (Bibim-guksu)",
+      "desc_en": "Chilled thin wheat noodles tossed in a bright, sweet-spicy gochujang vinegar sauce with crisp cucumber, kimchi, and a boiled egg.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "เส้นโซมยอนเกาหลี",
+      "mainIngredient_en": "Korean Thin Wheat Noodles",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "390 kcal",
+      "kcal": 390,
+      "dietaryTags": [
+        "Vegetarian",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_065.webp",
+      "ingredients": [
+        "เส้นโซมยอนเกาหลี: 150 g",
+        "ซอสโคชูจัง: 30 g",
+        "น้ำส้มสายชูและน้ำตาลทราย: อย่างละ 15 ml",
+        "แตงกวาซอยและกิมจิสับ: 80 g",
+        "ไข่ต้มผ่าครึ่ง: 1 ฟอง",
+        "น้ำมันงาและงาขาวคั่ว: 10 ml"
+      ],
+      "ingredients_en": [
+        "Korean Somyeon Noodles: 150 g",
+        "Gochujang Paste: 30 g",
+        "Vinegar and Sugar: 15 ml each",
+        "Julienne Cucumber and Chopped Kimchi: 80 g",
+        "Halved Boiled Egg: 1 pc",
+        "Sesame Oil and Sesame Seeds: 10 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เส้นโซมยอนเกาหลี",
+          "name_en": "Korean Somyeon Noodles",
+          "image": "noodles.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "ซอสโคชูจัง",
+          "name_en": "Gochujang Paste",
+          "image": "gochujang.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "น้ำส้มสายชูและน้ำตาลทราย",
+          "name_en": "Vinegar and Sugar",
+          "image": "vinegar.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "แตงกวาซอยและกิมจิสับ",
+          "name_en": "Julienne Cucumber and Chopped Kimchi",
+          "image": "cucumber.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ไข่ต้มผ่าครึ่ง",
+          "name_en": "Halved Boiled Egg",
+          "image": "egg.webp",
+          "metric": "1 pc",
+          "imperial": "1 pc"
+        },
+        {
+          "name_th": "น้ำมันงาและงาขาวคั่ว",
+          "name_en": "Sesame Oil and Sesame Seeds",
+          "image": "sesame_oil.webp",
+          "metric": "10 ml",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "ผสมโคชูจัง น้ำส้มสายชู น้ำตาลทราย น้ำมันงา และน้ำกิมจิเล็กน้อย คนให้เข้ากันเป็นซอสเข้มข้น",
+        "ต้มเส้นโซมยอนในน้ำเดือด 3-4 นาทีจนสุกเหนียวนุ่ม แล้วล้างในน้ำเย็นจัดและบีบน้ำออกให้หมาด",
+        "นำเส้นลงคลุกเคล้ากับซอสและกิมจิสับให้เคลือบทั่วทุกเส้น",
+        "จัดใส่ชาม ท็อปด้วยแตงกวาซอย ไข่ต้มผ่าครึ่ง และงาขาวคั่ว เสิร์ฟเย็นสดชื่น"
+      ],
+      "steps_en": [
+        "Whisk gochujang, vinegar, sugar, sesame oil, and a splash of kimchi juice into a smooth spicy dressing.",
+        "Boil the somyeon noodles for 3-4 minutes until tender, rinse thoroughly in ice-cold water, and squeeze dry.",
+        "Toss the chilled noodles with the sauce and chopped kimchi until evenly coated.",
+        "Plate in a bowl, top with julienne cucumber, halved boiled egg, and sesame seeds, and serve chilled."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "ข้าว/เส้น",
+        "รสจัด"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_066",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ก๋วยเตี๋ยวเส้นสดน้ำซุปหอยและไก่ (คัลกุกซู)",
+      "title_en": "Korean Knife-Cut Noodle Soup (Kalguksu)",
+      "name_en": "Korean Knife-Cut Noodle Soup (Kalguksu)",
+      "desc_en": "Comforting Korean knife-cut wheat noodles simmered in a savory clam and anchovy broth with zucchini, carrots, and scallions.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "เส้นคัลกุกซูและหอยลาย",
+      "mainIngredient_en": "Knife-Cut Noodles & Clams",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "430 kcal",
+      "kcal": 430,
+      "dietaryTags": [
+        "Dairy-Free"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_066.webp",
+      "ingredients": [
+        "เส้นคัลกุกซูสดหรือแห้ง: 200 g",
+        "หอยลายหรือหอยตลับล้างสะอาด: 200 g",
+        "ซูกินีและแครอทหั่นเส้น: 100 g",
+        "น้ำซุปปลาแห้งและสาหร่ายคอมบุ: 800 ml",
+        "กระเทียมสับและซีอิ๊วซุปเกาหลี: 20 ml",
+        "ต้นหอมซอยและสาหร่ายอบ: 15 g"
+      ],
+      "ingredients_en": [
+        "Kalguksu Wheat Noodles: 200 g",
+        "Fresh Clams: 200 g",
+        "Julienne Zucchini and Carrot: 100 g",
+        "Anchovy Kelp Broth: 800 ml",
+        "Minced Garlic and Soup Soy Sauce: 20 ml",
+        "Scallions and Roasted Seaweed: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เส้นคัลกุกซูสดหรือแห้ง",
+          "name_en": "Kalguksu Wheat Noodles",
+          "image": "noodles.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "หอยลายหรือหอยตลับล้างสะอาด",
+          "name_en": "Fresh Clams",
+          "image": "clams.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "ซูกินีและแครอทหั่นเส้น",
+          "name_en": "Julienne Zucchini and Carrot",
+          "image": "zucchini.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "น้ำซุปปลาแห้งและสาหร่ายคอมบุ",
+          "name_en": "Anchovy Kelp Broth",
+          "image": "broth.webp",
+          "metric": "800 ml",
+          "imperial": "3.4 cups"
+        },
+        {
+          "name_th": "กระเทียมสับและซีอิ๊วซุปเกาหลี",
+          "name_en": "Minced Garlic and Soup Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "20 ml",
+          "imperial": "4 tsp"
+        },
+        {
+          "name_th": "ต้นหอมซอยและสาหร่ายอบ",
+          "name_en": "Scallions and Roasted Seaweed",
+          "image": "scallions.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "ตั้งหม้อต้มน้ำซุปปลาแห้งและสาหร่ายคอมบุให้เดือด ปรุงรสด้วยซีอิ๊วซุปและกระเทียมสับ",
+        "ใส่หอยลายและเส้นคัลกุกซูลงต้มพร้อมกัน 5-6 นาทีจนหอยเปิดฝาและเส้นเหนียวนุ่ม",
+        "ใส่ซูกินีและแครอทหั่นเส้นลงต้มต่ออีก 2 นาที ชิมรสและเติมเกลือเล็กน้อยหากต้องการ",
+        "ตักใส่ชาม โรยต้นหอมซอย พริกไทยดำ และสาหร่ายอบ เสิร์ฟร้อนๆ คู่กิมจิ"
+      ],
+      "steps_en": [
+        "Bring the anchovy-kelp broth to a boil and season with soup soy sauce and minced garlic.",
+        "Add the cleaned clams and kalguksu noodles, simmering for 5-6 minutes until the clams open and noodles are tender.",
+        "Stir in the julienned zucchini and carrot and cook 2 minutes more, adjusting seasoning with salt if needed.",
+        "Ladle into bowls, garnish with scallions, black pepper, and roasted seaweed, and serve hot with kimchi."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "ข้าว/เส้น",
+        "ผู้สูงอายุ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_067",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ซี่โครงหมูย่างหมักซอสเกาหลี (ทเวจีคัลบี)",
+      "title_en": "Korean Marinated Grilled Pork Ribs (Dwaeji-galbi)",
+      "name_en": "Korean Marinated Grilled Pork Ribs (Dwaeji-galbi)",
+      "desc_en": "Juicy pork shoulder and rib cuts marinated in a sweet soy, pear, and garlic sauce, then char-grilled until smoky and caramelized.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "สันคอหมูหรือซี่โครงหมู",
+      "mainIngredient_en": "Pork Ribs / Collar",
+      "time": "30 นาที",
+      "time_en": "30 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "520 kcal",
+      "kcal": 520,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_067.webp",
+      "ingredients": [
+        "สันคอหมูหรือซี่โครงหมูแล่บาง: 400 g",
+        "ซอสถั่วเหลืองเกาหลี: 50 ml",
+        "สาลี่หรือแอปเปิ้ลบดละเอียด: 80 g",
+        "น้ำตาลทรายแดง: 30 g",
+        "กระเทียมสับและน้ำมันงา: 25 g",
+        "ต้นหอมและงาขาวคั่ว: 15 g"
+      ],
+      "ingredients_en": [
+        "Sliced Pork Collar or Ribs: 400 g",
+        "Korean Soy Sauce: 50 ml",
+        "Grated Pear or Apple: 80 g",
+        "Brown Sugar: 30 g",
+        "Minced Garlic and Sesame Oil: 25 g",
+        "Scallions and Sesame Seeds: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "สันคอหมูหรือซี่โครงหมูแล่บาง",
+          "name_en": "Sliced Pork Collar or Ribs",
+          "image": "pork.webp",
+          "metric": "400 g",
+          "imperial": "14 oz"
+        },
+        {
+          "name_th": "ซอสถั่วเหลืองเกาหลี",
+          "name_en": "Korean Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "50 ml",
+          "imperial": "3.4 tbsp"
+        },
+        {
+          "name_th": "สาลี่หรือแอปเปิ้ลบดละเอียด",
+          "name_en": "Grated Pear or Apple",
+          "image": "pear.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "น้ำตาลทรายแดง",
+          "name_en": "Brown Sugar",
+          "image": "brown_sugar.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "กระเทียมสับและน้ำมันงา",
+          "name_en": "Minced Garlic and Sesame Oil",
+          "image": "garlic.webp",
+          "metric": "25 g",
+          "imperial": "0.9 oz"
+        },
+        {
+          "name_th": "ต้นหอมและงาขาวคั่ว",
+          "name_en": "Scallions and Sesame Seeds",
+          "image": "scallions.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "บั้งเนื้อหมูเป็นตารางตื้นๆ เพื่อให้ซอสซึมเข้าเนื้อและสุกเร็ว",
+        "ผสมซอสถั่วเหลือง สาลี่บด น้ำตาลทรายแดง กระเทียมสับ น้ำมันงา และพริกไทย หมักหมูไว้อย่างน้อย 30 นาที",
+        "ย่างบนเตาถ่านหรือกระทะย่างไฟกลางค่อนแรง พลิกกลับบ่อยๆ จนสุกหอมเกรียมคาราเมลเล็กน้อย",
+        "ตัดเป็นชิ้นพอดีคำ โรยงาขาวคั่วและต้นหอมซอย เสิร์ฟคู่ผักกาดหอมและซัมจัง"
+      ],
+      "steps_en": [
+        "Score the pork slices lightly in a crisscross pattern so the marinade penetrates quickly.",
+        "Combine soy sauce, grated pear, brown sugar, minced garlic, sesame oil, and pepper; marinate the pork for at least 30 minutes.",
+        "Grill over medium-high heat, flipping frequently, until cooked through and nicely caramelized.",
+        "Snip into bite-sized pieces, garnish with sesame seeds and scallions, and serve with lettuce wraps and ssamjang."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "ผัด/ย่าง",
+        "ปาร์ตี้"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_068",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ไก่ย่างซอสเผ็ดชีสเยิ้ม (บุลดักชีส)",
+      "title_en": "Korean Fire Chicken with Melted Cheese (Cheese Buldak)",
+      "name_en": "Korean Fire Chicken with Melted Cheese (Cheese Buldak)",
+      "desc_en": "Fiery gochujang-glazed chicken thighs baked or pan-seared under a bubbling blanket of stretchy mozzarella cheese.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "สะโพกไก่และชีสมอสซาเรลล่า",
+      "mainIngredient_en": "Chicken Thigh & Mozzarella",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "540 kcal",
+      "kcal": 540,
+      "dietaryTags": [
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_068.webp",
+      "ingredients": [
+        "สะโพกไก่หั่นชิ้น: 350 g",
+        "ชีสมอสซาเรลล่าขูด: 150 g",
+        "ซอสโคชูจังและพริกป่นเกาหลี: 40 g",
+        "ซอสถั่วเหลืองและน้ำผึ้ง: 35 ml",
+        "กระเทียมสับและขิงสับ: 20 g",
+        "ต้นหอมซอย: 15 g"
+      ],
+      "ingredients_en": [
+        "Bite-Sized Chicken Thighs: 350 g",
+        "Shredded Mozzarella Cheese: 150 g",
+        "Gochujang and Korean Chili Flakes: 40 g",
+        "Soy Sauce and Honey: 35 ml",
+        "Minced Garlic and Ginger: 20 g",
+        "Chopped Scallions: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "สะโพกไก่หั่นชิ้น",
+          "name_en": "Bite-Sized Chicken Thighs",
+          "image": "chicken.webp",
+          "metric": "350 g",
+          "imperial": "12.3 oz"
+        },
+        {
+          "name_th": "ชีสมอสซาเรลล่าขูด",
+          "name_en": "Shredded Mozzarella Cheese",
+          "image": "mozzarella.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "ซอสโคชูจังและพริกป่นเกาหลี",
+          "name_en": "Gochujang and Korean Chili Flakes",
+          "image": "gochujang.webp",
+          "metric": "40 g",
+          "imperial": "2.5 tbsp"
+        },
+        {
+          "name_th": "ซอสถั่วเหลืองและน้ำผึ้ง",
+          "name_en": "Soy Sauce and Honey",
+          "image": "soy_sauce.webp",
+          "metric": "35 ml",
+          "imperial": "2.3 tbsp"
+        },
+        {
+          "name_th": "กระเทียมสับและขิงสับ",
+          "name_en": "Minced Garlic and Ginger",
+          "image": "garlic.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        },
+        {
+          "name_th": "ต้นหอมซอย",
+          "name_en": "Chopped Scallions",
+          "image": "scallions.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "ผสมโคชูจัง พริกป่นเกาหลี ซอสถั่วเหลือง น้ำผึ้ง กระเทียม และขิงสับ คลุกกับสะโพกไก่พักไว้ 15 นาที",
+        "ผัดไก่ในกระทะเหล็กหรือกระทะเทฟลอนด้วยไฟกลางจนไก่สุกและซอสเคลือบเข้มข้น",
+        "โรยชีสมอสซาเรลล่าให้ทั่วหน้า ปิดฝาหรี่ไฟอ่อน 3-4 นาทีจนชีสละลายเยิ้ม",
+        "โรยต้นหอมซอย เสิร์ฟร้อนๆ ยกทั้งกระทะ"
+      ],
+      "steps_en": [
+        "Mix gochujang, Korean chili flakes, soy sauce, honey, garlic, and ginger; marinate the chicken pieces for 15 minutes.",
+        "Stir-fry the chicken in a skillet over medium heat until cooked through and thickly glazed.",
+        "Scatter shredded mozzarella generously on top, cover, and cook over low heat for 3-4 minutes until melted and bubbly.",
+        "Garnish with chopped scallions and serve sizzling straight from the pan."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "ผัด/ย่าง",
+        "รสจัด"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_069",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "เนื้อย่างซอสสาลี่เกาหลี (แอลเอคัลบี)",
+      "title_en": "Korean LA-Style Grilled Beef Short Ribs (LA Galbi)",
+      "name_en": "Korean LA-Style Grilled Beef Short Ribs (LA Galbi)",
+      "desc_en": "Thin flanken-cut beef short ribs marinated in a fragrant pear, soy, and garlic sauce and seared over high heat.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "ซี่โครงเนื้อวัวติดกระดูก",
+      "mainIngredient_en": "Beef Short Ribs",
+      "time": "30 นาที",
+      "time_en": "30 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "560 kcal",
+      "kcal": 560,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_069.webp",
+      "ingredients": [
+        "ซี่โครงเนื้อวัวหั่นขวางบาง (LA Galbi): 450 g",
+        "ซอสถั่วเหลืองเกาหลี: 60 ml",
+        "สาลี่เกาหลีและหอมใหญ่ปั่น: 100 g",
+        "น้ำตาลทรายแดง: 35 g",
+        "น้ำมันงาและกระเทียมสับ: 25 g",
+        "งาขาวคั่วและต้นหอมซอย: 15 g"
+      ],
+      "ingredients_en": [
+        "Flanken-Cut Beef Short Ribs: 450 g",
+        "Korean Soy Sauce: 60 ml",
+        "Pureed Asian Pear and Onion: 100 g",
+        "Brown Sugar: 35 g",
+        "Sesame Oil and Minced Garlic: 25 g",
+        "Sesame Seeds and Scallions: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ซี่โครงเนื้อวัวหั่นขวางบาง (LA Galbi)",
+          "name_en": "Flanken-Cut Beef Short Ribs",
+          "image": "beef.webp",
+          "metric": "450 g",
+          "imperial": "1 lb"
+        },
+        {
+          "name_th": "ซอสถั่วเหลืองเกาหลี",
+          "name_en": "Korean Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "60 ml",
+          "imperial": "4 tbsp"
+        },
+        {
+          "name_th": "สาลี่เกาหลีและหอมใหญ่ปั่น",
+          "name_en": "Pureed Asian Pear and Onion",
+          "image": "pear.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "น้ำตาลทรายแดง",
+          "name_en": "Brown Sugar",
+          "image": "brown_sugar.webp",
+          "metric": "35 g",
+          "imperial": "2.5 tbsp"
+        },
+        {
+          "name_th": "น้ำมันงาและกระเทียมสับ",
+          "name_en": "Sesame Oil and Minced Garlic",
+          "image": "sesame_oil.webp",
+          "metric": "25 g",
+          "imperial": "0.9 oz"
+        },
+        {
+          "name_th": "งาขาวคั่วและต้นหอมซอย",
+          "name_en": "Sesame Seeds and Scallions",
+          "image": "scallions.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "แช่ซี่โครงเนื้อในน้ำเย็น 15 นาทีเพื่อล้างเศษกระดูกและเลือด จากนั้นซับให้แห้ง",
+        "ผสมซอสถั่วเหลือง สาลี่และหอมใหญ่ปั่น น้ำตาลทรายแดง กระเทียม และน้ำมันงา หมักเนื้อไว้ 1-2 ชั่วโมง",
+        "ย่างบนเตาไฟแรงด้านละ 2-3 นาทีจนเนื้อสุกชุ่มฉ่ำและขอบซอสเกรียมหอม",
+        "ตัดแบ่งตามร่องกระดูก โรยงาขาวคั่วและต้นหอมซอย เสิร์ฟร้อนๆ"
+      ],
+      "steps_en": [
+        "Soak the beef short ribs in cold water for 15 minutes to rinse away bone fragments, then pat dry.",
+        "Whisk soy sauce, pureed pear and onion, brown sugar, garlic, and sesame oil; marinate the ribs for 1-2 hours.",
+        "Grill over high heat for 2-3 minutes per side until juicy and lightly charred.",
+        "Cut between the bones, garnish with sesame seeds and scallions, and serve immediately."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "ผัด/ย่าง",
+        "ปาร์ตี้"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_070",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ไก่ทอดซอสกระเทียมน้ำผึ้งเกาหลี (คังจังชิกเก้น)",
+      "title_en": "Korean Soy Garlic Crispy Chicken (Ganjang Chicken)",
+      "name_en": "Korean Soy Garlic Crispy Chicken (Ganjang Chicken)",
+      "desc_en": "Double-fried ultra-crispy Korean chicken wings brushed with a glossy, aromatic soy-garlic honey glaze.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "ปีกไก่",
+      "mainIngredient_en": "Chicken Wings",
+      "time": "30 นาที",
+      "time_en": "30 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "490 kcal",
+      "kcal": 490,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_070.webp",
+      "ingredients": [
+        "ปีกไก่กลางและน่องเล็ก: 450 g",
+        "แป้งมันฝรั่งหรือแป้งข้าวโพด: 80 g",
+        "ซอสถั่วเหลืองเกาหลี: 45 ml",
+        "น้ำผึ้งและน้ำตาลทรายแดง: 40 g",
+        "กระเทียมสับละเอียด: 25 g",
+        "งาขาวคั่ว: 10 g"
+      ],
+      "ingredients_en": [
+        "Chicken Wings and Drumettes: 450 g",
+        "Potato Starch or Cornstarch: 80 g",
+        "Korean Soy Sauce: 45 ml",
+        "Honey and Brown Sugar: 40 g",
+        "Finely Minced Garlic: 25 g",
+        "Toasted Sesame Seeds: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ปีกไก่กลางและน่องเล็ก",
+          "name_en": "Chicken Wings and Drumettes",
+          "image": "chicken.webp",
+          "metric": "450 g",
+          "imperial": "1 lb"
+        },
+        {
+          "name_th": "แป้งมันฝรั่งหรือแป้งข้าวโพด",
+          "name_en": "Potato Starch or Cornstarch",
+          "image": "cornstarch.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ซอสถั่วเหลืองเกาหลี",
+          "name_en": "Korean Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "น้ำผึ้งและน้ำตาลทรายแดง",
+          "name_en": "Honey and Brown Sugar",
+          "image": "honey.webp",
+          "metric": "40 g",
+          "imperial": "2.5 tbsp"
+        },
+        {
+          "name_th": "กระเทียมสับละเอียด",
+          "name_en": "Finely Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "25 g",
+          "imperial": "0.9 oz"
+        },
+        {
+          "name_th": "งาขาวคั่ว",
+          "name_en": "Toasted Sesame Seeds",
+          "image": "sesame_seeds.webp",
+          "metric": "10 g",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "คลุกปีกไก่กับเกลือ พริกไทย และแป้งมันฝรั่งให้เคลือบทั่วทุกชิ้น",
+        "ทอดไก่ในน้ำมันร้อนรอบแรก 6 นาทีแล้วพักขึ้น 2 นาที จากนั้นทอดซ้ำรอบสองอีก 2-3 นาทีจนกรอบสนิท",
+        "เคี่ยวซอสถั่วเหลือง น้ำผึ้ง น้ำตาลทรายแดง กระเทียมสับ และน้ำเปล่า 2 ช้อนโต๊ะจนเริ่มข้นเหนียว",
+        "นำไก่ทอดลงคลุกซอสเร็วๆ ให้เคลือบเงา โรยงาขาวคั่ว เสิร์ฟทันทีคู่ไชเท้าดอง"
+      ],
+      "steps_en": [
+        "Season the chicken wings with salt and pepper, then coat evenly in potato starch.",
+        "Deep-fry for 6 minutes, rest for 2 minutes, then fry a second time for 2-3 minutes until ultra-crispy.",
+        "Simmer soy sauce, honey, brown sugar, minced garlic, and 2 tablespoons water until syrupy.",
+        "Toss the hot wings quickly in the glaze, sprinkle with sesame seeds, and serve immediately with pickled radish."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "ผัด/ย่าง",
+        "เด็กชอบ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_071",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "หมูสามชั้นผัดถั่วงอกซอสเผ็ดเกาหลี (คงบุล)",
+      "title_en": "Korean Pork Belly and Bean Sprout Stir-Fry (Kongbul)",
+      "name_en": "Korean Pork Belly and Bean Sprout Stir-Fry (Kongbul)",
+      "desc_en": "Thinly sliced pork belly stir-fried over crisp soybean sprouts in a bold gochujang-garlic sauce.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "หมูสามชั้นสไลซ์และถั่วงอกหัวโต",
+      "mainIngredient_en": "Pork Belly & Bean Sprouts",
+      "time": "18 นาที",
+      "time_en": "18 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "460 kcal",
+      "kcal": 460,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_071.webp",
+      "ingredients": [
+        "หมูสามชั้นสไลซ์บาง: 250 g",
+        "ถั่วงอกหัวโต: 250 g",
+        "ซอสโคชูจังและพริกป่นเกาหลี: 35 g",
+        "ซอสถั่วเหลืองและน้ำตาล: 30 ml",
+        "หอมใหญ่และต้นหอมหั่นท่อน: 80 g",
+        "กระเทียมสับและน้ำมันงา: 15 g"
+      ],
+      "ingredients_en": [
+        "Thinly Sliced Pork Belly: 250 g",
+        "Soybean Sprouts: 250 g",
+        "Gochujang and Korean Chili Flakes: 35 g",
+        "Soy Sauce and Sugar: 30 ml",
+        "Sliced Onion and Scallions: 80 g",
+        "Minced Garlic and Sesame Oil: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "หมูสามชั้นสไลซ์บาง",
+          "name_en": "Thinly Sliced Pork Belly",
+          "image": "pork_belly.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "ถั่วงอกหัวโต",
+          "name_en": "Soybean Sprouts",
+          "image": "bean_sprouts.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "ซอสโคชูจังและพริกป่นเกาหลี",
+          "name_en": "Gochujang and Korean Chili Flakes",
+          "image": "gochujang.webp",
+          "metric": "35 g",
+          "imperial": "2.3 tbsp"
+        },
+        {
+          "name_th": "ซอสถั่วเหลืองและน้ำตาล",
+          "name_en": "Soy Sauce and Sugar",
+          "image": "soy_sauce.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "หอมใหญ่และต้นหอมหั่นท่อน",
+          "name_en": "Sliced Onion and Scallions",
+          "image": "onion.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "กระเทียมสับและน้ำมันงา",
+          "name_en": "Minced Garlic and Sesame Oil",
+          "image": "garlic.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "ผสมโคชูจัง พริกป่นเกาหลี ซอสถั่วเหลือง น้ำตาล และกระเทียมสับเตรียมไว้เป็นซอสผัด",
+        "วางถั่วงอกหัวโตลงก้นกระทะกว้าง วางหมูสามชั้นสไลซ์ หอมใหญ่ และราดซอสทับด้านบน",
+        "เปิดไฟกลางค่อนแรง ปิดฝาอบ 4 นาทีให้ไอน้ำช่วยให้ถั่วงอกยุบตัว แล้วเปิดฝาผัดคลุกเคล้าให้เข้ากัน",
+        "ใส่ต้นหอมหั่นท่อนและน้ำมันงา ผัดต่ออีก 1 นาทีแล้วตักเสิร์ฟร้อนๆ"
+      ],
+      "steps_en": [
+        "Mix gochujang, Korean chili flakes, soy sauce, sugar, and minced garlic to make the stir-fry sauce.",
+        "Layer the soybean sprouts in a wide skillet, top with sliced pork belly and onion, and spoon the sauce over.",
+        "Cook covered over medium-high heat for 4 minutes until the sprouts wilt, then uncover and stir-fry until the pork is cooked.",
+        "Toss in scallions and sesame oil for 1 minute more and serve piping hot."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "ผัด/ย่าง",
+        "รสจัด"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_072",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ซุปกระดูกหมูมันฝรั่งเกาหลี (คัมจาทัง)",
+      "title_en": "Korean Spicy Pork Bone and Potato Stew (Gamjatang)",
+      "name_en": "Korean Spicy Pork Bone and Potato Stew (Gamjatang)",
+      "desc_en": "Hearty Korean stew of fall-off-the-bone pork neck bones simmered with potatoes, napa cabbage, and nutty perilla seed powder.",
+      "category": "ซุป/แกง",
+      "universalCategory": "soups_curries",
+      "mainIngredient": "กระดูกเล้งหมูและมันฝรั่ง",
+      "mainIngredient_en": "Pork Neck Bones & Potatoes",
+      "time": "60 นาที",
+      "time_en": "60 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "510 kcal",
+      "kcal": 510,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_072.webp",
+      "ingredients": [
+        "กระดูกเล้งหมูติดเนื้อ: 600 g",
+        "มันฝรั่งปอกเปลือกผ่าครึ่ง: 250 g",
+        "ผักกาดขาวหั่นท่อน: 150 g",
+        "เต้าเจี้ยวเกาหลีและพริกป่นเกาหลี: 45 g",
+        "กระเทียมสับและขิงทุบ: 25 g",
+        "งาขี้ม่อนคั่วบดและต้นหอม: 25 g"
+      ],
+      "ingredients_en": [
+        "Meaty Pork Neck Bones: 600 g",
+        "Halved Peeled Potatoes: 250 g",
+        "Roughly Chopped Napa Cabbage: 150 g",
+        "Doenjang and Korean Chili Flakes: 45 g",
+        "Minced Garlic and Crushed Ginger: 25 g",
+        "Ground Perilla Seeds and Scallions: 25 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "กระดูกเล้งหมูติดเนื้อ",
+          "name_en": "Meaty Pork Neck Bones",
+          "image": "pork.webp",
+          "metric": "600 g",
+          "imperial": "1.3 lb"
+        },
+        {
+          "name_th": "มันฝรั่งปอกเปลือกผ่าครึ่ง",
+          "name_en": "Halved Peeled Potatoes",
+          "image": "potato.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "ผักกาดขาวหั่นท่อน",
+          "name_en": "Roughly Chopped Napa Cabbage",
+          "image": "napa_cabbage.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "เต้าเจี้ยวเกาหลีและพริกป่นเกาหลี",
+          "name_en": "Doenjang and Korean Chili Flakes",
+          "image": "doenjang.webp",
+          "metric": "45 g",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "กระเทียมสับและขิงทุบ",
+          "name_en": "Minced Garlic and Crushed Ginger",
+          "image": "garlic.webp",
+          "metric": "25 g",
+          "imperial": "0.9 oz"
+        },
+        {
+          "name_th": "งาขี้ม่อนคั่วบดและต้นหอม",
+          "name_en": "Ground Perilla Seeds and Scallions",
+          "image": "sesame_seeds.webp",
+          "metric": "25 g",
+          "imperial": "0.9 oz"
+        }
+      ],
+      "steps": [
+        "ต้มกระดูกเล้งในน้ำเดือด 5 นาทีแล้วเทน้ำทิ้ง ล้างคราบเลือดให้สะอาด",
+        "ใส่กระดูกเล้งลงหม้อ เติมน้ำเปล่า 1.5 ลิตร ขิงทุบ และเต้าเจี้ยวเกาหลี ตุ๋นไฟกลางค่อนอ่อน 40 นาทีจนเนื้อเปื่อยนุ่ม",
+        "ใส่มันฝรั่ง ผักกาดขาว พริกป่นเกาหลี และกระเทียมสับ ต้มต่ออีก 15 นาทีจนมันฝรั่งสุกนุ่มและน้ำซุปเข้มข้น",
+        "โรยงาขี้ม่อนคั่วบดและต้นหอมซอยก่อนเสิร์ฟร้อนๆ"
+      ],
+      "steps_en": [
+        "Parboil the pork neck bones for 5 minutes, drain, and rinse thoroughly to remove impurities.",
+        "Place the bones in a pot with 1.5 L water, crushed ginger, and doenjang; simmer over medium-low heat for 40 minutes until tender.",
+        "Add potatoes, napa cabbage, Korean chili flakes, and minced garlic; simmer 15 minutes more until potatoes are tender.",
+        "Finish with ground perilla seeds and chopped scallions, then serve piping hot."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "ซุป/แกง",
+        "รสจัด"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_073",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "แกงไก่เผ็ดมันฝรั่งเกาหลี (ทักบกกึมทัง)",
+      "title_en": "Korean Spicy Braised Chicken Stew (Dakbokkeumtang)",
+      "name_en": "Korean Spicy Braised Chicken Stew (Dakbokkeumtang)",
+      "desc_en": "Succulent bone-in chicken braised with chunky potatoes, carrots, and onions in a rich, glossy gochujang chili broth.",
+      "category": "ซุป/แกง",
+      "universalCategory": "soups_curries",
+      "mainIngredient": "น่องติดสะโพกไก่และมันฝรั่ง",
+      "mainIngredient_en": "Chicken & Potatoes",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "480 kcal",
+      "kcal": 480,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_073.webp",
+      "ingredients": [
+        "สะโพกไก่สับชิ้นใหญ่: 500 g",
+        "มันฝรั่งและแครอทหั่นชิ้นใหญ่: 250 g",
+        "หอมใหญ่และต้นหอมหั่นท่อน: 100 g",
+        "ซอสโคชูจังและพริกป่นเกาหลี: 45 g",
+        "ซอสถั่วเหลืองและน้ำตาล: 45 ml",
+        "กระเทียมสับ: 20 g"
+      ],
+      "ingredients_en": [
+        "Bone-In Chicken Pieces: 500 g",
+        "Chunky Potatoes and Carrots: 250 g",
+        "Onion and Scallions: 100 g",
+        "Gochujang and Korean Chili Flakes: 45 g",
+        "Soy Sauce and Sugar: 45 ml",
+        "Minced Garlic: 20 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "สะโพกไก่สับชิ้นใหญ่",
+          "name_en": "Bone-In Chicken Pieces",
+          "image": "chicken.webp",
+          "metric": "500 g",
+          "imperial": "1.1 lb"
+        },
+        {
+          "name_th": "มันฝรั่งและแครอทหั่นชิ้นใหญ่",
+          "name_en": "Chunky Potatoes and Carrots",
+          "image": "potato.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "หอมใหญ่และต้นหอมหั่นท่อน",
+          "name_en": "Onion and Scallions",
+          "image": "onion.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "ซอสโคชูจังและพริกป่นเกาหลี",
+          "name_en": "Gochujang and Korean Chili Flakes",
+          "image": "gochujang.webp",
+          "metric": "45 g",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "ซอสถั่วเหลืองและน้ำตาล",
+          "name_en": "Soy Sauce and Sugar",
+          "image": "soy_sauce.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "กระเทียมสับ",
+          "name_en": "Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        }
+      ],
+      "steps": [
+        "ลวกไก่ในน้ำเดือด 2 นาทีแล้วเทน้ำทิ้งเพื่อให้น้ำแกงใสสะอาดไม่คาว",
+        "ใส่ไก่ลงหม้อ เติมน้ำเปล่า 500 มล. ซอสโคชูจัง พริกป่นเกาหลี ซอสถั่วเหลือง น้ำตาล และกระเทียมสับ ต้มไฟกลาง 15 นาที",
+        "ใส่มันฝรั่ง แครอท และหอมใหญ่ลงเคี่ยวต่ออีก 15 นาทีจนผักสุกนุ่มและน้ำแกงงวดข้น",
+        "โรยต้นหอมหั่นท่อน ตักเสิร์ฟร้อนๆ คู่ข้าวสวย"
+      ],
+      "steps_en": [
+        "Blanch the chicken pieces in boiling water for 2 minutes and drain for a clean broth.",
+        "Return the chicken to the pot with 500 ml water, gochujang, chili flakes, soy sauce, sugar, and garlic; simmer 15 minutes.",
+        "Add the potatoes, carrots, and onion, braising 15 minutes more until the vegetables are tender and the sauce thickens.",
+        "Top with chopped scallions and serve hot alongside steamed rice."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "ซุป/แกง",
+        "รสจัด"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_074",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ซุปเนื้อวัวตุ๋นน้ำข้นเกาหลี (ซอลลองทัง)",
+      "title_en": "Korean Milky Beef Bone Soup (Seolleongtang)",
+      "name_en": "Korean Milky Beef Bone Soup (Seolleongtang)",
+      "desc_en": "Silky, nourishing Korean beef broth served with tender sliced brisket, delicate somyeon noodles, and plenty of fresh scallions.",
+      "category": "ซุป/แกง",
+      "universalCategory": "soups_curries",
+      "mainIngredient": "เนื้อวัวบริสเก็ตและกระดูกวัว",
+      "mainIngredient_en": "Beef Brisket & Bone Broth",
+      "time": "50 นาที",
+      "time_en": "50 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "390 kcal",
+      "kcal": 390,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_074.webp",
+      "ingredients": [
+        "เนื้อวัวส่วนเสือร้องไห้หรือบริสเก็ต: 350 g",
+        "น้ำซุปกระดูกวัวเข้มข้น: 1000 ml",
+        "เส้นโซมยอนลวกสุก: 80 g",
+        "ต้นหอมซอยปริมาณมาก: 50 g",
+        "เกลือทะเลและพริกไทยดำ: 5 g"
+      ],
+      "ingredients_en": [
+        "Beef Brisket: 350 g",
+        "Rich Beef Bone Broth: 1000 ml",
+        "Cooked Somyeon Noodles: 80 g",
+        "Generous Chopped Scallions: 50 g",
+        "Sea Salt and Black Pepper: 5 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อวัวส่วนเสือร้องไห้หรือบริสเก็ต",
+          "name_en": "Beef Brisket",
+          "image": "beef.webp",
+          "metric": "350 g",
+          "imperial": "12.3 oz"
+        },
+        {
+          "name_th": "น้ำซุปกระดูกวัวเข้มข้น",
+          "name_en": "Rich Beef Bone Broth",
+          "image": "broth.webp",
+          "metric": "1000 ml",
+          "imperial": "4.2 cups"
+        },
+        {
+          "name_th": "เส้นโซมยอนลวกสุก",
+          "name_en": "Cooked Somyeon Noodles",
+          "image": "noodles.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ต้นหอมซอยปริมาณมาก",
+          "name_en": "Generous Chopped Scallions",
+          "image": "scallions.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "เกลือทะเลและพริกไทยดำ",
+          "name_en": "Sea Salt and Black Pepper",
+          "image": "salt.webp",
+          "metric": "5 g",
+          "imperial": "1 tsp"
+        }
+      ],
+      "steps": [
+        "ตุ๋นเนื้อวัวบริสเก็ตในน้ำซุปกระดูกวัวด้วยไฟกลางค่อนอ่อนประมาณ 40 นาทีจนเนื้อนุ่มเปื่อยและน้ำซุปหอมมัน",
+        "ตักเนื้อวัวขึ้นพักให้คลายร้อนแล้วหั่นเป็นแผ่นบางพอดีคำ",
+        "วางเส้นโซมยอนลวกสุกและเนื้อวัวหั่นบางลงในชาม เทน้ำซุปเดือดจัดลงไป",
+        "โรยต้นหอมซอยให้พูนชาม เสิร์ฟพร้อมเกลือทะเล พริกไทยดำ และกิมจิหัวไชเท้า"
+      ],
+      "steps_en": [
+        "Simmer the beef brisket in beef bone broth over medium-low heat for about 40 minutes until fork-tender.",
+        "Remove the brisket, let rest briefly, and slice thinly against the grain.",
+        "Place cooked somyeon noodles and sliced beef in bowls, then ladle the boiling milky broth over top.",
+        "Top generously with chopped scallions and serve with sea salt, black pepper, and radish kimchi."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "ซุป/แกง",
+        "ผู้สูงอายุ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_075",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ยำมะเขือม่วงนึ่งน้ำมันงาเกาหลี (คาจีนามุล)",
+      "title_en": "Korean Steamed Eggplant Salad (Gaji-namul)",
+      "name_en": "Korean Steamed Eggplant Salad (Gaji-namul)",
+      "desc_en": "Silky steamed eggplant strips hand-torn and lightly dressed with soy sauce, garlic, scallions, and fragrant toasted sesame oil.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "มะเขือม่วงยาว",
+      "mainIngredient_en": "Asian Eggplant",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "140 kcal",
+      "kcal": 140,
+      "dietaryTags": [
+        "Vegan",
+        "Dairy-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_075.webp",
+      "ingredients": [
+        "มะเขือม่วงยาว: 300 g",
+        "ซอสถั่วเหลืองเกาหลี: 15 ml",
+        "น้ำมันงา: 10 ml",
+        "กระเทียมสับ: 10 g",
+        "ต้นหอมซอยและงาขาวคั่ว: 20 g"
+      ],
+      "ingredients_en": [
+        "Long Asian Eggplant: 300 g",
+        "Korean Soy Sauce: 15 ml",
+        "Sesame Oil: 10 ml",
+        "Minced Garlic: 10 g",
+        "Scallions and Toasted Sesame Seeds: 20 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มะเขือม่วงยาว",
+          "name_en": "Long Asian Eggplant",
+          "image": "eggplant.webp",
+          "metric": "300 g",
+          "imperial": "10.5 oz"
+        },
+        {
+          "name_th": "ซอสถั่วเหลืองเกาหลี",
+          "name_en": "Korean Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "15 ml",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "น้ำมันงา",
+          "name_en": "Sesame Oil",
+          "image": "sesame_oil.webp",
+          "metric": "10 ml",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "กระเทียมสับ",
+          "name_en": "Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "ต้นหอมซอยและงาขาวคั่ว",
+          "name_en": "Scallions and Toasted Sesame Seeds",
+          "image": "scallions.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        }
+      ],
+      "steps": [
+        "หั่นมะเขือม่วงเป็นท่อนแล้วผ่าครึ่ง นำไปนึ่งในลังถึงน้ำเดือด 6-7 นาทีจนนุ่มแต่ไม่เละ",
+        "พักมะเขือม่วงให้คลายร้อน จากนั้นฉีกเป็นเส้นยาวพอดีคำและบีบน้ำส่วนเกินออกเบาๆ",
+        "คลุกเคล้ามะเขือม่วงกับซอสถั่วเหลือง น้ำมันงา กระเทียมสับ ต้นหอมซอย และงาขาวคั่ว",
+        "จัดใส่จาน เสิร์ฟอุณหภูมิห้องหรือแช่เย็นเล็กน้อย"
+      ],
+      "steps_en": [
+        "Cut the eggplants into lengths, halve lengthwise, and steam over boiling water for 6-7 minutes until tender.",
+        "Let cool slightly, tear into bite-sized strips, and gently squeeze out excess moisture.",
+        "Toss with soy sauce, sesame oil, minced garlic, chopped scallions, and toasted sesame seeds.",
+        "Plate and serve at room temperature or lightly chilled."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7",
+      "tags": [
+        "เกาหลี",
+        "สุขภาพ",
+        "มังสวิรัติ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_076",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ยำหัวไชเท้าซอยพริกป่นเกาหลี (มูแซงแช)",
+      "title_en": "Korean Spicy Shredded Radish Salad (Musaengchae)",
+      "name_en": "Korean Spicy Shredded Radish Salad (Musaengchae)",
+      "desc_en": "Crisp julienned daikon radish tossed with Korean chili flakes, rice vinegar, garlic, and toasted sesame seeds for a refreshing side.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "หัวไชเท้าขาว",
+      "mainIngredient_en": "Daikon Radish",
+      "time": "12 นาที",
+      "time_en": "12 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "110 kcal",
+      "kcal": 110,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_076.webp",
+      "ingredients": [
+        "หัวไชเท้าขาวหั่นเส้น: 350 g",
+        "พริกป่นเกาหลี (โคชูการุ): 15 g",
+        "น้ำส้มสายชูข้าวและน้ำตาล: 25 ml",
+        "น้ำปลาหรือซีอิ๊วขาว: 15 ml",
+        "กระเทียมสับและต้นหอมซอย: 20 g",
+        "งาขาวคั่ว: 5 g"
+      ],
+      "ingredients_en": [
+        "Julienne Daikon Radish: 350 g",
+        "Korean Chili Flakes (Gochugaru): 15 g",
+        "Rice Vinegar and Sugar: 25 ml",
+        "Fish Sauce or Light Soy Sauce: 15 ml",
+        "Minced Garlic and Scallions: 20 g",
+        "Toasted Sesame Seeds: 5 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "หัวไชเท้าขาวหั่นเส้น",
+          "name_en": "Julienne Daikon Radish",
+          "image": "radish.webp",
+          "metric": "350 g",
+          "imperial": "12.3 oz"
+        },
+        {
+          "name_th": "พริกป่นเกาหลี (โคชูการุ)",
+          "name_en": "Korean Chili Flakes (Gochugaru)",
+          "image": "chili_flakes.webp",
+          "metric": "15 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "น้ำส้มสายชูข้าวและน้ำตาล",
+          "name_en": "Rice Vinegar and Sugar",
+          "image": "vinegar.webp",
+          "metric": "25 ml",
+          "imperial": "1.7 tbsp"
+        },
+        {
+          "name_th": "น้ำปลาหรือซีอิ๊วขาว",
+          "name_en": "Fish Sauce or Light Soy Sauce",
+          "image": "fish_sauce.webp",
+          "metric": "15 ml",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "กระเทียมสับและต้นหอมซอย",
+          "name_en": "Minced Garlic and Scallions",
+          "image": "garlic.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        },
+        {
+          "name_th": "งาขาวคั่ว",
+          "name_en": "Toasted Sesame Seeds",
+          "image": "sesame_seeds.webp",
+          "metric": "5 g",
+          "imperial": "1.5 tsp"
+        }
+      ],
+      "steps": [
+        "คลุกหัวไชเท้าหั่นเส้นกับพริกป่นเกาหลีให้สีแดงสม่ำเสมอทั่วทุกเส้น",
+        "เติมน้ำส้มสายชูข้าว น้ำตาล น้ำปลา และกระเทียมสับ คลุกเคล้าเบาๆ จนเข้ากัน",
+        "ใส่ต้นหอมซอยและงาขาวคั่ว ชิมรสเปรี้ยวหวานเค็มเผ็ดตามชอบ",
+        "เสิร์ฟสดกรอบได้ทันทีหรือแช่เย็น 15 นาทีก่อนทาน"
+      ],
+      "steps_en": [
+        "Toss the julienned daikon radish with Korean chili flakes first so the color coats evenly.",
+        "Add rice vinegar, sugar, fish sauce, and minced garlic, mixing gently until combined.",
+        "Fold in chopped scallions and toasted sesame seeds, adjusting the sweet-tangy balance to taste.",
+        "Serve immediately while crisp or chill for 15 minutes before serving."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7",
+      "tags": [
+        "เกาหลี",
+        "สุขภาพ",
+        "แคลอรีต่ำ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_077",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ยำผักกาดขาวสดซอสพริกเกาหลี (แพชูกอตจอรี)",
+      "title_en": "Korean Fresh Napa Cabbage Kimchi Salad (Geotjeori)",
+      "name_en": "Korean Fresh Napa Cabbage Kimchi Salad (Geotjeori)",
+      "desc_en": "Unfermented crisp napa cabbage leaves lightly salted and tossed in a vibrant spicy garlic-sesame kimchi dressing.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "ผักกาดขาว",
+      "mainIngredient_en": "Napa Cabbage",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "120 kcal",
+      "kcal": 120,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_077.webp",
+      "ingredients": [
+        "ผักกาดขาวฉีกชิ้นพอดีคำ: 350 g",
+        "เกลือทะเล: 10 g",
+        "พริกป่นเกาหลี: 20 g",
+        "น้ำปลาและน้ำผึ้ง: 25 ml",
+        "กระเทียมสับและต้นหอมหั่นท่อน: 30 g",
+        "น้ำมันงาและงาขาวคั่ว: 10 ml"
+      ],
+      "ingredients_en": [
+        "Torn Napa Cabbage Leaves: 350 g",
+        "Sea Salt: 10 g",
+        "Korean Chili Flakes: 20 g",
+        "Fish Sauce and Honey: 25 ml",
+        "Minced Garlic and Scallions: 30 g",
+        "Sesame Oil and Sesame Seeds: 10 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ผักกาดขาวฉีกชิ้นพอดีคำ",
+          "name_en": "Torn Napa Cabbage Leaves",
+          "image": "napa_cabbage.webp",
+          "metric": "350 g",
+          "imperial": "12.3 oz"
+        },
+        {
+          "name_th": "เกลือทะเล",
+          "name_en": "Sea Salt",
+          "image": "salt.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "พริกป่นเกาหลี",
+          "name_en": "Korean Chili Flakes",
+          "image": "chili_flakes.webp",
+          "metric": "20 g",
+          "imperial": "2.5 tbsp"
+        },
+        {
+          "name_th": "น้ำปลาและน้ำผึ้ง",
+          "name_en": "Fish Sauce and Honey",
+          "image": "fish_sauce.webp",
+          "metric": "25 ml",
+          "imperial": "1.7 tbsp"
+        },
+        {
+          "name_th": "กระเทียมสับและต้นหอมหั่นท่อน",
+          "name_en": "Minced Garlic and Scallions",
+          "image": "garlic.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        },
+        {
+          "name_th": "น้ำมันงาและงาขาวคั่ว",
+          "name_en": "Sesame Oil and Sesame Seeds",
+          "image": "sesame_oil.webp",
+          "metric": "10 ml",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "เคล้าผักกาดขาวกับเกลือทะเลพักไว้ 15 นาทีให้ผักนุ่มขึ้น จากนั้นล้างน้ำเร็วๆ และสะเด็ดน้ำให้แห้ง",
+        "ผสมพริกป่นเกาหลี น้ำปลา น้ำผึ้ง และกระเทียมสับให้เข้ากัน",
+        "นำผักกาดขาวและต้นหอมลงคลุกเคล้ากับซอสอย่างเบามือเพื่อไม่ให้ผักช้ำ",
+        "ราดน้ำมันงาและโรยงาขาวคั่ว เสิร์ฟสดกรอบได้ทันที"
+      ],
+      "steps_en": [
+        "Toss the napa cabbage with sea salt and let sit 15 minutes until slightly wilted, then rinse briefly and drain well.",
+        "Mix Korean chili flakes, fish sauce, honey, and minced garlic into a bright seasoning paste.",
+        "Gently coat the cabbage and scallions with the paste without bruising the leaves.",
+        "Finish with sesame oil and toasted sesame seeds, and serve fresh and crisp."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "สุขภาพ",
+        "แคลอรีต่ำ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_078",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "เต้าหู้นุ่มราดซอสซีอิ๊วต้นหอมเกาหลี (ยอนดูบู)",
+      "title_en": "Korean Silken Tofu with Scallion Soy Dressing (Yeondubu)",
+      "name_en": "Korean Silken Tofu with Scallion Soy Dressing (Yeondubu)",
+      "desc_en": "Chilled ultra-silky tofu topped with a savory Korean soy, sesame oil, scallion, and chili flake sauce.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "เต้าหู้คินุหรือเต้าหู้อ่อน",
+      "mainIngredient_en": "Silken Tofu",
+      "time": "8 นาที",
+      "time_en": "8 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "180 kcal",
+      "kcal": 180,
+      "dietaryTags": [
+        "Vegan",
+        "Dairy-Free",
+        "High-Protein",
+        "Low-Carb"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_078.webp",
+      "ingredients": [
+        "เต้าหู้อ่อนหรือเต้าหู้คินุแช่เย็น: 300 g",
+        "ซอสถั่วเหลืองเกาหลี: 25 ml",
+        "น้ำมันงา: 10 ml",
+        "ต้นหอมซอยละเอียด: 20 g",
+        "พริกป่นเกาหลีและงาขาวคั่ว: 8 g"
+      ],
+      "ingredients_en": [
+        "Chilled Silken Tofu: 300 g",
+        "Korean Soy Sauce: 25 ml",
+        "Sesame Oil: 10 ml",
+        "Finely Chopped Scallions: 20 g",
+        "Korean Chili Flakes and Sesame Seeds: 8 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เต้าหู้อ่อนหรือเต้าหู้คินุแช่เย็น",
+          "name_en": "Chilled Silken Tofu",
+          "image": "tofu.webp",
+          "metric": "300 g",
+          "imperial": "10.5 oz"
+        },
+        {
+          "name_th": "ซอสถั่วเหลืองเกาหลี",
+          "name_en": "Korean Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "25 ml",
+          "imperial": "1.7 tbsp"
+        },
+        {
+          "name_th": "น้ำมันงา",
+          "name_en": "Sesame Oil",
+          "image": "sesame_oil.webp",
+          "metric": "10 ml",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "ต้นหอมซอยละเอียด",
+          "name_en": "Finely Chopped Scallions",
+          "image": "scallions.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        },
+        {
+          "name_th": "พริกป่นเกาหลีและงาขาวคั่ว",
+          "name_en": "Korean Chili Flakes and Sesame Seeds",
+          "image": "chili_flakes.webp",
+          "metric": "8 g",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "เทน้ำออกจากกล่องเต้าหู้อ่อนอย่างเบามือ วางเต้าหู้ลงบนจานลึกแล้วหั่นเป็นชิ้นพอดีคำ",
+        "ผสมซอสถั่วเหลือง น้ำมันงา ต้นหอมซอย พริกป่นเกาหลี และงาขาวคั่วในถ้วยเล็ก",
+        "ตักซอสราดลงบนเต้าหู้อ่อนให้ทั่วและเสิร์ฟเย็นทันที"
+      ],
+      "steps_en": [
+        "Gently drain the chilled silken tofu, transfer to a shallow bowl, and slice into neat portions.",
+        "Stir together soy sauce, sesame oil, chopped scallions, Korean chili flakes, and toasted sesame seeds.",
+        "Spoon the savory dressing evenly over the tofu and serve chilled right away."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "สุขภาพ",
+        "ผู้สูงอายุ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_079",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ยำเห็ดเข็มทองและเห็ดนางรมน้ำมันงา (พอซอตนามุล)",
+      "title_en": "Korean Seasoned Mushroom Salad (Beoseot-namul)",
+      "name_en": "Korean Seasoned Mushroom Salad (Beoseot-namul)",
+      "desc_en": "Tender blanched oyster and enoki mushrooms tossed with garlic, scallions, soy sauce, and toasted sesame oil.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "เห็ดนางรมและเห็ดเข็มทอง",
+      "mainIngredient_en": "Oyster & Enoki Mushrooms",
+      "time": "12 นาที",
+      "time_en": "12 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "135 kcal",
+      "kcal": 135,
+      "dietaryTags": [
+        "Vegan",
+        "Dairy-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_079.webp",
+      "ingredients": [
+        "เห็ดนางรมฉีกเส้น: 200 g",
+        "เห็ดเข็มทองตัดโคน: 100 g",
+        "ซอสถั่วเหลืองเกาหลี: 15 ml",
+        "น้ำมันงา: 10 ml",
+        "กระเทียมสับและต้นหอมซอย: 20 g",
+        "งาขาวคั่ว: 5 g"
+      ],
+      "ingredients_en": [
+        "Torn Oyster Mushrooms: 200 g",
+        "Trimmed Enoki Mushrooms: 100 g",
+        "Korean Soy Sauce: 15 ml",
+        "Sesame Oil: 10 ml",
+        "Minced Garlic and Scallions: 20 g",
+        "Toasted Sesame Seeds: 5 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เห็ดนางรมฉีกเส้น",
+          "name_en": "Torn Oyster Mushrooms",
+          "image": "mushroom.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "เห็ดเข็มทองตัดโคน",
+          "name_en": "Trimmed Enoki Mushrooms",
+          "image": "enoki.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "ซอสถั่วเหลืองเกาหลี",
+          "name_en": "Korean Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "15 ml",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "น้ำมันงา",
+          "name_en": "Sesame Oil",
+          "image": "sesame_oil.webp",
+          "metric": "10 ml",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "กระเทียมสับและต้นหอมซอย",
+          "name_en": "Minced Garlic and Scallions",
+          "image": "garlic.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        },
+        {
+          "name_th": "งาขาวคั่ว",
+          "name_en": "Toasted Sesame Seeds",
+          "image": "sesame_seeds.webp",
+          "metric": "5 g",
+          "imperial": "1.5 tsp"
+        }
+      ],
+      "steps": [
+        "ลวกเห็ดนางรมและเห็ดเข็มทองในน้ำเดือด 1 นาที จากนั้นแช่น้ำเย็นและบีบน้ำออกให้หมาด",
+        "ใส่เห็ดลงชามผสม เติมซอสถั่วเหลือง น้ำมันงา กระเทียมสับ ต้นหอมซอย และงาขาวคั่ว",
+        "คลุกเคล้าให้เครื่องปรุงซึมเข้าเนื้อเห็ดอย่างทั่วถึงแล้วจัดเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Blanch the oyster and enoki mushrooms in boiling water for 1 minute, cool in cold water, and squeeze dry.",
+        "Place the mushrooms in a bowl with soy sauce, sesame oil, minced garlic, scallions, and toasted sesame seeds.",
+        "Toss gently until well seasoned and serve as a light, healthy side dish."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7",
+      "tags": [
+        "เกาหลี",
+        "สุขภาพ",
+        "มังสวิรัติ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_080",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ยำแตงกวาเย็นน้ำส้มสายชูเกาหลี (โออีแนงกุก)",
+      "title_en": "Korean Chilled Cucumber Vinegar Soup Salad (Oi-naengguk)",
+      "name_en": "Korean Chilled Cucumber Vinegar Soup Salad (Oi-naengguk)",
+      "desc_en": "Ice-cold Korean summer soup salad of crisp julienned cucumber and wakame seaweed in a sweet-tangy garlic vinegar broth.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "แตงกวาและสาหร่ายวากาเมะ",
+      "mainIngredient_en": "Cucumber & Wakame Seaweed",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "85 kcal",
+      "kcal": 85,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_080.webp",
+      "ingredients": [
+        "แตงกวาญี่ปุ่นหั่นเส้น: 200 g",
+        "สาหร่ายวากาเมะแช่น้ำ: 30 g",
+        "น้ำเย็นจัดและน้ำแข็ง: 450 ml",
+        "น้ำส้มสายชูข้าวและน้ำตาล: 40 ml",
+        "เกลือทะเลและกระเทียมสับ: 10 g",
+        "งาขาวคั่วและพริกแดงซอย: 10 g"
+      ],
+      "ingredients_en": [
+        "Julienne Cucumber: 200 g",
+        "Rehydrated Wakame Seaweed: 30 g",
+        "Ice-Cold Water and Ice Cubes: 450 ml",
+        "Rice Vinegar and Sugar: 40 ml",
+        "Sea Salt and Minced Garlic: 10 g",
+        "Sesame Seeds and Sliced Red Chili: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แตงกวาญี่ปุ่นหั่นเส้น",
+          "name_en": "Julienne Cucumber",
+          "image": "cucumber.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "สาหร่ายวากาเมะแช่น้ำ",
+          "name_en": "Rehydrated Wakame Seaweed",
+          "image": "seaweed.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        },
+        {
+          "name_th": "น้ำเย็นจัดและน้ำแข็ง",
+          "name_en": "Ice-Cold Water and Ice Cubes",
+          "image": "water.webp",
+          "metric": "450 ml",
+          "imperial": "1.9 cups"
+        },
+        {
+          "name_th": "น้ำส้มสายชูข้าวและน้ำตาล",
+          "name_en": "Rice Vinegar and Sugar",
+          "image": "vinegar.webp",
+          "metric": "40 ml",
+          "imperial": "2.7 tbsp"
+        },
+        {
+          "name_th": "เกลือทะเลและกระเทียมสับ",
+          "name_en": "Sea Salt and Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "งาขาวคั่วและพริกแดงซอย",
+          "name_en": "Sesame Seeds and Sliced Red Chili",
+          "image": "sesame_seeds.webp",
+          "metric": "10 g",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "คลุกแตงกวาหั่นเส้นและสาหร่ายวากาเมะกับน้ำส้มสายชู น้ำตาล เกลือ และกระเทียมสับพักไว้ 5 นาที",
+        "เติมน้ำเย็นจัดลงคนให้เครื่องปรุงละลายเข้ากัน ชิมรสเปรี้ยวหวานสดชื่น",
+        "ตักใส่ชาม เติมน้ำแข็ง โรยงาขาวคั่วและพริกแดงซอย เสิร์ฟเย็นจัด"
+      ],
+      "steps_en": [
+        "Toss the julienned cucumber and wakame with rice vinegar, sugar, salt, and minced garlic; let marinate 5 minutes.",
+        "Pour in the ice-cold water and stir until the seasoning dissolves into a bright, refreshing broth.",
+        "Ladle into bowls with a few ice cubes, garnish with sesame seeds and sliced red chili, and serve cold."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7",
+      "tags": [
+        "เกาหลี",
+        "สุขภาพ",
+        "แคลอรีต่ำ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_081",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "โจ๊กฟักทองหวานนุ่มเกาหลี (โฮบักจุก)",
+      "title_en": "Korean Sweet Pumpkin Porridge (Hobakjuk)",
+      "name_en": "Korean Sweet Pumpkin Porridge (Hobakjuk)",
+      "desc_en": "Velvety golden Korean pumpkin porridge lightly sweetened and thickened with glutinous rice flour and chewy rice balls.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "ฟักทองญี่ปุ่น",
+      "mainIngredient_en": "Kabocha Pumpkin",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "260 kcal",
+      "kcal": 260,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_081.webp",
+      "ingredients": [
+        "ฟักทองญี่ปุ่นปอกเปลือกหั่นชิ้น: 400 g",
+        "แป้งข้าวเหนียว: 40 g",
+        "น้ำตาลทรายหรือน้ำผึ้ง: 30 g",
+        "เกลือทะเล: 3 g",
+        "เมล็ดฟักทองอบโรยหน้า: 15 g"
+      ],
+      "ingredients_en": [
+        "Peeled Kabocha Pumpkin: 400 g",
+        "Glutinous Rice Flour: 40 g",
+        "Sugar or Honey: 30 g",
+        "Sea Salt: 3 g",
+        "Roasted Pumpkin Seeds: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ฟักทองญี่ปุ่นปอกเปลือกหั่นชิ้น",
+          "name_en": "Peeled Kabocha Pumpkin",
+          "image": "pumpkin.webp",
+          "metric": "400 g",
+          "imperial": "14 oz"
+        },
+        {
+          "name_th": "แป้งข้าวเหนียว",
+          "name_en": "Glutinous Rice Flour",
+          "image": "flour.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        },
+        {
+          "name_th": "น้ำตาลทรายหรือน้ำผึ้ง",
+          "name_en": "Sugar or Honey",
+          "image": "sugar.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "เกลือทะเล",
+          "name_en": "Sea Salt",
+          "image": "salt.webp",
+          "metric": "3 g",
+          "imperial": "1/2 tsp"
+        },
+        {
+          "name_th": "เมล็ดฟักทองอบโรยหน้า",
+          "name_en": "Roasted Pumpkin Seeds",
+          "image": "pumpkin_seeds.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "ต้มหรือนึ่งฟักทองญี่ปุ่นจนสุกนิ่ม แล้วปั่นรวมกับน้ำเปล่า 400 มล. จนเนียนละเอียด",
+        "ตั้งหม้อไฟอ่อน เทเนื้อฟักทองปั่นลงเคี่ยว จากนั้นละลายแป้งข้าวเหนียวกับน้ำเล็กน้อยแล้วค่อยๆ เทลงคนให้ข้นเนียน",
+        "ปรุงรสด้วยเกลือทะเลและน้ำตาลทราย คนต่ออีก 3-4 นาทีจนเดือดปุดๆ",
+        "ตักเสิร์ฟอุ่นๆ โรยหน้าด้วยเมล็ดฟักทองอบ"
+      ],
+      "steps_en": [
+        "Steam or boil the kabocha pumpkin until fork-tender, then blend with 400 ml water until silky smooth.",
+        "Warm the puree in a pot over low heat and slowly stir in a slurry of glutinous rice flour and water until thickened.",
+        "Season with sea salt and sugar, simmering gently for 3-4 minutes while stirring.",
+        "Ladle into warm bowls and garnish with roasted pumpkin seeds."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "มื้อเช้า",
+        "ผู้สูงอายุ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_082",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "โจ๊กไก่ฉีกน้ำมันงาเกาหลี (ทักจุก)",
+      "title_en": "Korean Savory Chicken Rice Porridge (Dakjuk)",
+      "name_en": "Korean Savory Chicken Rice Porridge (Dakjuk)",
+      "desc_en": "Soothing Korean rice porridge simmered in aromatic chicken-garlic broth with shredded chicken, diced carrots, and toasted sesame oil.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "อกไก่และข้าวสวย",
+      "mainIngredient_en": "Chicken Breast & Rice",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "330 kcal",
+      "kcal": 330,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_082.webp",
+      "ingredients": [
+        "อกไก่ต้มฉีกเส้น: 180 g",
+        "ข้าวหอมมะลิหุงสุก: 200 g",
+        "แครอทและซูกินีหั่นเต๋าเล็ก: 60 g",
+        "น้ำซุปไก่: 700 ml",
+        "น้ำมันงาและเกลือทะเล: 15 ml",
+        "ต้นหอมซอยและสาหร่ายอบ: 15 g"
+      ],
+      "ingredients_en": [
+        "Shredded Cooked Chicken Breast: 180 g",
+        "Cooked Jasmine Rice: 200 g",
+        "Finely Diced Carrot and Zucchini: 60 g",
+        "Chicken Broth: 700 ml",
+        "Sesame Oil and Sea Salt: 15 ml",
+        "Scallions and Roasted Seaweed: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "อกไก่ต้มฉีกเส้น",
+          "name_en": "Shredded Cooked Chicken Breast",
+          "image": "chicken.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "ข้าวหอมมะลิหุงสุก",
+          "name_en": "Cooked Jasmine Rice",
+          "image": "rice.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "แครอทและซูกินีหั่นเต๋าเล็ก",
+          "name_en": "Finely Diced Carrot and Zucchini",
+          "image": "carrot.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "น้ำซุปไก่",
+          "name_en": "Chicken Broth",
+          "image": "broth.webp",
+          "metric": "700 ml",
+          "imperial": "3 cups"
+        },
+        {
+          "name_th": "น้ำมันงาและเกลือทะเล",
+          "name_en": "Sesame Oil and Sea Salt",
+          "image": "sesame_oil.webp",
+          "metric": "15 ml",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "ต้นหอมซอยและสาหร่ายอบ",
+          "name_en": "Scallions and Roasted Seaweed",
+          "image": "scallions.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "ผัดข้าวสวยกับน้ำมันงาในหม้อด้วยไฟกลาง 2 นาทีจนเมล็ดข้าวหอมมัน",
+        "เติมน้ำซุปไก่ลงต้มไฟกลางค่อนอ่อน เคี่ยวและคนเป็นระยะประมาณ 15 นาทีจนข้าวแตกตัวข้นเนียน",
+        "ใส่แครอท ซูกินี และอกไก่ฉีกลงเคี่ยวต่ออีก 5 นาที ปรุงรสด้วยเกลือทะเลและพริกไทย",
+        "ตักเสิร์ฟร้อนๆ โรยต้นหอมซอย สาหร่ายอบ และงาขาวคั่ว"
+      ],
+      "steps_en": [
+        "Saute the cooked rice with sesame oil in a pot over medium heat for 2 minutes until fragrant.",
+        "Pour in the chicken broth and simmer over medium-low heat for 15 minutes, stirring occasionally until creamy.",
+        "Stir in the diced carrot, zucchini, and shredded chicken, simmering 5 minutes more and seasoning with sea salt and pepper.",
+        "Serve piping hot topped with scallions, crumbled seaweed, and toasted sesame seeds."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "มื้อเช้า",
+        "ผู้สูงอายุ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_083",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "โจ๊กทูน่าและผักสับเกาหลี (ชัมชีจุก)",
+      "title_en": "Korean Tuna and Vegetable Rice Porridge (Chamchijuk)",
+      "name_en": "Korean Tuna and Vegetable Rice Porridge (Chamchijuk)",
+      "desc_en": "Quick and nourishing Korean rice porridge made with flaky canned tuna, colorful diced vegetables, and fragrant toasted sesame oil.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "ทูน่ากระป๋องและข้าวสวย",
+      "mainIngredient_en": "Canned Tuna & Rice",
+      "time": "18 นาที",
+      "time_en": "18 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "340 kcal",
+      "kcal": 340,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_083.webp",
+      "ingredients": [
+        "ทูน่ากระป๋องบีบน้ำมันออก: 140 g",
+        "ข้าวสวย: 200 g",
+        "แครอทและหอมใหญ่สับละเอียด: 70 g",
+        "น้ำซุปปลาแห้งหรือน้ำเปล่า: 600 ml",
+        "น้ำมันงาและซีอิ๊วขาว: 15 ml",
+        "สาหร่ายเกาหลีโรยหน้า: 10 g"
+      ],
+      "ingredients_en": [
+        "Drained Canned Tuna: 140 g",
+        "Cooked Rice: 200 g",
+        "Finely Diced Carrot and Onion: 70 g",
+        "Anchovy Broth or Water: 600 ml",
+        "Sesame Oil and Light Soy Sauce: 15 ml",
+        "Crumbled Roasted Seaweed: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ทูน่ากระป๋องบีบน้ำมันออก",
+          "name_en": "Drained Canned Tuna",
+          "image": "tuna.webp",
+          "metric": "140 g",
+          "imperial": "5 oz"
+        },
+        {
+          "name_th": "ข้าวสวย",
+          "name_en": "Cooked Rice",
+          "image": "rice.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "แครอทและหอมใหญ่สับละเอียด",
+          "name_en": "Finely Diced Carrot and Onion",
+          "image": "carrot.webp",
+          "metric": "70 g",
+          "imperial": "2.5 oz"
+        },
+        {
+          "name_th": "น้ำซุปปลาแห้งหรือน้ำเปล่า",
+          "name_en": "Anchovy Broth or Water",
+          "image": "broth.webp",
+          "metric": "600 ml",
+          "imperial": "2.5 cups"
+        },
+        {
+          "name_th": "น้ำมันงาและซีอิ๊วขาว",
+          "name_en": "Sesame Oil and Light Soy Sauce",
+          "image": "sesame_oil.webp",
+          "metric": "15 ml",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "สาหร่ายเกาหลีโรยหน้า",
+          "name_en": "Crumbled Roasted Seaweed",
+          "image": "seaweed.webp",
+          "metric": "10 g",
+          "imperial": "0.35 oz"
+        }
+      ],
+      "steps": [
+        "ผัดแครอท หอมใหญ่สับ และข้าวสวยกับน้ำมันงาในหม้อ 2 นาทีจนหอม",
+        "เติมน้ำซุปลงต้มไฟกลางค่อนอ่อน หมั่นคนประมาณ 12 นาทีจนข้าวเนียนนุ่ม",
+        "ใส่ทูน่ากระป๋องและซีอิ๊วขาว คนเบาๆ ต้มต่ออีก 2 นาที",
+        "ตักใส่ชาม โรยสาหร่ายเกาหลีและงาขาวคั่ว เสิร์ฟอุ่นๆ"
+      ],
+      "steps_en": [
+        "Saute the finely diced carrot, onion, and cooked rice in sesame oil for 2 minutes until fragrant.",
+        "Add the broth and simmer over medium-low heat for 12 minutes, stirring frequently until creamy.",
+        "Fold in the drained tuna and soy sauce, cooking 2 minutes more.",
+        "Ladle into bowls, top with crumbled roasted seaweed and sesame seeds, and serve warm."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7",
+      "tags": [
+        "เกาหลี",
+        "มื้อเช้า",
+        "ทำง่าย"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_084",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ขนมปังกระเทียมครีมชีสเกาหลี (ยุกจกมานึลปัง)",
+      "title_en": "Korean Cream Cheese Garlic Bread (Yukjjok Maneul-ppang)",
+      "name_en": "Korean Cream Cheese Garlic Bread (Yukjjok Maneul-ppang)",
+      "desc_en": "Soft round brioche buns scored into six wedges, piped with sweet whipped cream cheese, drenched in savory garlic butter, and baked golden.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "ขนมปังก้อนกลมและครีมชีส",
+      "mainIngredient_en": "Brioche Bun & Cream Cheese",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "460 kcal",
+      "kcal": 460,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_084.webp",
+      "ingredients": [
+        "ขนมปังบริยอชก้อนกลม: 2 ก้อน",
+        "ครีมชีสนิ่ม: 120 g",
+        "เนยจืดละลาย: 60 g",
+        "กระเทียมสับละเอียด: 25 g",
+        "นมข้นหวานหรือน้ำตาล: 25 g",
+        "พาร์สลีย์สับและไข่ไก่: 1 ฟอง"
+      ],
+      "ingredients_en": [
+        "Round Brioche Buns: 2 pcs",
+        "Softened Cream Cheese: 120 g",
+        "Melted Unsalted Butter: 60 g",
+        "Finely Minced Garlic: 25 g",
+        "Condensed Milk or Sugar: 25 g",
+        "Chopped Parsley and Egg: 1 pc"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ขนมปังบริยอชก้อนกลม",
+          "name_en": "Round Brioche Buns",
+          "image": "bread.webp",
+          "metric": "2 pcs",
+          "imperial": "2 pcs"
+        },
+        {
+          "name_th": "ครีมชีสนิ่ม",
+          "name_en": "Softened Cream Cheese",
+          "image": "cream_cheese.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "เนยจืดละลาย",
+          "name_en": "Melted Unsalted Butter",
+          "image": "butter.webp",
+          "metric": "60 g",
+          "imperial": "4 tbsp"
+        },
+        {
+          "name_th": "กระเทียมสับละเอียด",
+          "name_en": "Finely Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "25 g",
+          "imperial": "0.9 oz"
+        },
+        {
+          "name_th": "นมข้นหวานหรือน้ำตาล",
+          "name_en": "Condensed Milk or Sugar",
+          "image": "condensed_milk.webp",
+          "metric": "25 g",
+          "imperial": "1.5 tbsp"
+        },
+        {
+          "name_th": "พาร์สลีย์สับและไข่ไก่",
+          "name_en": "Chopped Parsley and Egg",
+          "image": "egg.webp",
+          "metric": "1 pc",
+          "imperial": "1 pc"
+        }
+      ],
+      "steps": [
+        "บั้งขนมปังก้อนกลมเป็น 6 แฉกลึกประมาณ 3/4 ของก้อนโดยไม่ให้ขาดจากกัน",
+        "ตีครีมชีสกับน้ำตาล 15 กรัมให้เนียนแล้วบีบแทรกลงในทุกร่องของขนมปัง",
+        "ผสมเนยละลาย กระเทียมสับ นมข้นหวาน ไข่ไก่ตีแตก และพาร์สลีย์สับ ทาหรือราดให้ชุ่มทั่วขนมปัง",
+        "อบที่อุณหภูมิ 170°C ประมาณ 12-15 นาทีจนผิวด้านนอกกรอบหอมสีทองและครีมชีสนุ่มเยิ้ม"
+      ],
+      "steps_en": [
+        "Score each round brioche bun into 6 wedges, cutting three-quarters of the way down without slicing through the base.",
+        "Whip the cream cheese with 15 g sugar until smooth and pipe generously between each wedge.",
+        "Whisk melted butter, minced garlic, condensed milk, beaten egg, and parsley, then brush or spoon generously over the buns.",
+        "Bake at 170°C for 12-15 minutes until golden, aromatic, and crisp on the outside with a rich creamy center."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "มื้อเช้า",
+        "เบเกอรี่"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_085",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "แซนด์วิชไข่คนชีสสไตล์คาเฟ่เกาหลี (เอ้กดรอปแซนด์วิช)",
+      "title_en": "Korean Egg Drop Brioche Sandwich",
+      "name_en": "Korean Egg Drop Brioche Sandwich",
+      "desc_en": "Thick butter-toasted brioche filled with velvety scrambled eggs, melted cheddar, crispy bacon, and sweet-savory sriracha mayo.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "ขนมปังบริยอชและไข่ไก่",
+      "mainIngredient_en": "Brioche & Eggs",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "480 kcal",
+      "kcal": 480,
+      "dietaryTags": [
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_085.webp",
+      "ingredients": [
+        "ขนมปังบริยอชแผ่นหนา: 2 แผ่น",
+        "ไข่ไก่: 3 ฟอง",
+        "เบคอนทอดกรอบ: 40 g",
+        "เชดดาร์ชีสแผ่น: 1 แผ่น",
+        "เนยจืดและนมสด: 30 g",
+        "มายองเนสและนมข้นหวาน: 25 g"
+      ],
+      "ingredients_en": [
+        "Thick Brioche Bread Slices: 2 pcs",
+        "Eggs: 3 pcs",
+        "Crispy Bacon: 40 g",
+        "Cheddar Cheese Slice: 1 pc",
+        "Butter and Whole Milk: 30 g",
+        "Mayonnaise and Condensed Milk: 25 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ขนมปังบริยอชแผ่นหนา",
+          "name_en": "Thick Brioche Bread Slices",
+          "image": "bread.webp",
+          "metric": "2 pcs",
+          "imperial": "2 pcs"
+        },
+        {
+          "name_th": "ไข่ไก่",
+          "name_en": "Eggs",
+          "image": "egg.webp",
+          "metric": "3 pcs",
+          "imperial": "3 pcs"
+        },
+        {
+          "name_th": "เบคอนทอดกรอบ",
+          "name_en": "Crispy Bacon",
+          "image": "bacon.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        },
+        {
+          "name_th": "เชดดาร์ชีสแผ่น",
+          "name_en": "Cheddar Cheese Slice",
+          "image": "cheese.webp",
+          "metric": "1 pc",
+          "imperial": "1 slice"
+        },
+        {
+          "name_th": "เนยจืดและนมสด",
+          "name_en": "Butter and Whole Milk",
+          "image": "butter.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "มายองเนสและนมข้นหวาน",
+          "name_en": "Mayonnaise and Condensed Milk",
+          "image": "mayonnaise.webp",
+          "metric": "25 g",
+          "imperial": "1.5 tbsp"
+        }
+      ],
+      "steps": [
+        "ปิ้งขนมปังบริยอชกับเนยในกระทะไฟอ่อนจนหอมกรอบสีทองทั้งสองด้าน",
+        "ตีไข่ไก่กับนมสดและเกลือเล็กน้อย ผัดในกระทะเนยด้วยไฟอ่อนคนเบาๆ จนได้ไข่คนนุ่มฟูเยิ้ม",
+        "ผสมมายองเนสกับนมข้นหวานทาสองด้านด้านในขนมปัง วางเชดดาร์ชีส เบคอนกรอบ และตักไข่คนใส่ให้พูน",
+        "ราดซอสศรีราชามาโยเล็กน้อย โรยพาร์สลีย์สับ เสิร์ฟทันทีขณะร้อน"
+      ],
+      "steps_en": [
+        "Toast the thick brioche slices in butter over low heat until golden and fragrant on both sides.",
+        "Whisk eggs with milk and a pinch of salt, then softly scramble in butter over low heat until custardy.",
+        "Spread a sweet mayo-condensed milk sauce inside the bread, layer cheddar and crispy bacon, and pile in the scrambled eggs.",
+        "Drizzle lightly with sriracha mayo, garnish with chopped parsley, and serve warm."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "มื้อเช้า",
+        "คาเฟ่"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_086",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ขนมปังเกลือเนยหอมเกาหลี (โซกึมปัง)",
+      "title_en": "Korean Salted Butter Bread (Sogeum-ppang)",
+      "name_en": "Korean Salted Butter Bread (Sogeum-ppang)",
+      "desc_en": "Trendy Korean crescent-shaped bread rolls with a crisp buttery bottom, hollow melted-butter center, and flaky sea salt crust.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "แป้งขนมปังและเนยเค็ม",
+      "mainIngredient_en": "Bread Flour & Salted Butter",
+      "time": "45 นาที",
+      "time_en": "45 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "310 kcal",
+      "kcal": 310,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_086.webp",
+      "ingredients": [
+        "แป้งขนมปัง: 250 g",
+        "เนยเค็มหั่นแท่งแช่เย็น: 60 g",
+        "นมสดอุ่นและน้ำตาลทราย: 160 ml",
+        "ยีสต์แห้งสำเร็จรูป: 4 g",
+        "เกลือสมุทรเกล็ด (Flaky Sea Salt): 5 g"
+      ],
+      "ingredients_en": [
+        "Bread Flour: 250 g",
+        "Chilled Salted Butter Batons: 60 g",
+        "Warm Milk and Sugar: 160 ml",
+        "Instant Dry Yeast: 4 g",
+        "Flaky Sea Salt: 5 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งขนมปัง",
+          "name_en": "Bread Flour",
+          "image": "flour.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "เนยเค็มหั่นแท่งแช่เย็น",
+          "name_en": "Chilled Salted Butter Batons",
+          "image": "butter.webp",
+          "metric": "60 g",
+          "imperial": "4 tbsp"
+        },
+        {
+          "name_th": "นมสดอุ่นและน้ำตาลทราย",
+          "name_en": "Warm Milk and Sugar",
+          "image": "milk.webp",
+          "metric": "160 ml",
+          "imperial": "2/3 cup"
+        },
+        {
+          "name_th": "ยีสต์แห้งสำเร็จรูป",
+          "name_en": "Instant Dry Yeast",
+          "image": "yeast.webp",
+          "metric": "4 g",
+          "imperial": "1.25 tsp"
+        },
+        {
+          "name_th": "เกลือสมุทรเกล็ด (Flaky Sea Salt)",
+          "name_en": "Flaky Sea Salt",
+          "image": "salt.webp",
+          "metric": "5 g",
+          "imperial": "1 tsp"
+        }
+      ],
+      "steps": [
+        "นวดแป้งขนมปัง นมสดอุ่น น้ำตาล ยีสต์ และเนย 20 กรัมจนเนียน พักแป้งให้ขึ้นฟู 2 เท่า",
+        "แบ่งแป้งเป็น 6 ก้อน คลึงเป็นทรงสามเหลี่ยมยาว วางแท่งเนยเค็มแช่เย็นที่ฐานแล้วม้วนเป็นรูปครัวซองต์",
+        "พักแป้งอีกรอบ 25 นาที ทานมสดบางๆ บนผิวแล้วโรยเกลือสมุทรเกล็ด",
+        "อบที่อุณหภูมิ 200°C ประมาณ 14-16 นาทีจนผิวสีทองและฐานกรอบหอมเนยฉ่ำ"
+      ],
+      "steps_en": [
+        "Knead bread flour, warm milk, sugar, yeast, and 20 g butter into a smooth dough, then proof until doubled.",
+        "Divide into 6 portions, roll into elongated triangles, place a cold salted butter baton at the base, and roll up tightly.",
+        "Proof 25 minutes more, brush lightly with milk, and sprinkle with flaky sea salt.",
+        "Bake at 200°C for 14-16 minutes until golden on top with a crisp, butter-fried bottom."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "มื้อเช้า",
+        "เบเกอรี่"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_087",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ซุปหัวไชเท้าเนื้อวัวใสยามเช้า (โซโกกีมูกุก)",
+      "title_en": "Korean Clear Beef and Radish Morning Soup (Sogogi Muguk)",
+      "name_en": "Korean Clear Beef and Radish Morning Soup (Sogogi Muguk)",
+      "desc_en": "Light, deeply comforting Korean clear soup of tender beef and sweet daikon radish simmered with garlic and soup soy sauce.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "เนื้อวัวและหัวไชเท้า",
+      "mainIngredient_en": "Beef & Daikon Radish",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "240 kcal",
+      "kcal": 240,
+      "dietaryTags": [
+        "Dairy-Free",
+        "High-Protein",
+        "Low-Carb"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_087.webp",
+      "ingredients": [
+        "เนื้อวัวหั่นชิ้นพอดีคำ: 180 g",
+        "หัวไชเท้าขาวหั่นแผ่นสี่เหลี่ยม: 250 g",
+        "ซีอิ๊วซุปเกาหลี: 20 ml",
+        "น้ำมันงาและกระเทียมสับ: 15 g",
+        "ต้นหอมหั่นท่อน: 30 g"
+      ],
+      "ingredients_en": [
+        "Bite-Sized Beef Slices: 180 g",
+        "Sliced Daikon Radish Squares: 250 g",
+        "Korean Soup Soy Sauce: 20 ml",
+        "Sesame Oil and Minced Garlic: 15 g",
+        "Chopped Scallions: 30 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อวัวหั่นชิ้นพอดีคำ",
+          "name_en": "Bite-Sized Beef Slices",
+          "image": "beef.webp",
+          "metric": "180 g",
+          "imperial": "6.3 oz"
+        },
+        {
+          "name_th": "หัวไชเท้าขาวหั่นแผ่นสี่เหลี่ยม",
+          "name_en": "Sliced Daikon Radish Squares",
+          "image": "radish.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "ซีอิ๊วซุปเกาหลี",
+          "name_en": "Korean Soup Soy Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "20 ml",
+          "imperial": "4 tsp"
+        },
+        {
+          "name_th": "น้ำมันงาและกระเทียมสับ",
+          "name_en": "Sesame Oil and Minced Garlic",
+          "image": "sesame_oil.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "ต้นหอมหั่นท่อน",
+          "name_en": "Chopped Scallions",
+          "image": "scallions.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        }
+      ],
+      "steps": [
+        "ผัดเนื้อวัวกับน้ำมันงาในหม้อไฟกลางจนเนื้อเปลี่ยนสี ใส่หัวไชเท้าลงผัดต่ออีก 2 นาที",
+        "เติมน้ำเปล่า 800 มล. ต้มให้เดือดแล้วช้อนฟองออกเพื่อให้น้ำซุปใสสะอาด",
+        "ปรุงรสด้วยซีอิ๊วซุปเกาหลี กระเทียมสับ และเกลือเล็กน้อย เคี่ยวไฟอ่อน 15 นาทีจนหัวไชเท้าใสและเนื้อนุ่ม",
+        "ใส่ต้นหอมหั่นท่อนและพริกไทยดำ ตักเสิร์ฟร้อนๆ คู่ข้าวสวย"
+      ],
+      "steps_en": [
+        "Saute the beef in sesame oil over medium heat until browned, then add the radish squares and stir 2 minutes.",
+        "Pour in 800 ml water, bring to a boil, and skim off any foam for a clear broth.",
+        "Season with Korean soup soy sauce, minced garlic, and a pinch of salt; simmer 15 minutes until the radish turns translucent.",
+        "Add chopped scallions and black pepper, and serve hot with steamed rice."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "มื้อเช้า",
+        "ผู้สูงอายุ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_088",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ข้าวโพดอบชีสกระทะร้อนเกาหลี (คอนชีส)",
+      "title_en": "Korean Sizzling Corn Cheese",
+      "name_en": "Korean Sizzling Corn Cheese",
+      "desc_en": "Sweet corn kernels tossed in creamy butter and mayonnaise, topped with a thick layer of bubbling, golden mozzarella cheese.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "ข้าวโพดหวานและชีสมอสซาเรลล่า",
+      "mainIngredient_en": "Sweet Corn & Mozzarella",
+      "time": "12 นาที",
+      "time_en": "12 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "380 kcal",
+      "kcal": 380,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_088.webp",
+      "ingredients": [
+        "เมล็ดข้าวโพดหวานสุก: 250 g",
+        "ชีสมอสซาเรลล่าขูด: 120 g",
+        "มายองเนส: 45 g",
+        "เนยจืด: 20 g",
+        "น้ำตาลทรายและพริกไทยดำ: 10 g",
+        "พาร์สลีย์สับหรือต้นหอมซอย: 10 g"
+      ],
+      "ingredients_en": [
+        "Sweet Corn Kernels: 250 g",
+        "Shredded Mozzarella Cheese: 120 g",
+        "Mayonnaise: 45 g",
+        "Unsalted Butter: 20 g",
+        "Sugar and Black Pepper: 10 g",
+        "Chopped Parsley or Scallions: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เมล็ดข้าวโพดหวานสุก",
+          "name_en": "Sweet Corn Kernels",
+          "image": "corn.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "ชีสมอสซาเรลล่าขูด",
+          "name_en": "Shredded Mozzarella Cheese",
+          "image": "mozzarella.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "มายองเนส",
+          "name_en": "Mayonnaise",
+          "image": "mayonnaise.webp",
+          "metric": "45 g",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "เนยจืด",
+          "name_en": "Unsalted Butter",
+          "image": "butter.webp",
+          "metric": "20 g",
+          "imperial": "1.5 tbsp"
+        },
+        {
+          "name_th": "น้ำตาลทรายและพริกไทยดำ",
+          "name_en": "Sugar and Black Pepper",
+          "image": "sugar.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "พาร์สลีย์สับหรือต้นหอมซอย",
+          "name_en": "Chopped Parsley or Scallions",
+          "image": "parsley.webp",
+          "metric": "10 g",
+          "imperial": "0.35 oz"
+        }
+      ],
+      "steps": [
+        "คลุกเมล็ดข้าวโพดหวานกับมายองเนส น้ำตาลทราย และพริกไทยดำให้เข้ากัน",
+        "ละลายเนยในกระทะเหล็กใบเล็กด้วยไฟกลาง เทข้าวโพดที่คลุกไว้ลงเกลี่ยให้เสมอกัน",
+        "โรยชีสมอสซาเรลล่าทับให้ทั่ว ปิดฝาหรี่ไฟอ่อน 4-5 นาทีจนชีสละลายเยิ้มหรือนำไปอบไฟบนให้เกรียมสวย",
+        "โรยพาร์สลีย์สับ เสิร์ฟร้อนๆ ทานคู่ปิ้งย่างเกาหลี"
+      ],
+      "steps_en": [
+        "Mix the drained sweet corn with mayonnaise, sugar, and black pepper.",
+        "Melt butter in a small cast-iron skillet over medium heat and spread the corn mixture evenly.",
+        "Top generously with shredded mozzarella, cover over low heat for 4-5 minutes (or broil) until melted and bubbly.",
+        "Garnish with chopped parsley and serve sizzling hot."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "ทานเล่น",
+        "เด็กชอบ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_089",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "คอร์นด็อกชีสยืดเกาหลี (คัมจาฮอตดอก)",
+      "title_en": "Korean Crispy Mozzarella Corn Dog (Hatdog)",
+      "name_en": "Korean Crispy Mozzarella Corn Dog (Hatdog)",
+      "desc_en": "Iconic Korean street-food skewers of stretchy mozzarella and sausage coated in fluffy batter and panko, fried golden and dusted with sugar.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "ชีสมอสซาเรลล่าและไส้กรอก",
+      "mainIngredient_en": "Mozzarella & Sausage",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "450 kcal",
+      "kcal": 450,
+      "dietaryTags": [
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_089.webp",
+      "ingredients": [
+        "ชีสมอสซาเรลล่าแท่ง: 150 g",
+        "ไส้กรอกหั่นครึ่ง: 120 g",
+        "แป้งสาลีอเนกประสงค์และผงฟู: 150 g",
+        "เกล็ดขนมปังปังโกะ: 100 g",
+        "นมสดและไข่ไก่: 120 ml",
+        "น้ำตาลทราย ซอสมะเขือเทศ และมัสตาร์ด: 30 g"
+      ],
+      "ingredients_en": [
+        "Mozzarella Cheese Sticks: 150 g",
+        "Halved Sausages: 120 g",
+        "All-Purpose Flour and Baking Powder: 150 g",
+        "Panko Breadcrumbs: 100 g",
+        "Milk and Egg: 120 ml",
+        "Sugar, Ketchup, and Mustard: 30 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ชีสมอสซาเรลล่าแท่ง",
+          "name_en": "Mozzarella Cheese Sticks",
+          "image": "mozzarella.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "ไส้กรอกหั่นครึ่ง",
+          "name_en": "Halved Sausages",
+          "image": "sausage.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "แป้งสาลีอเนกประสงค์และผงฟู",
+          "name_en": "All-Purpose Flour and Baking Powder",
+          "image": "flour.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "เกล็ดขนมปังปังโกะ",
+          "name_en": "Panko Breadcrumbs",
+          "image": "breadcrumbs.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "นมสดและไข่ไก่",
+          "name_en": "Milk and Egg",
+          "image": "milk.webp",
+          "metric": "120 ml",
+          "imperial": "1/2 cup"
+        },
+        {
+          "name_th": "น้ำตาลทราย ซอสมะเขือเทศ และมัสตาร์ด",
+          "name_en": "Sugar, Ketchup, and Mustard",
+          "image": "ketchup.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "เสียบไส้กรอกและแท่งชีสมอสซาเรลล่าต่อกันบนไม้เสียบแล้วซับให้แห้ง",
+        "ผสมแป้งสาลี ผงฟู เกลือ น้ำตาล ไข่ไก่ และนมสดให้ได้แป้งข้นเหนียว",
+        "ชุบไม้ชีสและไส้กรอกลงในแป้งข้นให้เคลือบหนา จากนั้นกลิ้งบนเกล็ดขนมปังปังโกะให้ติดทั่ว",
+        "ทอดในน้ำมันร้อนไฟกลาง 4-5 นาทีจนเหลืองกรอบ คลุกน้ำตาลทรายบางๆ แล้วราดซอสมะเขือเทศและมัสตาร์ด"
+      ],
+      "steps_en": [
+        "Thread half a sausage and a mozzarella stick onto each skewer and pat dry.",
+        "Whisk flour, baking powder, salt, sugar, egg, and milk into a thick, sticky batter.",
+        "Coat each skewer evenly in the batter, then press firmly into panko breadcrumbs.",
+        "Deep-fry at medium heat for 4-5 minutes until golden brown, roll lightly in sugar, and drizzle with ketchup and mustard."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "ทานเล่น",
+        "สตรีทฟู้ด"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_090",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "แพนเค้กถั่วเขียวทอดกรอบเกาหลี (พินแดต็อก)",
+      "title_en": "Korean Crispy Mung Bean Pancake (Bindaetteok)",
+      "name_en": "Korean Crispy Mung Bean Pancake (Bindaetteok)",
+      "desc_en": "Golden, ultra-crisp Korean savory pancakes made from ground soaked mung beans studded with kimchi, bean sprouts, and pork.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "ถั่วเขียวเราะเปลือก",
+      "mainIngredient_en": "Split Yellow Mung Beans",
+      "time": "30 นาที",
+      "time_en": "30 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "360 kcal",
+      "kcal": 360,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_090.webp",
+      "ingredients": [
+        "ถั่วเขียวเราะเปลือกแช่น้ำนิ่ม: 200 g",
+        "กิมจิสับและถั่วงอกลวก: 120 g",
+        "หมูสับ: 80 g",
+        "ต้นหอมหั่นท่อนและกระเทียมสับ: 35 g",
+        "เกลือทะเลและน้ำมันพืชสำหรับทอด: 30 ml"
+      ],
+      "ingredients_en": [
+        "Soaked Split Yellow Mung Beans: 200 g",
+        "Chopped Kimchi and Blanched Bean Sprouts: 120 g",
+        "Ground Pork: 80 g",
+        "Scallions and Minced Garlic: 35 g",
+        "Sea Salt and Oil for Pan-Frying: 30 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ถั่วเขียวเราะเปลือกแช่น้ำนิ่ม",
+          "name_en": "Soaked Split Yellow Mung Beans",
+          "image": "mung_beans.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "กิมจิสับและถั่วงอกลวก",
+          "name_en": "Chopped Kimchi and Blanched Bean Sprouts",
+          "image": "kimchi.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "หมูสับ",
+          "name_en": "Ground Pork",
+          "image": "pork.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ต้นหอมหั่นท่อนและกระเทียมสับ",
+          "name_en": "Scallions and Minced Garlic",
+          "image": "scallions.webp",
+          "metric": "35 g",
+          "imperial": "1.2 oz"
+        },
+        {
+          "name_th": "เกลือทะเลและน้ำมันพืชสำหรับทอด",
+          "name_en": "Sea Salt and Oil for Pan-Frying",
+          "image": "oil.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "ปั่นถั่วเขียวเราะเปลือกที่แช่น้ำแล้วกับน้ำเปล่า 120 มล. พอหยาบให้ได้เนื้อแป้งข้น",
+        "ผสมกิมจิสับ ถั่วงอกลวก หมูสับ ต้นหอม กระเทียม และเกลือลงในแป้งถั่วเขียวคนให้เข้ากัน",
+        "ตั้งกระทะใส่น้ำมันพอท่วมก้นกระทะ ตักแป้งลงเกลี่ยเป็นแผ่นกลม ทอดไฟกลางด้านละ 4-5 นาทีจนกรอบสีทอง",
+        "ตักพักสะเด็ดน้ำมัน เสิร์ฟร้อนๆ คู่ซอสซีอิ๊วเปรี้ยวใส่หอมใหญ่ซอย"
+      ],
+      "steps_en": [
+        "Blend the soaked split mung beans with 120 ml water into a thick, slightly coarse batter.",
+        "Fold in the chopped kimchi, blanched bean sprouts, ground pork, scallions, garlic, and salt.",
+        "Pan-fry rounds of batter in generous oil over medium heat for 4-5 minutes per side until deeply golden and crisp.",
+        "Drain briefly and serve hot with a tangy soy-vinegar dipping sauce."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "ทานเล่น",
+        "สตรีทฟู้ด"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_091",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ต็อกบกกีซอสครีมโรเซ่เกาหลี (โรเซ่ต็อกบกกี)",
+      "title_en": "Korean Creamy Rose Tteokbokki",
+      "name_en": "Korean Creamy Rose Tteokbokki",
+      "desc_en": "Chewy Korean rice cakes, smoky bacon, and sausages simmered in a rich, velvety pink cream and gochujang sauce.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "แป้งต็อกและวิปปิ้งครีม",
+      "mainIngredient_en": "Korean Rice Cakes & Cream",
+      "time": "18 นาที",
+      "time_en": "18 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "520 kcal",
+      "kcal": 520,
+      "dietaryTags": [],
+      "image": "images/packs/kr_popular/kr_pop_091.webp",
+      "ingredients": [
+        "แป้งต็อกแท่งแช่น้ำนิ่ม: 250 g",
+        "วิปปิ้งครีมและนมสด: 200 ml",
+        "เบคอนและไส้กรอกหั่นชิ้น: 120 g",
+        "ซอสโคชูจังและพริกป่นเกาหลี: 30 g",
+        "กระเทียมสับและหอมใหญ่ซอย: 50 g",
+        "ชีสพาร์เมซานหรือเชดดาร์: 30 g"
+      ],
+      "ingredients_en": [
+        "Soaked Korean Rice Cakes: 250 g",
+        "Heavy Cream and Milk: 200 ml",
+        "Sliced Bacon and Sausages: 120 g",
+        "Gochujang and Korean Chili Flakes: 30 g",
+        "Minced Garlic and Sliced Onion: 50 g",
+        "Parmesan or Cheddar Cheese: 30 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งต็อกแท่งแช่น้ำนิ่ม",
+          "name_en": "Soaked Korean Rice Cakes",
+          "image": "tteok.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "วิปปิ้งครีมและนมสด",
+          "name_en": "Heavy Cream and Milk",
+          "image": "heavy_cream.webp",
+          "metric": "200 ml",
+          "imperial": "3/4 cup"
+        },
+        {
+          "name_th": "เบคอนและไส้กรอกหั่นชิ้น",
+          "name_en": "Sliced Bacon and Sausages",
+          "image": "bacon.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "ซอสโคชูจังและพริกป่นเกาหลี",
+          "name_en": "Gochujang and Korean Chili Flakes",
+          "image": "gochujang.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "กระเทียมสับและหอมใหญ่ซอย",
+          "name_en": "Minced Garlic and Sliced Onion",
+          "image": "garlic.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "ชีสพาร์เมซานหรือเชดดาร์",
+          "name_en": "Parmesan or Cheddar Cheese",
+          "image": "cheese.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        }
+      ],
+      "steps": [
+        "ผัดเบคอน ไส้กรอก หอมใหญ่ และกระเทียมสับในกระทะไฟกลางจนหอมเกรียมเล็กน้อย",
+        "ใส่ซอสโคชูจัง พริกป่นเกาหลี วิปปิ้งครีม และนมสด คนให้ซอสละลายเป็นสีส้มอมชมพูเนียน",
+        "ใส่แป้งต็อกลงเคี่ยวไฟอ่อน 6-8 นาทีจนแป้งต็อกนุ่มหนึบและซอสข้นเคลือบ",
+        "ใส่ชีสคนให้ละลายเข้ากัน โรยพาร์สลีย์สับ เสิร์ฟร้อนๆ"
+      ],
+      "steps_en": [
+        "Saute the bacon, sausages, onion, and minced garlic over medium heat until fragrant and lightly browned.",
+        "Stir in gochujang, Korean chili flakes, heavy cream, and milk until blended into a smooth rose sauce.",
+        "Add the soaked rice cakes and simmer over low heat for 6-8 minutes until chewy and thickly coated.",
+        "Melt in the cheese, garnish with chopped parsley, and serve hot."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "ทานเล่น",
+        "ฮิต"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_092",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "มันเทศเชื่อมกรอบเกาหลี (โคกูมามัตทัง)",
+      "title_en": "Korean Candied Sweet Potatoes (Goguma Mattang)",
+      "name_en": "Korean Candied Sweet Potatoes (Goguma Mattang)",
+      "desc_en": "Crispy golden fried sweet potato chunks coated in a crackly caramelized sugar glaze and sprinkled with toasted black sesame seeds.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "มันเทศสีเหลืองหรือมันญี่ปุ่น",
+      "mainIngredient_en": "Sweet Potato",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "330 kcal",
+      "kcal": 330,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_092.webp",
+      "ingredients": [
+        "มันเทศญี่ปุ่นหั่นชิ้นพอดีคำ: 350 g",
+        "น้ำตาลทราย: 50 g",
+        "น้ำเชื่อมข้าวโพดหรือน้ำผึ้ง: 15 ml",
+        "น้ำมันพืชสำหรับทอด: 150 ml",
+        "งาดำคั่ว: 8 g"
+      ],
+      "ingredients_en": [
+        "Bite-Sized Sweet Potato Chunks: 350 g",
+        "Granulated Sugar: 50 g",
+        "Corn Syrup or Honey: 15 ml",
+        "Vegetable Oil for Frying: 150 ml",
+        "Toasted Black Sesame Seeds: 8 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มันเทศญี่ปุ่นหั่นชิ้นพอดีคำ",
+          "name_en": "Bite-Sized Sweet Potato Chunks",
+          "image": "sweet_potato.webp",
+          "metric": "350 g",
+          "imperial": "12.3 oz"
+        },
+        {
+          "name_th": "น้ำตาลทราย",
+          "name_en": "Granulated Sugar",
+          "image": "sugar.webp",
+          "metric": "50 g",
+          "imperial": "4 tbsp"
+        },
+        {
+          "name_th": "น้ำเชื่อมข้าวโพดหรือน้ำผึ้ง",
+          "name_en": "Corn Syrup or Honey",
+          "image": "honey.webp",
+          "metric": "15 ml",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "น้ำมันพืชสำหรับทอด",
+          "name_en": "Vegetable Oil for Frying",
+          "image": "oil.webp",
+          "metric": "150 ml",
+          "imperial": "2/3 cup"
+        },
+        {
+          "name_th": "งาดำคั่ว",
+          "name_en": "Toasted Black Sesame Seeds",
+          "image": "sesame_seeds.webp",
+          "metric": "8 g",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "แช่มันเทศหั่นชิ้นในน้ำเย็น 5 นาทีเพื่อล้างยางแล้วซับให้แห้งสนิท",
+        "ทอดมันเทศในน้ำมันไฟกลาง 6-8 นาทีจนสุกนุ่มด้านในและผิวนอกกรอบสีทอง ตักขึ้นพักสะเด็ดน้ำมัน",
+        "ตั้งกระทะใหม่ใส่น้ำมัน 1 ช้อนโต๊ะ น้ำตาลทราย และน้ำเชื่อม เคี่ยวไฟอ่อนโดยไม่ต้องคนจนละลายเป็นคาราเมลสีอำพัน",
+        "ใส่มันเทศทอดลงคลุกเคล้าเร็วๆ ให้คาราเมลเคลือบทั่ว ตักแยกชิ้นบนกระดาษไข โรยงาดำคั่วและพักให้กรอบ"
+      ],
+      "steps_en": [
+        "Soak the sweet potato chunks in cold water for 5 minutes to rinse starch, then pat completely dry.",
+        "Fry in medium-hot oil for 6-8 minutes until tender inside and crisp golden outside; drain well.",
+        "In a clean pan, melt 1 tablespoon oil, sugar, and syrup over low heat without stirring until golden caramel forms.",
+        "Quickly toss the fried sweet potatoes in the caramel, spread on parchment paper, sprinkle with black sesame seeds, and let crisp."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "ทานเล่น",
+        "มังสวิรัติ"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_093",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "กาแฟฟองครีมดัลโกน่าเกาหลี (ดัลโกน่าคอฟฟี่)",
+      "title_en": "Korean Whipped Dalgona Coffee",
+      "name_en": "Korean Whipped Dalgona Coffee",
+      "desc_en": "Velvety, cloud-like whipped coffee foam spooned over chilled creamy milk and ice for a cafe-style Korean favorite.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "กาแฟสำเร็จรูปและนมสด",
+      "mainIngredient_en": "Instant Coffee & Milk",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "180 kcal",
+      "kcal": 180,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_093.webp",
+      "ingredients": [
+        "ผงกาแฟสำเร็จรูป: 15 g",
+        "น้ำตาลทราย: 25 g",
+        "น้ำร้อนจัด: 30 ml",
+        "นมสดเย็น: 220 ml",
+        "น้ำแข็งก้อน: 100 g"
+      ],
+      "ingredients_en": [
+        "Instant Coffee Granules: 15 g",
+        "Granulated Sugar: 25 g",
+        "Hot Water: 30 ml",
+        "Chilled Whole Milk: 220 ml",
+        "Ice Cubes: 100 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ผงกาแฟสำเร็จรูป",
+          "name_en": "Instant Coffee Granules",
+          "image": "coffee.webp",
+          "metric": "15 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "น้ำตาลทราย",
+          "name_en": "Granulated Sugar",
+          "image": "sugar.webp",
+          "metric": "25 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "น้ำร้อนจัด",
+          "name_en": "Hot Water",
+          "image": "water.webp",
+          "metric": "30 ml",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "นมสดเย็น",
+          "name_en": "Chilled Whole Milk",
+          "image": "milk.webp",
+          "metric": "220 ml",
+          "imperial": "7.4 fl oz"
+        },
+        {
+          "name_th": "น้ำแข็งก้อน",
+          "name_en": "Ice Cubes",
+          "image": "ice.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        }
+      ],
+      "steps": [
+        "ใส่ผงกาแฟสำเร็จรูป น้ำตาลทราย และน้ำร้อนจัดลงในชามผสมในอัตราส่วน 1:1:1",
+        "ตีด้วยเครื่องตีไฟฟ้าหรือตะกร้อมือประมาณ 3-5 นาทีจนเนื้อฟูข้นตั้งยอดสีคาราเมลอ่อน",
+        "ใส่น้ำแข็งและเทนมสดเย็นลงในแก้วประมาณ 3/4 แก้ว",
+        "ตักฟองครีมกาแฟวางทับด้านบนให้พูนสวยงาม คนให้เข้ากันก่อนดื่ม"
+      ],
+      "steps_en": [
+        "Combine instant coffee, sugar, and hot water in equal parts in a mixing bowl.",
+        "Whip with a hand mixer or whisk for 3-5 minutes until thick, glossy, and holding stiff caramel-colored peaks.",
+        "Fill a glass with ice and pour chilled milk three-quarters full.",
+        "Spoon the whipped coffee cloud generously on top and stir well before drinking."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "ของหวาน",
+        "เครื่องดื่ม"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_094",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "นมสตรอว์เบอร์รีสดเกาหลี (ตัลกีอูยู)",
+      "title_en": "Korean Fresh Strawberry Milk (Ttalgi Uyu)",
+      "name_en": "Korean Fresh Strawberry Milk (Ttalgi Uyu)",
+      "desc_en": "Refreshing Korean cafe-style drink layering chunky homemade strawberry compote with cold, creamy milk.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "สตรอว์เบอร์รีสดและนมสด",
+      "mainIngredient_en": "Fresh Strawberries & Milk",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "220 kcal",
+      "kcal": 220,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_094.webp",
+      "ingredients": [
+        "สตรอว์เบอร์รีสดหั่นเต๋า: 200 g",
+        "น้ำตาลทราย: 45 g",
+        "น้ำมะนาวสด: 5 ml",
+        "นมสดเย็นจัด: 250 ml",
+        "น้ำแข็งก้อน: 80 g"
+      ],
+      "ingredients_en": [
+        "Diced Fresh Strawberries: 200 g",
+        "Granulated Sugar: 45 g",
+        "Fresh Lemon Juice: 5 ml",
+        "Chilled Whole Milk: 250 ml",
+        "Ice Cubes: 80 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "สตรอว์เบอร์รีสดหั่นเต๋า",
+          "name_en": "Diced Fresh Strawberries",
+          "image": "strawberry.webp",
+          "metric": "200 g",
+          "imperial": "7 oz"
+        },
+        {
+          "name_th": "น้ำตาลทราย",
+          "name_en": "Granulated Sugar",
+          "image": "sugar.webp",
+          "metric": "45 g",
+          "imperial": "3.5 tbsp"
+        },
+        {
+          "name_th": "น้ำมะนาวสด",
+          "name_en": "Fresh Lemon Juice",
+          "image": "lime.webp",
+          "metric": "5 ml",
+          "imperial": "1 tsp"
+        },
+        {
+          "name_th": "นมสดเย็นจัด",
+          "name_en": "Chilled Whole Milk",
+          "image": "milk.webp",
+          "metric": "250 ml",
+          "imperial": "1 cup"
+        },
+        {
+          "name_th": "น้ำแข็งก้อน",
+          "name_en": "Ice Cubes",
+          "image": "ice.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        }
+      ],
+      "steps": [
+        "แบ่งสตรอว์เบอร์รีครึ่งหนึ่งมาเคี่ยวกับน้ำตาลทรายและน้ำมะนาวด้วยไฟอ่อน 6-8 นาทีจนเป็นซอสข้น พักให้เย็น",
+        "นำสตรอว์เบอร์รีสดอีกครึ่งที่หั่นเต๋าลงผสมกับซอสที่เย็นแล้วเพื่อเพิ่มสัมผัสกรุบกรอบ",
+        "ตักซอสสตรอว์เบอร์รีลงก้นแก้วใส เติมน้ำแข็งแล้วค่อยๆ รินนมสดเย็นลงไปให้แยกชั้นสวยงาม",
+        "คนให้เข้ากันก่อนดื่มเพื่อความหอมหวานสดชื่น"
+      ],
+      "steps_en": [
+        "Simmer half of the diced strawberries with sugar and lemon juice over low heat for 6-8 minutes into a chunky syrup, then cool completely.",
+        "Fold the remaining fresh diced strawberries into the cooled syrup for bright texture.",
+        "Spoon the strawberry compote into the bottom of a glass, add ice, and slowly pour chilled milk over top.",
+        "Stir well before drinking for a sweet, creamy cafe treat."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9",
+      "tags": [
+        "เกาหลี",
+        "ของหวาน",
+        "เครื่องดื่ม"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_095",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ขนมปังปิ้งอินจอลมีผงถั่วเหลืองเกาหลี (อินจอลมีโทสต์)",
+      "title_en": "Korean Injeolmi Rice Cake Toast",
+      "name_en": "Korean Injeolmi Rice Cake Toast",
+      "desc_en": "Golden toasted sandwich filled with warm stretchy rice cake, dusted generously with nutty roasted soybean powder, sliced almonds, and honey.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "ขนมปังและแป้งต็อกอินจอลมี",
+      "mainIngredient_en": "Toast & Rice Cake",
+      "time": "12 นาที",
+      "time_en": "12 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "390 kcal",
+      "kcal": 390,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_095.webp",
+      "ingredients": [
+        "ขนมปังแผ่นหนา: 2 แผ่น",
+        "ต็อกอินจอลมีหรือโมจินุ่ม: 80 g",
+        "ผงถั่วเหลืองคั่ว (คินาโกะ/คงการุ): 25 g",
+        "อัลมอนด์สไลซ์อบ: 15 g",
+        "น้ำผึ้งหรือนมข้นหวาน: 25 ml",
+        "เนยจืด: 15 g"
+      ],
+      "ingredients_en": [
+        "Thick Bread Slices: 2 pcs",
+        "Injeolmi Rice Cake or Soft Mochi: 80 g",
+        "Roasted Soybean Powder: 25 g",
+        "Toasted Sliced Almonds: 15 g",
+        "Honey or Condensed Milk: 25 ml",
+        "Unsalted Butter: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ขนมปังแผ่นหนา",
+          "name_en": "Thick Bread Slices",
+          "image": "bread.webp",
+          "metric": "2 pcs",
+          "imperial": "2 pcs"
+        },
+        {
+          "name_th": "ต็อกอินจอลมีหรือโมจินุ่ม",
+          "name_en": "Injeolmi Rice Cake or Soft Mochi",
+          "image": "tteok.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ผงถั่วเหลืองคั่ว (คินาโกะ/คงการุ)",
+          "name_en": "Roasted Soybean Powder",
+          "image": "soy_powder.webp",
+          "metric": "25 g",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "อัลมอนด์สไลซ์อบ",
+          "name_en": "Toasted Sliced Almonds",
+          "image": "almonds.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        },
+        {
+          "name_th": "น้ำผึ้งหรือนมข้นหวาน",
+          "name_en": "Honey or Condensed Milk",
+          "image": "honey.webp",
+          "metric": "25 ml",
+          "imperial": "1.7 tbsp"
+        },
+        {
+          "name_th": "เนยจืด",
+          "name_en": "Unsalted Butter",
+          "image": "butter.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "ทาเนยบางๆ บนขนมปัง วางต็อกอินจอลมีหรือโมจิลงตรงกลางแล้วประกบด้วยขนมปังอีกแผ่น",
+        "นำไปปิ้งในกระทะหรือเครื่องทำแซนด์วิชไฟอ่อนจนขนมปังกรอบสีทองและโมจิด้านในนุ่มยืด",
+        "ตัดแบ่งเป็น 4 ชิ้น โรยผงถั่วเหลืองคั่วให้ทั่วจนฟูสวย",
+        "โรยอัลมอนด์สไลซ์อบและราดน้ำผึ้งหรือนมข้นหวาน เสิร์ฟอุ่นๆ"
+      ],
+      "steps_en": [
+        "Butter the bread lightly, layer the rice cake or mochi between the two slices, and press gently.",
+        "Toast in a skillet or sandwich press over low heat until golden crisp outside and soft and stretchy inside.",
+        "Cut into quarters and dust generously with roasted soybean powder.",
+        "Top with toasted sliced almonds, drizzle with honey or condensed milk, and serve warm."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8",
+      "tags": [
+        "เกาหลี",
+        "ของหวาน",
+        "คาเฟ่"
+      ]
+    },
+    {
+      "recipe_id": "kr_pop_096",
+      "packId": "kr_popular",
+      "country": "KR",
+      "cuisine_th": "เกาหลี",
+      "cuisine_en": "Korean",
+      "title": "ชาขิงอบเชยลูกพลับเย็นเกาหลี (ซูจองกวา)",
+      "title_en": "Korean Cinnamon Ginger Punch (Sujeonggwa)",
+      "name_en": "Korean Cinnamon Ginger Punch (Sujeonggwa)",
+      "desc_en": "Aromatic chilled Korean traditional punch brewed from fresh ginger and cinnamon sticks, sweetened with brown sugar and garnished with dried persimmon.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "ขิงสดและอบเชยแท่ง",
+      "mainIngredient_en": "Fresh Ginger & Cinnamon",
+      "time": "40 นาที",
+      "time_en": "40 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "140 kcal",
+      "kcal": 140,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/kr_popular/kr_pop_096.webp",
+      "ingredients": [
+        "ขิงสดหั่นแว่นบาง: 60 g",
+        "อบเชยแท่ง: 30 g",
+        "น้ำตาลทรายแดง: 80 g",
+        "น้ำเปล่า: 1200 ml",
+        "ลูกพลับแห้งหั่นชิ้นและเมล็ดสน: 30 g"
+      ],
+      "ingredients_en": [
+        "Thinly Sliced Fresh Ginger: 60 g",
+        "Cinnamon Sticks: 30 g",
+        "Brown Sugar: 80 g",
+        "Water: 1200 ml",
+        "Dried Persimmon and Pine Nuts: 30 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ขิงสดหั่นแว่นบาง",
+          "name_en": "Thinly Sliced Fresh Ginger",
+          "image": "ginger.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "อบเชยแท่ง",
+          "name_en": "Cinnamon Sticks",
+          "image": "cinnamon.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        },
+        {
+          "name_th": "น้ำตาลทรายแดง",
+          "name_en": "Brown Sugar",
+          "image": "brown_sugar.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "น้ำเปล่า",
+          "name_en": "Water",
+          "image": "water.webp",
+          "metric": "1200 ml",
+          "imperial": "5 cups"
+        },
+        {
+          "name_th": "ลูกพลับแห้งหั่นชิ้นและเมล็ดสน",
+          "name_en": "Dried Persimmon and Pine Nuts",
+          "image": "persimmon.webp",
+          "metric": "30 g",
+          "imperial": "1 oz"
+        }
+      ],
+      "steps": [
+        "ต้มขิงหั่นแว่นในน้ำ 600 มล. และต้มอบเชยแท่งในน้ำอีก 600 มล. แยกหม้อด้วยไฟอ่อน 25 นาทีเพื่อให้กลิ่นหอมสะอาด",
+        "กรองเอากากขิงและอบเชยออกแล้วเทน้ำต้มทั้งสองรวมกันในหม้อเดียว",
+        "เติมน้ำตาลทรายแดงต้มไฟอ่อนอีก 5 นาทีจนละลายดีแล้วพักให้เย็นสนิท นำเข้าตู้เย็น",
+        "เสิร์ฟเย็นจัดในถ้วยพร้อมลูกพลับแห้งและเมล็ดสนลอยหน้า"
+      ],
+      "steps_en": [
+        "Simmer sliced ginger in 600 ml water and cinnamon sticks in another 600 ml water separately over low heat for 25 minutes.",
+        "Strain out the solids and combine both aromatic infusions in a single pot.",
+        "Stir in brown sugar, simmer 5 minutes until dissolved, then cool completely and chill thoroughly.",
+        "Serve ice-cold garnished with dried persimmon pieces and floating pine nuts."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7",
+      "tags": [
+        "เกาหลี",
+        "ของหวาน",
+        "เครื่องดื่ม",
+        "ผู้สูงอายุ"
       ]
     }
   ]

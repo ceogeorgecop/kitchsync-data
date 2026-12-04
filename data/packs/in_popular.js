@@ -1,4 +1,4 @@
-// KitchSync Master Pack: in_popular (56 recipes)
+// KitchSync Master Pack: in_popular (100 recipes)
 window.KITCHSYNC_PACK_DATA = window.KITCHSYNC_PACK_DATA || {};
 window.KITCHSYNC_PACK_DATA.in_popular = {
   "pack_id": "indian_popular_48",
@@ -8,8 +8,8 @@ window.KITCHSYNC_PACK_DATA.in_popular = {
     "th": "อินเดีย",
     "en": "Indian"
   },
-  "version": "2026.11.26.1",
-  "total_recipes": 56,
+  "version": "2026.12.04.2",
+  "total_recipes": 100,
   "recipes": [
     {
       "recipe_id": "in_pop_001",
@@ -4677,6 +4677,3847 @@ window.KITCHSYNC_PACK_DATA.in_popular = {
         "Soak the soft cheese patties in the chilled saffron milk for at least 2 hours so they absorb the creamy flavor.",
         "Serve chilled, garnished with pistachios, almonds, and dried rose petals."
       ]
+    },
+    {
+      "recipe_id": "in_pop_057",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ชีสพาเนียร์ผัดเครื่องเทศสับ (พาเนียร์บูร์จี)",
+      "title_en": "Paneer Bhurji (Spiced Scrambled Paneer)",
+      "name_en": "Paneer Bhurji (Spiced Scrambled Paneer)",
+      "desc_en": "A quick North Indian favorite of crumbled fresh cottage cheese stir-fried with onions, tomatoes, ginger, and aromatic warm spices.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "ชีสพาเนียร์",
+      "mainIngredient_en": "Paneer",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "340 kcal",
+      "kcal": 340,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/in_popular/in_pop_057.webp",
+      "ingredients": [
+        "ชีสพาเนียร์บี้หยาบ: 250 g",
+        "หอมใหญ่สับ: 80 g",
+        "มะเขือเทศหั่นเต๋า: 100 g",
+        "ขิงกระเทียมบด: 15 g",
+        "ผงการัมมาซาลาและผงขมิ้น: 6 g"
+      ],
+      "ingredients_en": [
+        "Crumbled Paneer: 250 g",
+        "Chopped Onion: 80 g",
+        "Diced Tomato: 100 g",
+        "Ginger-Garlic Paste: 15 g",
+        "Garam Masala & Turmeric: 6 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ชีสพาเนียร์บี้หยาบ",
+          "name_en": "Crumbled Paneer",
+          "image": "paneer.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "หอมใหญ่สับ",
+          "name_en": "Chopped Onion",
+          "image": "onion.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "มะเขือเทศหั่นเต๋า",
+          "name_en": "Diced Tomato",
+          "image": "tomato.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "ขิงกระเทียมบด",
+          "name_en": "Ginger-Garlic Paste",
+          "image": "ginger_garlic.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "ผงการัมมาซาลาและผงขมิ้น",
+          "name_en": "Garam Masala & Turmeric",
+          "image": "garam_masala.webp",
+          "metric": "6 g",
+          "imperial": "1.5 tsp"
+        }
+      ],
+      "steps": [
+        "ตั้งกระทะใส่น้ำมันหรือเนยใส เจียวหอมใหญ่สับกับขิงกระเทียมบดจนหอมและเริ่มเปลี่ยนสีเหลืองอ่อน",
+        "ใส่มะเขือเทศหั่นเต๋า ผงขมิ้น และพริกป่นลงผัดจนมะเขือเทศนิ่มเข้าเนื้อ",
+        "ใส่ชีสพาเนียร์บี้หยาบ ปรุงรสด้วยเกลือและผงการัมมาซาลา ผัดคลุกเคล้าไฟกลาง 3–4 นาที",
+        "ปิดไฟ โรยผักชีซอยสด เสิร์ฟร้อนๆ คู่กับโรตีหรือขนมปังปิ้ง"
+      ],
+      "steps_en": [
+        "Heat oil or ghee in a pan and saute chopped onions with ginger-garlic paste until fragrant and lightly golden.",
+        "Add diced tomatoes, turmeric, and chili powder, cooking until the tomatoes soften into a jammy base.",
+        "Fold in the crumbled paneer, season with salt and garam masala, and stir-fry over medium heat for 3-4 minutes.",
+        "Turn off the heat, garnish with fresh cilantro, and serve hot with roti or buttered toast."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_058",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "มันฝรั่งผัดมะเขือเทศและถั่วลันเตา (อาลูมาตาร์)",
+      "title_en": "Aloo Matar (Spiced Potato and Pea Stir-Fry)",
+      "name_en": "Aloo Matar (Spiced Potato and Pea Stir-Fry)",
+      "desc_en": "Tender potato cubes and sweet green peas simmered quickly in a fragrant Punjabi tomato-cumin masala sauce.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "มันฝรั่งและถั่วลันเตา",
+      "mainIngredient_en": "Potato and Green Peas",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "290 kcal",
+      "kcal": 290,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_058.webp",
+      "ingredients": [
+        "มันฝรั่งหั่นเต๋า: 300 g",
+        "เมล็ดถั่วลันเตา: 120 g",
+        "มะเขือเทศสับละเอียด: 150 g",
+        "เมล็ดยี่หร่าและผงลูกผักชี: 8 g",
+        "ขิงสับละเอียด: 10 g"
+      ],
+      "ingredients_en": [
+        "Diced Potato: 300 g",
+        "Green Peas: 120 g",
+        "Finely Chopped Tomato: 150 g",
+        "Cumin Seeds & Coriander Powder: 8 g",
+        "Minced Ginger: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มันฝรั่งหั่นเต๋า",
+          "name_en": "Diced Potato",
+          "image": "potato.webp",
+          "metric": "300 g",
+          "imperial": "10.6 oz"
+        },
+        {
+          "name_th": "เมล็ดถั่วลันเตา",
+          "name_en": "Green Peas",
+          "image": "green_peas.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "มะเขือเทศสับละเอียด",
+          "name_en": "Finely Chopped Tomato",
+          "image": "tomato.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "เมล็ดยี่หร่าและผงลูกผักชี",
+          "name_en": "Cumin Seeds & Coriander Powder",
+          "image": "cumin_seeds.webp",
+          "metric": "8 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "ขิงสับละเอียด",
+          "name_en": "Minced Ginger",
+          "image": "ginger.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "เจียวเมล็ดยี่หร่าและขิงสับในน้ำมันร้อนจนหอม ใส่มะเขือเทศสับและผงลูกผักชีผัดจนแตกมัน",
+        "ใส่มันฝรั่งหั่นเต๋าและถั่วลันเตาลงผัดคลุกเคล้าให้เข้ากับเครื่องเทศ เติมน้ำเล็กน้อยแล้วปิดฝาเคี่ยวไฟอ่อน 12 นาที",
+        "เปิดฝาปรุงรสด้วยเกลือและผงการัมมาซาลา ผัดต่อจนซอสเคลือบมันฝรั่งและถั่วลันเตาจนสุกนุ่ม"
+      ],
+      "steps_en": [
+        "Temper cumin seeds and minced ginger in hot oil until aromatic, then saute chopped tomatoes and coriander powder until rich.",
+        "Add diced potatoes and green peas, toss well in the spiced base, pour in a splash of water, and simmer covered for 12 minutes.",
+        "Season with salt and a pinch of garam masala, then cook uncovered until the sauce coats the tender potatoes and peas."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "in_pop_059",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "เห็ดผัดพริกไทยดำสไตล์อินเดียใต้ (มัชรูมเปปเปอร์ฟราย)",
+      "title_en": "Mushroom Pepper Fry (South Indian Spiced Mushrooms)",
+      "name_en": "Mushroom Pepper Fry (South Indian Spiced Mushrooms)",
+      "desc_en": "Meaty mushrooms stir-fried with freshly cracked black pepper, fennel seeds, and aromatic curry leaves in a bold South Indian dry roast.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "เห็ดแชมปิญอง",
+      "mainIngredient_en": "Button Mushrooms",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "210 kcal",
+      "kcal": 210,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/in_popular/in_pop_059.webp",
+      "ingredients": [
+        "เห็ดแชมปิญองหรือเห็ดนางรมหลวงหั่นชิ้น: 300 g",
+        "พริกไทยดำบดหยาบ: 8 g",
+        "หอมแดงซอย: 60 g",
+        "ใบแกง (ใบกะหรี่): 10 g",
+        "เมล็ดเทียนข้าวเปลือก (Fennel): 5 g"
+      ],
+      "ingredients_en": [
+        "Sliced Mushrooms: 300 g",
+        "Coarsely Crushed Black Pepper: 8 g",
+        "Sliced Shallots: 60 g",
+        "Fresh Curry Leaves: 10 g",
+        "Fennel Seeds: 5 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เห็ดแชมปิญองหั่นชิ้น",
+          "name_en": "Sliced Mushrooms",
+          "image": "mushroom.webp",
+          "metric": "300 g",
+          "imperial": "10.6 oz"
+        },
+        {
+          "name_th": "พริกไทยดำบดหยาบ",
+          "name_en": "Coarsely Crushed Black Pepper",
+          "image": "black_pepper.webp",
+          "metric": "8 g",
+          "imperial": "1.5 tsp"
+        },
+        {
+          "name_th": "หอมแดงซอย",
+          "name_en": "Sliced Shallots",
+          "image": "shallot.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "ใบแกง",
+          "name_en": "Fresh Curry Leaves",
+          "image": "curry_leaves.webp",
+          "metric": "10 g",
+          "imperial": "1 sprig"
+        },
+        {
+          "name_th": "เมล็ดเทียนข้าวเปลือก",
+          "name_en": "Fennel Seeds",
+          "image": "fennel_seeds.webp",
+          "metric": "5 g",
+          "imperial": "1 tsp"
+        }
+      ],
+      "steps": [
+        "ตั้งกระทะใส่น้ำมัน เจียวเมล็ดเทียนข้าวเปลือกและใบแกงจนกรอบหอม ใส่หอมแดงซอยลงผัดจนนิ่ม",
+        "ใส่เห็ดหั่นชิ้นลงผัดด้วยไฟแรงจนน้ำเห็ดแห้งและขอบเริ่มเกรียมหอม",
+        "ปรุงรสด้วยพริกไทยดำบดหยาบ ผงขมิ้น และเกลือ ผัดคลุกเคล้าเร็วๆ อีก 2 นาทีแล้วยกลงเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Heat oil in a skillet, splutter fennel seeds and curry leaves until crisp, then saute sliced shallots until soft.",
+        "Add sliced mushrooms and stir-fry over high heat until moisture evaporates and edges turn golden brown.",
+        "Toss with coarsely crushed black pepper, a pinch of turmeric, and salt for 2 minutes, then serve hot."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_060",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ไข่ต้มผัดซอสมาซาลาแห้ง (เอ็กซ์ทาวามาซาลา)",
+      "title_en": "Egg Tawa Masala (Pan-Seared Spiced Boiled Eggs)",
+      "name_en": "Egg Tawa Masala (Pan-Seared Spiced Boiled Eggs)",
+      "desc_en": "Halved hard-boiled eggs seared on a hot griddle with a punchy Mumbai-style onion, tomato, and red chili spice paste.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "ไข่ไก่ต้ม",
+      "mainIngredient_en": "Boiled Eggs",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "310 kcal",
+      "kcal": 310,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/in_popular/in_pop_060.webp",
+      "ingredients": [
+        "ไข่ไก่ต้มสุกผ่าครึ่ง: 4 ฟอง",
+        "หอมใหญ่สับละเอียด: 80 g",
+        "มะเขือเทศสับละเอียด: 100 g",
+        "ผงพริกแคชเมียร์และผงการัมมาซาลา: 8 g",
+        "เนยจืด: 15 g"
+      ],
+      "ingredients_en": [
+        "Halved Hard-Boiled Eggs: 4 pcs",
+        "Finely Chopped Onion: 80 g",
+        "Finely Chopped Tomato: 100 g",
+        "Kashmiri Chili & Garam Masala: 8 g",
+        "Unsalted Butter: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ไข่ไก่ต้มสุกผ่าครึ่ง",
+          "name_en": "Halved Hard-Boiled Eggs",
+          "image": "egg.webp",
+          "metric": "4 ฟอง",
+          "imperial": "4 pcs"
+        },
+        {
+          "name_th": "หอมใหญ่สับละเอียด",
+          "name_en": "Finely Chopped Onion",
+          "image": "onion.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "มะเขือเทศสับละเอียด",
+          "name_en": "Finely Chopped Tomato",
+          "image": "tomato.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "ผงพริกแคชเมียร์และผงการัมมาซาลา",
+          "name_en": "Kashmiri Chili & Garam Masala",
+          "image": "chili_powder.webp",
+          "metric": "8 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "เนยจืด",
+          "name_en": "Unsalted Butter",
+          "image": "butter.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "ละลายเนยในกระทะแบน ผัดหอมใหญ่สับกับมะเขือเทศและขิงกระเทียมจนงวดเป็นซอสข้น",
+        "เติมผงพริกแคชเมียร์ ผงการัมมาซาลา และเกลือ ผัดให้เครื่องเทศหอมและสีแดงสวย",
+        "วางไข่ต้มผ่าครึ่งคว่ำหน้าลงในซอสบนกระทะ จี่ไฟกลางให้ซอสเคลือบไข่จนหอม แล้วตักเสิร์ฟพร้อมผักชีและมะนาว"
+      ],
+      "steps_en": [
+        "Melt butter on a flat pan and saute finely chopped onions, tomatoes, and ginger-garlic into a thick masala base.",
+        "Stir in Kashmiri chili powder, garam masala, and salt until the spices turn fragrant and vibrant red.",
+        "Place the halved boiled eggs cut-side down into the spiced sauce, sear gently to coat, and garnish with cilantro and lime."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_061",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ผักโขมผัดข้าวโพดหวานและกระเทียม (ปาลักคอร์น)",
+      "title_en": "Palak Corn (Garlic Spiced Spinach and Sweet Corn)",
+      "name_en": "Palak Corn (Garlic Spiced Spinach and Sweet Corn)",
+      "desc_en": "Sweet golden corn kernels folded into a velvety garlic-tempered spinach gravy lightly spiced with cumin and nutmeg.",
+      "category": "จานด่วน",
+      "universalCategory": "quick_easy",
+      "mainIngredient": "ผักโขมและข้าวโพดหวาน",
+      "mainIngredient_en": "Spinach and Sweet Corn",
+      "time": "18 นาที",
+      "time_en": "18 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "250 kcal",
+      "kcal": 250,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_061.webp",
+      "ingredients": [
+        "ผักโขมสดลวกปั่นละเอียด: 250 g",
+        "เมล็ดข้าวโพดหวานต้มสุก: 150 g",
+        "กระเทียมสับละเอียด: 15 g",
+        "เมล็ดยี่หร่า: 5 g",
+        "ครีมสดหรือนมสด: 40 ml"
+      ],
+      "ingredients_en": [
+        "Blanched Spinach Puree: 250 g",
+        "Boiled Sweet Corn Kernels: 150 g",
+        "Minced Garlic: 15 g",
+        "Cumin Seeds: 5 g",
+        "Fresh Cream or Milk: 40 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ผักโขมสด",
+          "name_en": "Fresh Spinach",
+          "image": "spinach.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "เมล็ดข้าวโพดหวาน",
+          "name_en": "Sweet Corn Kernels",
+          "image": "sweet_corn.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "กระเทียมสับ",
+          "name_en": "Minced Garlic",
+          "image": "garlic.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "เมล็ดยี่หร่า",
+          "name_en": "Cumin Seeds",
+          "image": "cumin_seeds.webp",
+          "metric": "5 g",
+          "imperial": "1 tsp"
+        },
+        {
+          "name_th": "ครีมสด",
+          "name_en": "Fresh Cream",
+          "image": "cream.webp",
+          "metric": "40 ml",
+          "imperial": "2.5 tbsp"
+        }
+      ],
+      "steps": [
+        "ลวกผักโขมในน้ำเดือด 1 นาทีแล้วน็อกน้ำเย็น นำไปปั่นให้เนียนละเอียดเป็นสีเขียวสด",
+        "เจียวเมล็ดยี่หร่าและกระเทียมสับในเนยหรือน้ำมันจนหอม ใส่ซอสผักโขมปั่นลงเคี่ยวไฟอ่อน",
+        "ใส่เมล็ดข้าวโพดหวานต้มสุก ปรุงรสด้วยเกลือและผงการัมมาซาลา เติมครีมสดคนให้เข้ากันแล้วยกลงเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Blanch spinach in boiling water for 1 minute, plunge into ice water, and blend into a smooth bright-green puree.",
+        "Temper cumin seeds and minced garlic in butter or oil until golden, then pour in the spinach puree and simmer gently.",
+        "Stir in the sweet corn kernels, season with salt and garam masala, swirl in fresh cream, and serve warm."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "in_pop_062",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ข้าวหมกกุ้งเครื่องเทศอินเดีย (พรอนบริยานี)",
+      "title_en": "Spiced Prawn Biryani",
+      "name_en": "Spiced Prawn Biryani",
+      "desc_en": "Fragrant long-grain basmati rice layered with juicy spiced prawns, caramelized onions, mint leaves, and saffron milk.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "กุ้งสดและข้าวบาสมาติ",
+      "mainIngredient_en": "Prawns and Basmati Rice",
+      "time": "40 นาที",
+      "time_en": "40 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "520 kcal",
+      "kcal": 520,
+      "dietaryTags": [
+        "Gluten-Free",
+        "High-Protein",
+        "Pescatarian"
+      ],
+      "image": "images/packs/in_popular/in_pop_062.webp",
+      "ingredients": [
+        "กุ้งขาวแกะเปลือกไว้หาง: 300 g",
+        "ข้าวบาสมาติแช่น้ำ: 250 g",
+        "โยเกิร์ตรสธรรมชาติ: 60 g",
+        "หอมแดงเจียวกรอบ: 50 g",
+        "เครื่องเทศบริยานีและใบสะระแหน่: 20 g"
+      ],
+      "ingredients_en": [
+        "Peeled Prawns: 300 g",
+        "Soaked Basmati Rice: 250 g",
+        "Plain Yogurt: 60 g",
+        "Crispy Fried Shallots: 50 g",
+        "Biryani Masala & Fresh Mint: 20 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "กุ้งขาวแกะเปลือก",
+          "name_en": "Peeled Prawns",
+          "image": "shrimp.webp",
+          "metric": "300 g",
+          "imperial": "10.6 oz"
+        },
+        {
+          "name_th": "ข้าวบาสมาติ",
+          "name_en": "Basmati Rice",
+          "image": "basmati_rice.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "โยเกิร์ตรสธรรมชาติ",
+          "name_en": "Plain Yogurt",
+          "image": "yogurt.webp",
+          "metric": "60 g",
+          "imperial": "0.25 cup"
+        },
+        {
+          "name_th": "หอมแดงเจียวกรอบ",
+          "name_en": "Crispy Fried Shallots",
+          "image": "fried_shallot.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "เครื่องเทศบริยานีและใบสะระแหน่",
+          "name_en": "Biryani Masala & Fresh Mint",
+          "image": "mint.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        }
+      ],
+      "steps": [
+        "หมักกุ้งกับโยเกิร์ต ผงขมิ้น ผงพริก และเครื่องเทศบริยานีพักไว้ 15 นาที ขณะเดียวกันต้มข้าวบาสมาติให้สุกประมาณ 70% แล้วสะเด็ดน้ำ",
+        "ผัดกุ้งหมักกับมะเขือเทศและหอมเจียวครึ่งหนึ่งพอสุกตึงในหม้อก้นหนา",
+        "เกลี่ยข้าวบาสมาติทับด้านบน โรยหอมเจียวที่เหลือ ใบสะระแหน่ และพรมนมแช่หญ้าฝรั่นหรือขมิ้น",
+        "ปิดฝาสนิทอบไฟอ่อนสุด 12–15 นาทีจนข้าวระอุหอมทั่วหม้อ ตักเสิร์ฟคู่ไรตาแตงกวา"
+      ],
+      "steps_en": [
+        "Marinate prawns with yogurt, turmeric, chili powder, and biryani masala for 15 minutes while parboiling the basmati rice until 70% cooked.",
+        "Saute the marinated prawns with diced tomatoes and half the crispy shallots in a heavy-bottomed pot until just pink.",
+        "Layer the parboiled rice over the prawns, top with remaining fried shallots, fresh mint, and a drizzle of saffron-infused milk.",
+        "Seal tightly and steam over very low heat for 12-15 minutes until fluffy and aromatic, then serve with cucumber raita."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "in_pop_063",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ข้าวผัดมะพร้าวขูดและเม็ดมะม่วงหิมพานต์ (โคโคนัทไรซ์)",
+      "title_en": "South Indian Coconut Rice",
+      "name_en": "South Indian Coconut Rice",
+      "desc_en": "Fluffy steamed rice tossed with freshly grated coconut, roasted cashews, mustard seeds, and crisp curry leaves.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "ข้าวสวยและมะพร้าวขูดขาว",
+      "mainIngredient_en": "Steamed Rice and Grated Coconut",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "380 kcal",
+      "kcal": 380,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_063.webp",
+      "ingredients": [
+        "ข้าวสวยบาสมาติหรือข้าวหอมมะลิหุงร่วน: 350 g",
+        "มะพร้าวขูดขาวสด: 80 g",
+        "เม็ดมะม่วงหิมพานต์: 40 g",
+        "เมล็ดมัสตาร์ดดำและพริกแห้ง: 8 g",
+        "ใบแกงสด: 8 g"
+      ],
+      "ingredients_en": [
+        "Cooked Fluffy Rice: 350 g",
+        "Fresh Grated Coconut: 80 g",
+        "Cashew Nuts: 40 g",
+        "Black Mustard Seeds & Dried Chili: 8 g",
+        "Fresh Curry Leaves: 8 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ข้าวสวยหุงร่วน",
+          "name_en": "Cooked Fluffy Rice",
+          "image": "rice.webp",
+          "metric": "350 g",
+          "imperial": "12.3 oz"
+        },
+        {
+          "name_th": "มะพร้าวขูดขาวสด",
+          "name_en": "Fresh Grated Coconut",
+          "image": "coconut.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "เม็ดมะม่วงหิมพานต์",
+          "name_en": "Cashew Nuts",
+          "image": "cashew.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        },
+        {
+          "name_th": "เมล็ดมัสตาร์ดดำและพริกแห้ง",
+          "name_en": "Black Mustard Seeds & Dried Chili",
+          "image": "mustard_seeds.webp",
+          "metric": "8 g",
+          "imperial": "1.5 tsp"
+        },
+        {
+          "name_th": "ใบแกงสด",
+          "name_en": "Fresh Curry Leaves",
+          "image": "curry_leaves.webp",
+          "metric": "8 g",
+          "imperial": "1 sprig"
+        }
+      ],
+      "steps": [
+        "ตั้งน้ำมันมะพร้าวหรือน้ำมันพืชในกระทะ ใส่เมล็ดมัสตาร์ด พริกแห้ง ใบแกง และเม็ดมะม่วงหิมพานต์คั่วจนเหลืองหอม",
+        "ใส่มะพร้าวขูดขาวลงผัดไฟอ่อนประมาณ 2 นาทีให้หอมมันโดยไม่ให้เปลี่ยนสี",
+        "ใส่ข้าวสวยและเกลือลงผัดคลุกเคล้าเบามือให้เม็ดข้าวร่วนสวยและหอมกลิ่นมะพร้าวทั่วถึง"
+      ],
+      "steps_en": [
+        "Heat coconut or vegetable oil in a pan and temper mustard seeds, dried red chilies, curry leaves, and cashews until golden.",
+        "Add freshly grated coconut and saute gently over low heat for 2 minutes until fragrant without browning.",
+        "Fold in the cooked rice and salt, tossing lightly until every grain is coated in aromatic coconut tempering."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_064",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ข้าวผัดมะเขือเทศเครื่องเทศอินเดียใต้ (โทเมโทไรซ์)",
+      "title_en": "Thakkali Sadam (South Indian Tomato Rice)",
+      "name_en": "Thakkali Sadam (South Indian Tomato Rice)",
+      "desc_en": "A vibrant one-pot South Indian rice dish cooked with ripe tangy tomatoes, warm whole spices, and fragrant curry leaves.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "ข้าวสวยและมะเขือเทศสุก",
+      "mainIngredient_en": "Rice and Ripe Tomatoes",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "360 kcal",
+      "kcal": 360,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_064.webp",
+      "ingredients": [
+        "ข้าวสวยหุงร่วน: 350 g",
+        "มะเขือเทศสุกสับละเอียด: 250 g",
+        "หอมใหญ่ซอย: 80 g",
+        "ขิงกระเทียมบด: 12 g",
+        "ผงพริกและผงการัมมาซาลา: 8 g"
+      ],
+      "ingredients_en": [
+        "Cooked Fluffy Rice: 350 g",
+        "Finely Chopped Ripe Tomatoes: 250 g",
+        "Sliced Onion: 80 g",
+        "Ginger-Garlic Paste: 12 g",
+        "Chili Powder & Garam Masala: 8 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ข้าวสวยหุงร่วน",
+          "name_en": "Cooked Fluffy Rice",
+          "image": "rice.webp",
+          "metric": "350 g",
+          "imperial": "12.3 oz"
+        },
+        {
+          "name_th": "มะเขือเทศสุก",
+          "name_en": "Ripe Tomatoes",
+          "image": "tomato.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "หอมใหญ่ซอย",
+          "name_en": "Sliced Onion",
+          "image": "onion.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ขิงกระเทียมบด",
+          "name_en": "Ginger-Garlic Paste",
+          "image": "ginger_garlic.webp",
+          "metric": "12 g",
+          "imperial": "2.5 tsp"
+        },
+        {
+          "name_th": "ผงพริกและผงการัมมาซาลา",
+          "name_en": "Chili Powder & Garam Masala",
+          "image": "garam_masala.webp",
+          "metric": "8 g",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "เจียวเมล็ดมัสตาร์ด อบเชย กานพลู และใบแกงในน้ำมันร้อน ใส่หอมใหญ่และขิงกระเทียมบดลงผัดจนหอม",
+        "ใส่มะเขือเทศสับ ผงขมิ้น ผงพริก และเกลือ เคี่ยวจนมะเขือเทศงวดเป็นซอสข้นสีแดงสด",
+        "ใส่ข้าวสวยและผงการัมมาซาลาลงคลุกเคล้าให้ซอสเคลือบเม็ดข้าวทั่วถึง โรยผักชีซอยพร้อมเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Temper mustard seeds, cinnamon, cloves, and curry leaves in hot oil, then saute sliced onions and ginger-garlic paste.",
+        "Add chopped tomatoes, turmeric, chili powder, and salt, cooking down into a thick, glossy tomato masala.",
+        "Toss in the cooked rice and garam masala until evenly coated, then garnish with fresh cilantro and serve."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "in_pop_065",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ข้าวคลุกโยเกิร์ตและเมล็ดมัสตาร์ด (เคิร์ดไรซ์)",
+      "title_en": "Curd Rice (South Indian Tempered Yogurt Rice)",
+      "name_en": "Curd Rice (South Indian Tempered Yogurt Rice)",
+      "desc_en": "Cooling, creamy South Indian comfort rice mixed with tangy yogurt and topped with a sizzling mustard seed and curry leaf tempering.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "ข้าวสวยและโยเกิร์ต",
+      "mainIngredient_en": "Steamed Rice and Yogurt",
+      "time": "12 นาที",
+      "time_en": "12 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "310 kcal",
+      "kcal": 310,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_065.webp",
+      "ingredients": [
+        "ข้าวสวยหุงนุ่ม: 300 g",
+        "โยเกิร์ตรสธรรมชาติ: 180 g",
+        "เมล็ดมัสตาร์ดดำและขิงสับ: 10 g",
+        "ใบแกงและพริกเขียวซอย: 10 g",
+        "เมล็ดทับทิมสำหรับโรยหน้า: 30 g"
+      ],
+      "ingredients_en": [
+        "Soft Cooked Rice: 300 g",
+        "Plain Yogurt: 180 g",
+        "Black Mustard Seeds & Minced Ginger: 10 g",
+        "Curry Leaves & Green Chili: 10 g",
+        "Pomegranate Arils: 30 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ข้าวสวยหุงนุ่ม",
+          "name_en": "Soft Cooked Rice",
+          "image": "rice.webp",
+          "metric": "300 g",
+          "imperial": "10.6 oz"
+        },
+        {
+          "name_th": "โยเกิร์ตรสธรรมชาติ",
+          "name_en": "Plain Yogurt",
+          "image": "yogurt.webp",
+          "metric": "180 g",
+          "imperial": "0.75 cup"
+        },
+        {
+          "name_th": "เมล็ดมัสตาร์ดดำและขิงสับ",
+          "name_en": "Black Mustard Seeds & Minced Ginger",
+          "image": "mustard_seeds.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "ใบแกงและพริกเขียวซอย",
+          "name_en": "Curry Leaves & Green Chili",
+          "image": "curry_leaves.webp",
+          "metric": "10 g",
+          "imperial": "1 sprig"
+        },
+        {
+          "name_th": "เมล็ดทับทิม",
+          "name_en": "Pomegranate Arils",
+          "image": "pomegranate.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "บี้ข้าวสวยหุงนุ่มขณะอุ่นเบาๆ ผสมกับโยเกิร์ตรสธรรมชาติ นมสดเล็กน้อย และเกลือให้เนื้อเนียนครีมมี่",
+        "ตั้งกระทะเล็กใส่น้ำมัน เจียวเมล็ดมัสตาร์ดดำ ขิงสับ พริกเขียว และใบแกงจนแตกหอม",
+        "ราดน้ำมันเครื่องเทศลงบนข้าวโยเกิร์ต คลุกเคล้าเบาๆ แล้วโรยผักชีและเมล็ดทับทิม เสิร์ฟเย็นหรืออุณหภูมิห้อง"
+      ],
+      "steps_en": [
+        "Lightly mash warm soft rice and mix with plain yogurt, a splash of milk, and salt until creamy and smooth.",
+        "In a small pan, heat oil and splutter black mustard seeds, minced ginger, green chili, and curry leaves until crisp.",
+        "Pour the sizzling tempering over the yogurt rice, stir gently, and top with cilantro and pomegranate arils."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "in_pop_066",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ข้าวผัดมะขามเปียกและถั่วลิสง (ปูลิโยดาไร)",
+      "title_en": "Puliyodarai (Tangy Tamarind Rice)",
+      "name_en": "Puliyodarai (Tangy Tamarind Rice)",
+      "desc_en": "Traditional South Indian temple-style rice coated in a spiced tamarind glaze with crunchy roasted peanuts and toasted sesame.",
+      "category": "ข้าว/เส้น",
+      "universalCategory": "rice_noodles",
+      "mainIngredient": "ข้าวสวยและน้ำมะขามเปียก",
+      "mainIngredient_en": "Rice and Tamarind",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "390 kcal",
+      "kcal": 390,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_066.webp",
+      "ingredients": [
+        "ข้าวสวยหุงร่วน: 350 g",
+        "น้ำมะขามเปียกเข้มข้น: 60 ml",
+        "ถั่วลิสงคั่ว: 50 g",
+        "เมล็ดมัสตาร์ด พริกแห้ง และงาขาวคั่ว: 15 g",
+        "น้ำตาลโตนดหรือน้ำตาลทรายแดง: 10 g"
+      ],
+      "ingredients_en": [
+        "Cooked Fluffy Rice: 350 g",
+        "Thick Tamarind Extract: 60 ml",
+        "Roasted Peanuts: 50 g",
+        "Mustard Seeds, Dried Chili & Sesame: 15 g",
+        "Jaggery or Brown Sugar: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ข้าวสวยหุงร่วน",
+          "name_en": "Cooked Fluffy Rice",
+          "image": "rice.webp",
+          "metric": "350 g",
+          "imperial": "12.3 oz"
+        },
+        {
+          "name_th": "น้ำมะขามเปียกเข้มข้น",
+          "name_en": "Thick Tamarind Extract",
+          "image": "tamarind.webp",
+          "metric": "60 ml",
+          "imperial": "0.25 cup"
+        },
+        {
+          "name_th": "ถั่วลิสงคั่ว",
+          "name_en": "Roasted Peanuts",
+          "image": "peanuts.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "เมล็ดมัสตาร์ดและพริกแห้ง",
+          "name_en": "Mustard Seeds & Dried Chili",
+          "image": "mustard_seeds.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "น้ำตาลโตนด",
+          "name_en": "Jaggery or Brown Sugar",
+          "image": "palm_sugar.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "ตั้งน้ำมันงาในกระทะ เจียวเมล็ดมัสตาร์ด พริกแห้ง ใบแกง และถั่วลิสงจนหอมกรอบ",
+        "เติมน้ำมะขามเปียก ผงขมิ้น เกลือ และน้ำตาลโตนด เคี่ยวไฟอ่อนจนซอสงวดข้นและมันเงา",
+        "ใส่ข้าวสวยและงาขาวคั่วบดหยาบลงคลุกเคล้าให้เข้ากันจนข้าวเป็นสีน้ำตาลทองหอมอร่อย"
+      ],
+      "steps_en": [
+        "Heat sesame oil in a pan and temper mustard seeds, dried red chilies, curry leaves, and peanuts until crunchy.",
+        "Pour in thick tamarind extract, turmeric, salt, and jaggery, simmering until thickened into a glossy spiced paste.",
+        "Toss in the cooked rice and coarsely ground toasted sesame seeds until every grain is richly coated."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_067",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ไก่ทอดเครื่องเทศอินเดียใต้ (ชิกเก้น 65)",
+      "title_en": "Chicken 65 (Crispy Spiced South Indian Chicken)",
+      "name_en": "Chicken 65 (Crispy Spiced South Indian Chicken)",
+      "desc_en": "Iconic fiery red South Indian bite-sized fried chicken marinated in yogurt and chili, finished with crispy fried curry leaves.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "สะโพกไก่",
+      "mainIngredient_en": "Chicken Thigh",
+      "time": "30 นาที",
+      "time_en": "30 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "420 kcal",
+      "kcal": 420,
+      "dietaryTags": [
+        "High-Protein"
+      ],
+      "image": "images/packs/in_popular/in_pop_067.webp",
+      "ingredients": [
+        "เนื้อสะโพกไก่หั่นเต๋า: 400 g",
+        "โยเกิร์ตรสธรรมชาติ: 45 g",
+        "ผงพริกแคชเมียร์และขิงกระเทียมบด: 20 g",
+        "แป้งข้าวเจ้าและแป้งข้าวโพด: 40 g",
+        "ใบแกงและพริกเขียวผ่าซีก: 15 g"
+      ],
+      "ingredients_en": [
+        "Boneless Chicken Thigh Cubes: 400 g",
+        "Plain Yogurt: 45 g",
+        "Kashmiri Chili & Ginger-Garlic Paste: 20 g",
+        "Rice Flour & Cornstarch: 40 g",
+        "Curry Leaves & Slit Green Chilies: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อสะโพกไก่หั่นเต๋า",
+          "name_en": "Boneless Chicken Thigh Cubes",
+          "image": "chicken_thigh.webp",
+          "metric": "400 g",
+          "imperial": "14.1 oz"
+        },
+        {
+          "name_th": "โยเกิร์ตรสธรรมชาติ",
+          "name_en": "Plain Yogurt",
+          "image": "yogurt.webp",
+          "metric": "45 g",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "ผงพริกแคชเมียร์และขิงกระเทียมบด",
+          "name_en": "Kashmiri Chili & Ginger-Garlic Paste",
+          "image": "chili_powder.webp",
+          "metric": "20 g",
+          "imperial": "1.5 tbsp"
+        },
+        {
+          "name_th": "แป้งข้าวเจ้าและแป้งข้าวโพด",
+          "name_en": "Rice Flour & Cornstarch",
+          "image": "cornstarch.webp",
+          "metric": "40 g",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "ใบแกงและพริกเขียว",
+          "name_en": "Curry Leaves & Green Chilies",
+          "image": "curry_leaves.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "หมักไก่หั่นเต๋ากับโยเกิร์ต ขิงกระเทียมบด ผงพริกแคชเมียร์ ผงการัมมาซาลา น้ำมะนาว และเกลือ 20 นาที จากนั้นคลุกแป้งข้าวเจ้าและแป้งข้าวโพด",
+        "ทอดไก่ในน้ำมันร้อนไฟกลางจนสุกกรอบสีแดงทอง ตักขึ้นพักให้สะเด็ดน้ำมัน",
+        "เจียวกระเทียมสับ พริกเขียว และใบแกงในกระทะเล็กน้อยแล้วนำไก่ทอดลงคลุกเร็วๆ เสิร์ฟร้อนๆ คู่หอมแดงและมะนาว"
+      ],
+      "steps_en": [
+        "Marinate chicken cubes with yogurt, ginger-garlic paste, Kashmiri chili, garam masala, lime juice, and salt for 20 minutes, then coat with rice flour and cornstarch.",
+        "Deep-fry in hot oil over medium heat until crisp, cooked through, and vibrant red-gold, then drain.",
+        "Toss the fried chicken briefly in a hot pan with sauteed garlic, slit green chilies, and crisp curry leaves, and serve with lime."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "in_pop_068",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ไก่ผัดพริกไทยดำสไตล์เชตตินาด (เปปเปอร์ชิกเก้น)",
+      "title_en": "Chettinad Black Pepper Chicken",
+      "name_en": "Chettinad Black Pepper Chicken",
+      "desc_en": "A deeply aromatic Tamil Nadu specialty of tender chicken dry-roasted with freshly ground black pepper, fennel, shallots, and curry leaves.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "เนื้อไก่และพริกไทยดำ",
+      "mainIngredient_en": "Chicken and Black Pepper",
+      "time": "30 นาที",
+      "time_en": "30 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "390 kcal",
+      "kcal": 390,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/in_popular/in_pop_068.webp",
+      "ingredients": [
+        "เนื้อสะโพกไก่หั่นชิ้น: 450 g",
+        "พริกไทยดำเม็ดคั่วบด: 12 g",
+        "เมล็ดเทียนข้าวเปลือกและยี่หร่าคั่วบด: 8 g",
+        "หอมแดงซอย: 100 g",
+        "ใบแกงสดและขิงกระเทียมบด: 20 g"
+      ],
+      "ingredients_en": [
+        "Cut Chicken Thighs: 450 g",
+        "Freshly Roasted Ground Black Pepper: 12 g",
+        "Roasted Fennel & Cumin Powder: 8 g",
+        "Sliced Shallots: 100 g",
+        "Curry Leaves & Ginger-Garlic Paste: 20 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อสะโพกไก่หั่นชิ้น",
+          "name_en": "Cut Chicken Thighs",
+          "image": "chicken_thigh.webp",
+          "metric": "450 g",
+          "imperial": "15.9 oz"
+        },
+        {
+          "name_th": "พริกไทยดำเม็ด",
+          "name_en": "Whole Black Peppercorns",
+          "image": "black_pepper.webp",
+          "metric": "12 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "เมล็ดเทียนข้าวเปลือกและยี่หร่า",
+          "name_en": "Fennel & Cumin Seeds",
+          "image": "fennel_seeds.webp",
+          "metric": "8 g",
+          "imperial": "1.5 tsp"
+        },
+        {
+          "name_th": "หอมแดงซอย",
+          "name_en": "Sliced Shallots",
+          "image": "shallot.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "ใบแกงสด",
+          "name_en": "Fresh Curry Leaves",
+          "image": "curry_leaves.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        }
+      ],
+      "steps": [
+        "คั่วพริกไทยดำ เมล็ดเทียนข้าวเปลือก และยี่หร่าในกระทะแห้งจนหอมแล้วโขลกหยาบพักไว้",
+        "ผัดหอมแดงซอย ใบแกง และขิงกระเทียมบดในน้ำมันจนหอม ใส่ไก่และผงขมิ้นลงผัดให้เนื้อไก่สุกตึง",
+        "เติมน้ำเล็กน้อยปิดฝาเคี่ยวไฟกลาง 12 นาทีจนไก่นุ่ม แล้วเปิดฝาใส่เครื่องเทศพริกไทยดำคั่วบดและเกลือ",
+        "เร่งไฟผัดคั่วจนซอสแห้งเคลือบชิ้นไก่เป็นสีน้ำตาลเข้มหอมกลิ่นพริกไทยดำ"
+      ],
+      "steps_en": [
+        "Dry-roast black peppercorns, fennel, and cumin seeds until fragrant, then coarsely grind and set aside.",
+        "Saute sliced shallots, curry leaves, and ginger-garlic paste in oil, then add chicken and turmeric and sear well.",
+        "Add a splash of water and simmer covered for 12 minutes until tender, then stir in the roasted pepper spice blend and salt.",
+        "Roast uncovered over medium-high heat until the dark, peppery masala clings tightly to the chicken pieces."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "in_pop_069",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ดอกกะหล่ำทอดคลุกซอสเผ็ดสไตล์อินโด-จีน (โกบีแมนจูเรียน)",
+      "title_en": "Gobi Manchurian (Crispy Cauliflower in Spiced Sauce)",
+      "name_en": "Gobi Manchurian (Crispy Cauliflower in Spiced Sauce)",
+      "desc_en": "India's beloved Indo-Chinese street food of crispy battered cauliflower florets tossed in a tangy garlic-ginger soy chili glaze.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "ดอกกะหล่ำ",
+      "mainIngredient_en": "Cauliflower",
+      "time": "30 นาที",
+      "time_en": "30 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "340 kcal",
+      "kcal": 340,
+      "dietaryTags": [
+        "Vegan",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_069.webp",
+      "ingredients": [
+        "ดอกกะหล่ำหั่นช่อพอดีคำ: 350 g",
+        "แป้งสาลีและแป้งข้าวโพด: 80 g",
+        "กระเทียมสับและขิงสับ: 25 g",
+        "ซอสถั่วเหลือง ซอสพริก และซอสมะเขือเทศ: 45 ml",
+        "ต้นหอมซอยและพริกหวานหั่นเต๋า: 60 g"
+      ],
+      "ingredients_en": [
+        "Cauliflower Florets: 350 g",
+        "All-Purpose Flour & Cornstarch: 80 g",
+        "Minced Garlic & Ginger: 25 g",
+        "Soy Sauce, Chili Sauce & Ketchup: 45 ml",
+        "Spring Onion & Bell Pepper: 60 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ดอกกะหล่ำ",
+          "name_en": "Cauliflower Florets",
+          "image": "cauliflower.webp",
+          "metric": "350 g",
+          "imperial": "12.3 oz"
+        },
+        {
+          "name_th": "แป้งสาลีและแป้งข้าวโพด",
+          "name_en": "Flour & Cornstarch",
+          "image": "cornstarch.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "กระเทียมสับและขิงสับ",
+          "name_en": "Minced Garlic & Ginger",
+          "image": "garlic.webp",
+          "metric": "25 g",
+          "imperial": "1.5 tbsp"
+        },
+        {
+          "name_th": "ซอสถั่วเหลืองและซอสพริก",
+          "name_en": "Soy & Chili Sauce",
+          "image": "soy_sauce.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "ต้นหอมและพริกหวาน",
+          "name_en": "Spring Onion & Bell Pepper",
+          "image": "bell_pepper.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        }
+      ],
+      "steps": [
+        "ผสมแป้งสาลี แป้งข้าวโพด พริกป่น เกลือ และน้ำเย็นเป็นแป้งชุบข้น ชุบดอกกะหล่ำแล้วทอดในน้ำมันร้อนจนเหลืองกรอบ",
+        "ตั้งกระทะไฟแรง ผัดกระเทียมสับ ขิงสับ และพริกหวานหั่นเต๋าให้หอม",
+        "ใส่ซอสถั่วเหลือง ซอสพริก ซอสมะเขือเทศ และน้ำส้มสายชูเล็กน้อย ผัดจนซอสเดือดเป็นเงา",
+        "ใส่ดอกกะหล่ำทอดกรอบลงคลุกเคล้าเร็วๆ ให้ซอสเคลือบทั่ว โรยต้นหอมซอยแล้วเสิร์ฟทันที"
+      ],
+      "steps_en": [
+        "Whisk flour, cornstarch, chili powder, salt, and cold water into a batter; dip cauliflower florets and fry until golden and crisp.",
+        "Stir-fry minced garlic, ginger, and diced bell peppers in a hot wok until fragrant.",
+        "Add soy sauce, chili sauce, ketchup, and a splash of vinegar, simmering briefly until glossy.",
+        "Toss the crispy cauliflower into the glaze quickly to coat, garnish with spring onions, and serve immediately."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_070",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ไก่ย่างหมักครีมเม็ดมะม่วงหิมพานต์ (มาลัยทิกก้า)",
+      "title_en": "Chicken Malai Tikka (Creamy Cashew Grilled Chicken)",
+      "name_en": "Chicken Malai Tikka (Creamy Cashew Grilled Chicken)",
+      "desc_en": "Melt-in-your-mouth chicken skewers marinated in velvety cream, cashew paste, yogurt, white pepper, and green cardamom.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "อกไก่หรือสะโพกไก่",
+      "mainIngredient_en": "Chicken Breast or Thigh",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "380 kcal",
+      "kcal": 380,
+      "dietaryTags": [
+        "Gluten-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/in_popular/in_pop_070.webp",
+      "ingredients": [
+        "เนื้อไก่หั่นชิ้นเต๋าใหญ่: 450 g",
+        "ครีมสดและโยเกิร์ตเข้มข้น: 90 g",
+        "เม็ดมะม่วงหิมพานต์แช่น้ำปั่นละเอียด: 40 g",
+        "ผงกระวานเขียวและพริกไทยขาว: 6 g",
+        "ขิงกระเทียมบดและน้ำมะนาว: 20 g"
+      ],
+      "ingredients_en": [
+        "Boneless Chicken Cubes: 450 g",
+        "Heavy Cream & Thick Yogurt: 90 g",
+        "Soaked Cashew Paste: 40 g",
+        "Cardamom & White Pepper Powder: 6 g",
+        "Ginger-Garlic Paste & Lime Juice: 20 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อไก่หั่นชิ้น",
+          "name_en": "Boneless Chicken Cubes",
+          "image": "chicken_breast.webp",
+          "metric": "450 g",
+          "imperial": "15.9 oz"
+        },
+        {
+          "name_th": "ครีมสดและโยเกิร์ต",
+          "name_en": "Heavy Cream & Yogurt",
+          "image": "cream.webp",
+          "metric": "90 g",
+          "imperial": "0.35 cup"
+        },
+        {
+          "name_th": "เม็ดมะม่วงหิมพานต์",
+          "name_en": "Cashew Nuts",
+          "image": "cashew.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        },
+        {
+          "name_th": "ผงกระวานเขียวและพริกไทยขาว",
+          "name_en": "Cardamom & White Pepper",
+          "image": "cardamom.webp",
+          "metric": "6 g",
+          "imperial": "1.5 tsp"
+        },
+        {
+          "name_th": "ขิงกระเทียมบด",
+          "name_en": "Ginger-Garlic Paste",
+          "image": "ginger_garlic.webp",
+          "metric": "20 g",
+          "imperial": "1.5 tbsp"
+        }
+      ],
+      "steps": [
+        "ผสมครีมสด โยเกิร์ต เม็ดมะม่วงหิมพานต์ปั่น ขิงกระเทียมบด ผงกระวาน พริกไทยขาว น้ำมะนาว และเกลือให้เนียนเข้ากัน",
+        "คลุกเนื้อไก่กับซอสหมักให้ทั่ว หมักทิ้งไว้อย่างน้อย 30 นาทีเพื่อให้เนื้อนุ่มฉ่ำ",
+        "เสียบไม้แล้วย่างบนกระทะย่างหรืออบในหม้อทอดไร้น้ำมัน 200°C ประมาณ 14–16 นาที ทาเนยละลายบางๆ จนผิวเกรียมทองหอม"
+      ],
+      "steps_en": [
+        "Whisk heavy cream, thick yogurt, cashew paste, ginger-garlic paste, cardamom, white pepper, lime juice, and salt into a silky marinade.",
+        "Coat the chicken cubes thoroughly and marinate for at least 30 minutes for tender results.",
+        "Thread onto skewers and grill or air-fry at 200°C for 14-16 minutes, brushing with melted butter until lightly charred and juicy."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "in_pop_071",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ปลาทอดคลุกเครื่องเทศสไตล์เกรละ (เกรละฟิชฟราย)",
+      "title_en": "Kerala Masala Pan-Fried Fish",
+      "name_en": "Kerala Masala Pan-Fried Fish",
+      "desc_en": "Firm fish fillets coated in a tangy red chili, turmeric, ginger, and curry leaf paste, shallow-fried in coconut oil until crisp.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "เนื้อปลากะพงหรือปลาอินทรี",
+      "mainIngredient_en": "Sea Bass or Kingfish",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "330 kcal",
+      "kcal": 330,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Pescatarian",
+        "High-Protein"
+      ],
+      "image": "images/packs/in_popular/in_pop_071.webp",
+      "ingredients": [
+        "เนื้อปลากะพงหรือปลาอินทรีหั่นชิ้น: 400 g",
+        "ผงพริกแคชเมียร์และผงขมิ้น: 12 g",
+        "ขิงกระเทียมบดและพริกไทยดำ: 15 g",
+        "น้ำมะนาวสด: 20 ml",
+        "น้ำมันมะพร้าวและใบแกง: 35 ml"
+      ],
+      "ingredients_en": [
+        "Sea Bass or Kingfish Steaks: 400 g",
+        "Kashmiri Chili & Turmeric Powder: 12 g",
+        "Ginger-Garlic Paste & Black Pepper: 15 g",
+        "Fresh Lime Juice: 20 ml",
+        "Coconut Oil & Curry Leaves: 35 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อปลากะพงหั่นชิ้น",
+          "name_en": "Sea Bass Steaks",
+          "image": "fish_fillet.webp",
+          "metric": "400 g",
+          "imperial": "14.1 oz"
+        },
+        {
+          "name_th": "ผงพริกแคชเมียร์และผงขมิ้น",
+          "name_en": "Kashmiri Chili & Turmeric",
+          "image": "chili_powder.webp",
+          "metric": "12 g",
+          "imperial": "2.5 tsp"
+        },
+        {
+          "name_th": "ขิงกระเทียมบด",
+          "name_en": "Ginger-Garlic Paste",
+          "image": "ginger_garlic.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "น้ำมะนาวสด",
+          "name_en": "Fresh Lime Juice",
+          "image": "lime.webp",
+          "metric": "20 ml",
+          "imperial": "1.5 tbsp"
+        },
+        {
+          "name_th": "น้ำมันมะพร้าวและใบแกง",
+          "name_en": "Coconut Oil & Curry Leaves",
+          "image": "curry_leaves.webp",
+          "metric": "35 ml",
+          "imperial": "2.5 tbsp"
+        }
+      ],
+      "steps": [
+        "ผสมผงพริกแคชเมียร์ ผงขมิ้น พริกไทยดำ ขิงกระเทียมบด น้ำมะนาว และเกลือให้เป็นซอสข้น ทาคลุกชิ้นปลาให้ทั่วแล้วหมัก 15 นาที",
+        "ตั้งน้ำมันมะพร้าวในกระทะแบนไฟกลาง วางใบแกงลงไปแล้วนำปลาลงทอดด้านละ 4–5 นาที",
+        "ทอดจนผิวเครื่องเทศกรอบหอมและเนื้อปลาสุกฉ่ำ ตักเสิร์ฟพร้อมหอมแดงฝานและมะนาว"
+      ],
+      "steps_en": [
+        "Mix Kashmiri chili powder, turmeric, black pepper, ginger-garlic paste, lime juice, and salt into a thick rub and coat the fish for 15 minutes.",
+        "Heat coconut oil in a shallow skillet with fresh curry leaves and sear the marinated fish for 4-5 minutes per side.",
+        "Cook until the spiced crust is crisp and aromatic while the fish stays flaky, then serve with sliced shallots and lime."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_072",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "เนื้อคั่วพริกไทยดำและมะพร้าวสไลซ์สไตล์เกรละ (เกรละบีฟฟราย)",
+      "title_en": "Kerala Beef Fry (Pepper and Curry Leaf Roast)",
+      "name_en": "Kerala Beef Fry (Pepper and Curry Leaf Roast)",
+      "desc_en": "Slow-cooked spiced beef dry-roasted in coconut oil with caramelized shallots, crispy coconut slivers, black pepper, and curry leaves.",
+      "category": "ผัด/ย่าง",
+      "universalCategory": "stirfry_grill",
+      "mainIngredient": "เนื้อวัว",
+      "mainIngredient_en": "Beef",
+      "time": "45 นาที",
+      "time_en": "45 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "450 kcal",
+      "kcal": 450,
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/in_popular/in_pop_072.webp",
+      "ingredients": [
+        "เนื้อวัวหั่นเต๋าพอดีคำ: 450 g",
+        "หอมแดงซอยบาง: 120 g",
+        "เนื้อมะพร้าวหั่นชิ้นบาง: 40 g",
+        "พริกไทยดำบดและผงการัมมาซาลา: 15 g",
+        "ใบแกงสดและน้ำมันมะพร้าว: 35 ml"
+      ],
+      "ingredients_en": [
+        "Cubed Beef: 450 g",
+        "Thinly Sliced Shallots: 120 g",
+        "Sliced Coconut Slivers: 40 g",
+        "Black Pepper & Garam Masala: 15 g",
+        "Curry Leaves & Coconut Oil: 35 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อวัวหั่นเต๋า",
+          "name_en": "Cubed Beef",
+          "image": "beef.webp",
+          "metric": "450 g",
+          "imperial": "15.9 oz"
+        },
+        {
+          "name_th": "หอมแดงซอยบาง",
+          "name_en": "Thinly Sliced Shallots",
+          "image": "shallot.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "เนื้อมะพร้าวหั่นชิ้นบาง",
+          "name_en": "Sliced Coconut Slivers",
+          "image": "coconut.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        },
+        {
+          "name_th": "พริกไทยดำบดและผงการัมมาซาลา",
+          "name_en": "Black Pepper & Garam Masala",
+          "image": "black_pepper.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "ใบแกงสดและน้ำมันมะพร้าว",
+          "name_en": "Curry Leaves & Coconut Oil",
+          "image": "curry_leaves.webp",
+          "metric": "35 ml",
+          "imperial": "2.5 tbsp"
+        }
+      ],
+      "steps": [
+        "เคี่ยวเนื้อวัวกับผงขมิ้น ผงลูกผักชี ขิงกระเทียมบด และเกลือในน้ำเล็กน้อยจนเนื้อนุ่มเปื่อย",
+        "ตั้งกระทะใส่น้ำมันมะพร้าว ทอดเนื้อมะพร้าวหั่นบางจนเหลืองกรอบ ตามด้วยหอมแดงซอยและใบแกงผัดจนคาราเมลหอม",
+        "ใส่เนื้อวัวต้มนุ่มพร้อมน้ำขลุกขลิก ปรุงด้วยพริกไทยดำบดและผงการัมมาซาลา คั่วไฟกลางจนเนื้อแห้งสีเข้มหอมกลิ่นเครื่องเทศ"
+      ],
+      "steps_en": [
+        "Simmer cubed beef with turmeric, coriander powder, ginger-garlic paste, and salt in a little water until fork-tender.",
+        "Heat coconut oil in a heavy skillet, fry coconut slivers until golden, then saute shallots and curry leaves until deeply caramelized.",
+        "Add the tender beef, crushed black pepper, and garam masala, roasting over medium heat until dark, dry, and intensely aromatic."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "in_pop_073",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "แกงถั่วเลนทิลดำเคี่ยวครีมเนย (ดาลมัคคานี)",
+      "title_en": "Dal Makhani (Creamy Black Lentil Curry)",
+      "name_en": "Dal Makhani (Creamy Black Lentil Curry)",
+      "desc_en": "Luxurious Punjabi whole black lentils and kidney beans slow-simmered with tomato puree, butter, cream, and warm spices.",
+      "category": "ซุป/แกง",
+      "universalCategory": "soups_curries",
+      "mainIngredient": "ถั่วเลนทิลดำ",
+      "mainIngredient_en": "Whole Black Lentils",
+      "time": "55 นาที",
+      "time_en": "55 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "410 kcal",
+      "kcal": 410,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_073.webp",
+      "ingredients": [
+        "ถั่วเลนทิลดำแช่น้ำต้มสุก (Urad Dal): 250 g",
+        "ถั่วแดงต้มสุก: 60 g",
+        "ซอสมะเขือเทศบดละเอียด: 180 g",
+        "เนยจืดและครีมสด: 60 g",
+        "ขิงกระเทียมบดและผงพริกแคชเมียร์: 20 g"
+      ],
+      "ingredients_en": [
+        "Cooked Whole Black Lentils: 250 g",
+        "Cooked Red Kidney Beans: 60 g",
+        "Tomato Puree: 180 g",
+        "Butter & Heavy Cream: 60 g",
+        "Ginger-Garlic Paste & Kashmiri Chili: 20 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ถั่วเลนทิลดำ",
+          "name_en": "Whole Black Lentils",
+          "image": "black_lentils.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "ถั่วแดงต้มสุก",
+          "name_en": "Red Kidney Beans",
+          "image": "kidney_beans.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "ซอสมะเขือเทศบดละเอียด",
+          "name_en": "Tomato Puree",
+          "image": "tomato_puree.webp",
+          "metric": "180 g",
+          "imperial": "0.75 cup"
+        },
+        {
+          "name_th": "เนยจืดและครีมสด",
+          "name_en": "Butter & Heavy Cream",
+          "image": "butter.webp",
+          "metric": "60 g",
+          "imperial": "4 tbsp"
+        },
+        {
+          "name_th": "ขิงกระเทียมบดและผงพริกแคชเมียร์",
+          "name_en": "Ginger-Garlic Paste & Kashmiri Chili",
+          "image": "chili_powder.webp",
+          "metric": "20 g",
+          "imperial": "1.5 tbsp"
+        }
+      ],
+      "steps": [
+        "ละลายเนยในหม้อ ผัดขิงกระเทียมบดและผงพริกแคชเมียร์จนหอม เติมซอสมะเขือเทศบดเคี่ยวจนเข้มข้น",
+        "ใส่ถั่วเลนทิลดำและถั่วแดงต้มสุกลงไป เติมน้ำเล็กน้อยแล้วใช้ทัพพีบี้ถั่วบางส่วนให้แกงเนียนข้น",
+        "เคี่ยวไฟอ่อน 25–30 นาทีคนเป็นระยะ ปรุงรสด้วยเกลือ ผงการัมมาซาลา และใบลูกซัดแห้ง",
+        "ปิดไฟราดครีมสดและเนยเพิ่มความหอมมัน เสิร์ฟร้อนๆ คู่กับแป้งนานหรือข้าวจีรา"
+      ],
+      "steps_en": [
+        "Melt butter in a pot, saute ginger-garlic paste and Kashmiri chili powder, then cook tomato puree until rich and thick.",
+        "Add cooked black lentils and kidney beans with a splash of water, lightly mashing some lentils for a velvety body.",
+        "Simmer over low heat for 25-30 minutes, stirring occasionally, and season with salt, garam masala, and dried fenugreek leaves.",
+        "Finish with heavy cream and a swirl of butter, serving piping hot with garlic naan or jeera rice."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "in_pop_074",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "แกงไก่ครีมเม็ดมะม่วงหิมพานต์ (ชิกเก้นกอร์มา)",
+      "title_en": "Chicken Korma (Creamy Cashew Almond Curry)",
+      "name_en": "Chicken Korma (Creamy Cashew Almond Curry)",
+      "desc_en": "A royal Mughlai curry featuring tender chicken braised in a mild, silky sauce of yogurt, cashews, caramelized onions, and cardamom.",
+      "category": "ซุป/แกง",
+      "universalCategory": "soups_curries",
+      "mainIngredient": "เนื้อไก่และเม็ดมะม่วงหิมพานต์",
+      "mainIngredient_en": "Chicken and Cashews",
+      "time": "40 นาที",
+      "time_en": "40 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "480 kcal",
+      "kcal": 480,
+      "dietaryTags": [
+        "Gluten-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/in_popular/in_pop_074.webp",
+      "ingredients": [
+        "เนื้อสะโพกไก่หั่นชิ้น: 450 g",
+        "โยเกิร์ตรสธรรมชาติ: 100 g",
+        "เม็ดมะม่วงหิมพานต์แช่น้ำปั่นเนียน: 50 g",
+        "หอมใหญ่ซอยเจียวเหลือง: 100 g",
+        "กระวานเขียว อบเชย และผงลูกผักชี: 10 g"
+      ],
+      "ingredients_en": [
+        "Chicken Thigh Pieces: 450 g",
+        "Plain Yogurt: 100 g",
+        "Smooth Cashew Paste: 50 g",
+        "Golden Fried Onions: 100 g",
+        "Cardamom, Cinnamon & Coriander: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เนื้อสะโพกไก่หั่นชิ้น",
+          "name_en": "Chicken Thigh Pieces",
+          "image": "chicken_thigh.webp",
+          "metric": "450 g",
+          "imperial": "15.9 oz"
+        },
+        {
+          "name_th": "โยเกิร์ตรสธรรมชาติ",
+          "name_en": "Plain Yogurt",
+          "image": "yogurt.webp",
+          "metric": "100 g",
+          "imperial": "0.4 cup"
+        },
+        {
+          "name_th": "เม็ดมะม่วงหิมพานต์",
+          "name_en": "Cashew Nuts",
+          "image": "cashew.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "หอมใหญ่ซอย",
+          "name_en": "Sliced Onion",
+          "image": "onion.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "กระวานเขียวและอบเชย",
+          "name_en": "Cardamom & Cinnamon",
+          "image": "cardamom.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "ปั่นหอมใหญ่เจียวเหลืองกับเม็ดมะม่วงหิมพานต์และโยเกิร์ตให้เนียนเป็นครีมข้นพักไว้",
+        "เจียวกระวานเขียว อบเชย และขิงกระเทียมบดในเนยใสจนหอม ใส่เนื้อไก่ลงผัดพอผิวสุก",
+        "เทซอสครีมเม็ดมะม่วงหิมพานต์ลงไป ปรุงด้วยผงลูกผักชี ผงการัมมาซาลา และเกลือ เคี่ยวไฟอ่อน 20 นาทีจนไก่นุ่มและซอสข้นหอม"
+      ],
+      "steps_en": [
+        "Blend golden fried onions, soaked cashews, and plain yogurt into a smooth, creamy paste.",
+        "Saute green cardamom pods, cinnamon, and ginger-garlic paste in ghee, then sear the chicken pieces briefly.",
+        "Pour in the cashew-yogurt paste, season with coriander powder, garam masala, and salt, and simmer gently for 20 minutes until tender."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "in_pop_075",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "แกงผักรวมและชีสพาเนียร์ซอสครีม (นวรัตน์กอร์มา)",
+      "title_en": "Navratan Korma (Nine-Gem Creamy Vegetable Curry)",
+      "name_en": "Navratan Korma (Nine-Gem Creamy Vegetable Curry)",
+      "desc_en": "A festive vegetarian curry combining nine colorful gems of vegetables, paneer, cashews, and raisins in a lightly spiced creamy sauce.",
+      "category": "ซุป/แกง",
+      "universalCategory": "soups_curries",
+      "mainIngredient": "ผักรวมและชีสพาเนียร์",
+      "mainIngredient_en": "Mixed Vegetables and Paneer",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "390 kcal",
+      "kcal": 390,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_075.webp",
+      "ingredients": [
+        "ผักรวมหั่นเต๋า (แครอท ถั่วลันเตา ดอกกะหล่ำ มันฝรั่ง): 300 g",
+        "ชีสพาเนียร์หั่นเต๋าทอดเหลือง: 100 g",
+        "เม็ดมะม่วงหิมพานต์และครีมสด: 80 g",
+        "ลูกเกดเหลืองและเมล็ดอัลมอนด์สไลซ์: 30 g",
+        "หอมใหญ่บดและผงกระวาน: 80 g"
+      ],
+      "ingredients_en": [
+        "Mixed Vegetables (Carrot, Peas, Cauliflower, Potato): 300 g",
+        "Golden Fried Paneer Cubes: 100 g",
+        "Cashews & Fresh Cream: 80 g",
+        "Golden Raisins & Sliced Almonds: 30 g",
+        "Onion Paste & Cardamom Powder: 80 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ผักรวมหั่นเต๋า",
+          "name_en": "Mixed Vegetables",
+          "image": "mixed_veg.webp",
+          "metric": "300 g",
+          "imperial": "10.6 oz"
+        },
+        {
+          "name_th": "ชีสพาเนียร์หั่นเต๋า",
+          "name_en": "Paneer Cubes",
+          "image": "paneer.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "เม็ดมะม่วงหิมพานต์และครีมสด",
+          "name_en": "Cashews & Fresh Cream",
+          "image": "cashew.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ลูกเกดเหลืองและอัลมอนด์",
+          "name_en": "Golden Raisins & Almonds",
+          "image": "raisins.webp",
+          "metric": "30 g",
+          "imperial": "1.1 oz"
+        },
+        {
+          "name_th": "หอมใหญ่และผงกระวาน",
+          "name_en": "Onion & Cardamom",
+          "image": "onion.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        }
+      ],
+      "steps": [
+        "ลวกแครอท ดอกกะหล่ำ มันฝรั่ง และถั่วลันเตาพอสุกตึง พักไว้ให้สะเด็ดน้ำ",
+        "ผัดหอมใหญ่บดกับขิงกระเทียมในเนยใสจนหอม เติมเม็ดมะม่วงหิมพานต์ปั่น น้ำเล็กน้อย และผงกระวานเคี่ยวจนเป็นซอสเนียน",
+        "ใส่ผักลวก ชีสพาเนียร์ทอด ลูกเกด และครีมสดลงเคี่ยวไฟอ่อน 5 นาที ปรุงรสด้วยเกลือและผงการัมมาซาลา โรยอัลมอนด์สไลซ์พร้อมเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Blanch diced carrots, cauliflower, potatoes, and peas until crisp-tender, then drain well.",
+        "Saute onion paste and ginger-garlic in ghee until fragrant, then stir in cashew paste, water, and cardamom to make a silky gravy.",
+        "Fold in the blanched vegetables, golden paneer cubes, raisins, and cream; simmer 5 minutes, season, and top with sliced almonds."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_076",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "สลัดถั่วเขียวผ่าซีกแครอทและมะพร้าว (โคซัมบารี)",
+      "title_en": "Kosambari (South Indian Moong Dal & Carrot Salad)",
+      "name_en": "Kosambari (South Indian Moong Dal & Carrot Salad)",
+      "desc_en": "A refreshing Karnataka salad of soaked yellow moong dal, grated carrot, cucumber, and fresh coconut topped with mustard seed tempering.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "ถั่วเขียวผ่าซีกและแครอท",
+      "mainIngredient_en": "Split Moong Dal and Carrot",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "190 kcal",
+      "kcal": 190,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_076.webp",
+      "ingredients": [
+        "ถั่วเขียวผ่าซีกแช่น้ำ 2 ชั่วโมงสะเด็ดน้ำ: 100 g",
+        "แครอทขูดฝอยและแตงกวาหั่นเต๋า: 150 g",
+        "มะพร้าวขูดขาวสด: 30 g",
+        "น้ำมะนาวสดและผักชีซอย: 20 g",
+        "เมล็ดมัสตาร์ดดำและใบแกง: 8 g"
+      ],
+      "ingredients_en": [
+        "Soaked Split Yellow Moong Dal: 100 g",
+        "Grated Carrot & Diced Cucumber: 150 g",
+        "Fresh Grated Coconut: 30 g",
+        "Fresh Lime Juice & Cilantro: 20 g",
+        "Mustard Seeds & Curry Leaves: 8 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ถั่วเขียวผ่าซีก",
+          "name_en": "Split Yellow Moong Dal",
+          "image": "moong_dal.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "แครอทและแตงกวา",
+          "name_en": "Carrot & Cucumber",
+          "image": "carrot.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "มะพร้าวขูดขาวสด",
+          "name_en": "Fresh Grated Coconut",
+          "image": "coconut.webp",
+          "metric": "30 g",
+          "imperial": "1.1 oz"
+        },
+        {
+          "name_th": "น้ำมะนาวสดและผักชี",
+          "name_en": "Lime Juice & Cilantro",
+          "image": "lime.webp",
+          "metric": "20 g",
+          "imperial": "1.5 tbsp"
+        },
+        {
+          "name_th": "เมล็ดมัสตาร์ดดำและใบแกง",
+          "name_en": "Mustard Seeds & Curry Leaves",
+          "image": "mustard_seeds.webp",
+          "metric": "8 g",
+          "imperial": "1.5 tsp"
+        }
+      ],
+      "steps": [
+        "ผสมถั่วเขียวผ่าซีกแช่น้ำจนนิ่มกับแครอทขูดฝอย แตงกวาหั่นเต๋า และมะพร้าวขูดสดในชามผสม",
+        "เจียวเมล็ดมัสตาร์ดดำ พริกเขียวซอย และใบแกงในน้ำมันเล็กน้อยจนแตกหอมแล้วราดลงบนสลัด",
+        "ปรุงรสด้วยน้ำมะนาวสด เกลือ และผักชีซอย คลุกเคล้าให้เข้ากันแล้วเสิร์ฟทันที"
+      ],
+      "steps_en": [
+        "Combine soaked, drained moong dal with grated carrot, diced cucumber, and fresh coconut in a mixing bowl.",
+        "Temper mustard seeds, green chili, and curry leaves in a teaspoon of hot oil and pour over the salad.",
+        "Toss with fresh lime juice, salt, and chopped cilantro, and serve crisp and fresh."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "in_pop_077",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "สลัดข้าวโพดหวานคลุกเครื่องเทศชาต (คอร์นชาต)",
+      "title_en": "Masala Corn Chaat (Spiced Sweet Corn Salad)",
+      "name_en": "Masala Corn Chaat (Spiced Sweet Corn Salad)",
+      "desc_en": "Juicy steamed sweet corn tossed warm with butter, tangy chaat masala, red onion, tomato, cilantro, and zesty lime juice.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "ข้าวโพดหวาน",
+      "mainIngredient_en": "Sweet Corn",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "210 kcal",
+      "kcal": 210,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_077.webp",
+      "ingredients": [
+        "เมล็ดข้าวโพดหวานต้มสุก: 250 g",
+        "หอมแดงและมะเขือเทศหั่นเต๋าเล็ก: 80 g",
+        "ผงชาตมาซาลาและผงพริกป่น: 6 g",
+        "น้ำมะนาวสดและผักชีซอย: 20 g",
+        "เนยจืดเล็กน้อย: 10 g"
+      ],
+      "ingredients_en": [
+        "Steamed Sweet Corn Kernels: 250 g",
+        "Finely Diced Shallot & Tomato: 80 g",
+        "Chaat Masala & Chili Powder: 6 g",
+        "Fresh Lime Juice & Cilantro: 20 g",
+        "Unsalted Butter: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "เมล็ดข้าวโพดหวาน",
+          "name_en": "Sweet Corn Kernels",
+          "image": "sweet_corn.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "หอมแดงและมะเขือเทศ",
+          "name_en": "Shallot & Tomato",
+          "image": "tomato.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ผงชาตมาซาลา",
+          "name_en": "Chaat Masala",
+          "image": "garam_masala.webp",
+          "metric": "6 g",
+          "imperial": "1.5 tsp"
+        },
+        {
+          "name_th": "น้ำมะนาวสดและผักชี",
+          "name_en": "Lime Juice & Cilantro",
+          "image": "lime.webp",
+          "metric": "20 g",
+          "imperial": "1.5 tbsp"
+        },
+        {
+          "name_th": "เนยจืด",
+          "name_en": "Unsalted Butter",
+          "image": "butter.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "คลุกเมล็ดข้าวโพดหวานต้มร้อนๆ กับเนยจืดจนเนยละลายเคลือบเม็ดข้าวโพด",
+        "ใส่หอมแดงหั่นเต๋า มะเขือเทศหั่นเต๋า ผงชาตมาซาลา พริกป่น และเกลือลงคลุกให้เข้ากัน",
+        "บีบน้ำมะนาวสดและโรยผักชีซอย ตักใส่ถ้วยเสิร์ฟขณะอุ่น"
+      ],
+      "steps_en": [
+        "Toss hot steamed sweet corn kernels with a touch of butter until melted and glossy.",
+        "Fold in finely diced shallots, tomatoes, chaat masala, chili powder, and a pinch of salt.",
+        "Squeeze fresh lime juice over the top, scatter chopped cilantro, and serve warm."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_078",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "สลัดบีทรูทโยเกิร์ตและเมล็ดมัสตาร์ด (บีทรูทไรตา)",
+      "title_en": "Beetroot Yogurt Raita",
+      "name_en": "Beetroot Yogurt Raita",
+      "desc_en": "A striking ruby-pink cooling dish of grated steamed beetroot folded into creamy yogurt with roasted cumin and crispy mustard seeds.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "บีทรูทและโยเกิร์ต",
+      "mainIngredient_en": "Beetroot and Yogurt",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "160 kcal",
+      "kcal": 160,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/in_popular/in_pop_078.webp",
+      "ingredients": [
+        "บีทรูทต้มสุกขูดฝอย: 150 g",
+        "โยเกิร์ตรสธรรมชาติ: 200 g",
+        "ผงยี่หร่าคั่ว: 4 g",
+        "เมล็ดมัสตาร์ดดำและใบแกง: 8 g",
+        "ผักชีซอยและเกลือ: 10 g"
+      ],
+      "ingredients_en": [
+        "Steamed Grated Beetroot: 150 g",
+        "Plain Yogurt: 200 g",
+        "Roasted Cumin Powder: 4 g",
+        "Black Mustard Seeds & Curry Leaves: 8 g",
+        "Cilantro & Salt: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "บีทรูทต้มสุก",
+          "name_en": "Steamed Beetroot",
+          "image": "beetroot.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "โยเกิร์ตรสธรรมชาติ",
+          "name_en": "Plain Yogurt",
+          "image": "yogurt.webp",
+          "metric": "200 g",
+          "imperial": "0.85 cup"
+        },
+        {
+          "name_th": "ผงยี่หร่าคั่ว",
+          "name_en": "Roasted Cumin Powder",
+          "image": "cumin_seeds.webp",
+          "metric": "4 g",
+          "imperial": "1 tsp"
+        },
+        {
+          "name_th": "เมล็ดมัสตาร์ดดำและใบแกง",
+          "name_en": "Mustard Seeds & Curry Leaves",
+          "image": "mustard_seeds.webp",
+          "metric": "8 g",
+          "imperial": "1.5 tsp"
+        },
+        {
+          "name_th": "ผักชีซอย",
+          "name_en": "Fresh Cilantro",
+          "image": "cilantro.webp",
+          "metric": "10 g",
+          "imperial": "0.35 oz"
+        }
+      ],
+      "steps": [
+        "ตีโยเกิร์ตรสธรรมชาติกับผงยี่หร่าคั่วและเกลือให้เนียนเข้ากัน",
+        "ใส่บีทรูทต้มสุกขูดฝอยลงคนผสมจนโยเกิร์ตเปลี่ยนเป็นสีชมพูทับทิมสวยงาม",
+        "เจียวเมล็ดมัสตาร์ดดำและใบแกงในน้ำมันเล็กน้อยแล้วราดหน้า โรยผักชีซอยเสิร์ฟเย็นๆ"
+      ],
+      "steps_en": [
+        "Whisk plain yogurt with roasted cumin powder and salt until smooth and creamy.",
+        "Fold in grated steamed beetroot until the yogurt turns a vibrant ruby-pink hue.",
+        "Top with a quick tempering of spluttered mustard seeds and curry leaves, garnish with cilantro, and serve chilled."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_079",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "สลัดถั่วลิสงคั่วหอมแดงและมะนาว (พีนัทมาซาลา)",
+      "title_en": "Masala Peanut Salad (Spiced Roasted Peanut Chaat)",
+      "name_en": "Masala Peanut Salad (Spiced Roasted Peanut Chaat)",
+      "desc_en": "Crunchy roasted peanuts tossed with finely chopped red onion, tomato, green chili, cilantro, chaat masala, and fresh lime.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "ถั่วลิสงคั่ว",
+      "mainIngredient_en": "Roasted Peanuts",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "290 kcal",
+      "kcal": 290,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/in_popular/in_pop_079.webp",
+      "ingredients": [
+        "ถั่วลิสงคั่วไม่ใส่เกลือ: 150 g",
+        "หอมแดงและมะเขือเทศหั่นเต๋าเล็ก: 100 g",
+        "แตงกวาหั่นเต๋าเล็ก: 60 g",
+        "ผงชาตมาซาลาและพริกป่น: 6 g",
+        "น้ำมะนาวสดและผักชีซอย: 20 g"
+      ],
+      "ingredients_en": [
+        "Unsalted Roasted Peanuts: 150 g",
+        "Finely Diced Shallot & Tomato: 100 g",
+        "Finely Diced Cucumber: 60 g",
+        "Chaat Masala & Chili Powder: 6 g",
+        "Fresh Lime Juice & Cilantro: 20 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ถั่วลิสงคั่ว",
+          "name_en": "Roasted Peanuts",
+          "image": "peanuts.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "หอมแดงและมะเขือเทศ",
+          "name_en": "Shallot & Tomato",
+          "image": "tomato.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "แตงกวาหั่นเต๋า",
+          "name_en": "Diced Cucumber",
+          "image": "cucumber.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "ผงชาตมาซาลา",
+          "name_en": "Chaat Masala",
+          "image": "garam_masala.webp",
+          "metric": "6 g",
+          "imperial": "1.5 tsp"
+        },
+        {
+          "name_th": "น้ำมะนาวสดและผักชี",
+          "name_en": "Lime Juice & Cilantro",
+          "image": "lime.webp",
+          "metric": "20 g",
+          "imperial": "1.5 tbsp"
+        }
+      ],
+      "steps": [
+        "นำถั่วลิสงคั่วใหม่ๆ ใส่ชามผสม เติมหอมแดง มะเขือเทศ และแตงกวาหั่นเต๋าเล็ก",
+        "โรยผงชาตมาซาลา พริกป่น เกลือเล็กน้อย และพริกเขียวซอยตามชอบ",
+        "บีบน้ำมะนาวสดและโรยผักชีซอย คลุกเคล้าเร็วๆ แล้วเสิร์ฟทันทีเพื่อให้ถั่วยังกรอบ"
+      ],
+      "steps_en": [
+        "Place freshly roasted peanuts in a bowl with finely diced shallots, tomatoes, and cucumber.",
+        "Sprinkle with chaat masala, red chili powder, a pinch of salt, and chopped green chili to taste.",
+        "Drizzle with fresh lime juice, fold in cilantro, and serve immediately while the peanuts stay crunchy."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "in_pop_080",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ซุปถั่วเลนทิลแดงผสมแอปเปิลและผงกะหรี่ (มัลลิกาทอว์นี)",
+      "title_en": "Mulligatawny Soup (Spiced Lentil & Apple Soup)",
+      "name_en": "Mulligatawny Soup (Spiced Lentil & Apple Soup)",
+      "desc_en": "A velvety Anglo-Indian soup blending red lentils, sweet apple, carrots, warm curry spices, and a splash of coconut milk.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "ถั่วเลนทิลแดงและแอปเปิล",
+      "mainIngredient_en": "Red Lentils and Apple",
+      "time": "30 นาที",
+      "time_en": "30 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "260 kcal",
+      "kcal": 260,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_080.webp",
+      "ingredients": [
+        "ถั่วเลนทิลแดงล้างสะอาด: 150 g",
+        "แอปเปิลเขียวหรือแดงหั่นเต๋า: 100 g",
+        "แครอทและหอมใหญ่หั่นเต๋า: 120 g",
+        "ผงกะหรี่อินเดีย: 10 g",
+        "กะทิสด: 80 ml"
+      ],
+      "ingredients_en": [
+        "Rinsed Red Lentils: 150 g",
+        "Diced Apple: 100 g",
+        "Diced Carrot & Onion: 120 g",
+        "Indian Curry Powder: 10 g",
+        "Coconut Milk: 80 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ถั่วเลนทิลแดง",
+          "name_en": "Red Lentils",
+          "image": "red_lentils.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "แอปเปิลหั่นเต๋า",
+          "name_en": "Diced Apple",
+          "image": "apple.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "แครอทและหอมใหญ่",
+          "name_en": "Carrot & Onion",
+          "image": "carrot.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "ผงกะหรี่อินเดีย",
+          "name_en": "Indian Curry Powder",
+          "image": "curry_powder.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "กะทิสด",
+          "name_en": "Coconut Milk",
+          "image": "coconut_milk.webp",
+          "metric": "80 ml",
+          "imperial": "0.35 cup"
+        }
+      ],
+      "steps": [
+        "ผัดหอมใหญ่ แครอท และแอปเปิลหั่นเต๋ากับผงกะหรี่อินเดียในหม้อจนหอมฟุ้ง",
+        "ใส่ถั่วเลนทิลแดงและน้ำซุปผัก 700 มล. เคี่ยวไฟกลางประมาณ 18–20 นาทีจนถั่วและผักสุกนุ่ม",
+        "ปั่นซุปให้เนียนละเอียดตามชอบ เติมกะทิสด เกลือ และบีบน้ำมะนาวเล็กน้อยก่อนตักเสิร์ฟร้อนๆ"
+      ],
+      "steps_en": [
+        "Saute diced onion, carrot, and apple with Indian curry powder in a pot until fragrant.",
+        "Add rinsed red lentils and 700 ml vegetable broth, simmering for 18-20 minutes until everything is tender.",
+        "Blend until smooth, stir in coconut milk, season with salt and a squeeze of lime, and serve hot."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_081",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ผัดถั่วแขกมะพร้าวขูดสไตล์อินเดียใต้ (บีนส์โทแรน)",
+      "title_en": "Beans Thoran (Kerala Green Bean & Coconut Stir-Fry)",
+      "name_en": "Beans Thoran (Kerala Green Bean & Coconut Stir-Fry)",
+      "desc_en": "Crisp finely chopped green beans stir-fried with fresh grated coconut, turmeric, shallots, mustard seeds, and curry leaves.",
+      "category": "สุขภาพ",
+      "universalCategory": "healthy_salad",
+      "mainIngredient": "ถั่วแขกและมะพร้าวขูด",
+      "mainIngredient_en": "Green Beans and Coconut",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "180 kcal",
+      "kcal": 180,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Low-Carb"
+      ],
+      "image": "images/packs/in_popular/in_pop_081.webp",
+      "ingredients": [
+        "ถั่วแขกหั่นซอยเล็ก: 300 g",
+        "มะพร้าวขูดขาวสด: 60 g",
+        "หอมแดงซอยและกระเทียมสับ: 40 g",
+        "เมล็ดมัสตาร์ดดำและใบแกง: 10 g",
+        "ผงขมิ้นและพริกเขียวซอย: 6 g"
+      ],
+      "ingredients_en": [
+        "Finely Chopped Green Beans: 300 g",
+        "Fresh Grated Coconut: 60 g",
+        "Sliced Shallots & Garlic: 40 g",
+        "Black Mustard Seeds & Curry Leaves: 10 g",
+        "Turmeric & Green Chili: 6 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ถั่วแขกหั่นซอย",
+          "name_en": "Green Beans",
+          "image": "green_beans.webp",
+          "metric": "300 g",
+          "imperial": "10.6 oz"
+        },
+        {
+          "name_th": "มะพร้าวขูดขาวสด",
+          "name_en": "Fresh Grated Coconut",
+          "image": "coconut.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "หอมแดงและกระเทียม",
+          "name_en": "Shallots & Garlic",
+          "image": "shallot.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        },
+        {
+          "name_th": "เมล็ดมัสตาร์ดดำและใบแกง",
+          "name_en": "Mustard Seeds & Curry Leaves",
+          "image": "mustard_seeds.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        },
+        {
+          "name_th": "ผงขมิ้นและพริกเขียว",
+          "name_en": "Turmeric & Green Chili",
+          "image": "turmeric_powder.webp",
+          "metric": "6 g",
+          "imperial": "1.5 tsp"
+        }
+      ],
+      "steps": [
+        "เจียวเมล็ดมัสตาร์ดดำ ใบแกง หอมแดงซอย และกระเทียมในน้ำมันมะพร้าวจนหอม",
+        "ใส่ถั่วแขกหั่นซอย ผงขมิ้น และเกลือ ผัดคลุกเคล้าแล้วปิดฝาอบไฟอ่อน 5 นาทีจนถั่วสุกกรอบ",
+        "ใส่มะพร้าวขูดขาวและพริกเขียวซอยลงผัดไฟกลางอีก 2 นาทีจนหอมทั่วกันแล้วตักเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Temper black mustard seeds, curry leaves, sliced shallots, and garlic in coconut oil until fragrant.",
+        "Add finely chopped green beans, turmeric, and salt; stir well and steam covered over low heat for 5 minutes until crisp-tender.",
+        "Fold in fresh grated coconut and sliced green chili, stir-frying for 2 more minutes before serving."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "in_pop_082",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "แป้งเซโมลินาผัดผักเครื่องเทศ (รวาอุปมา)",
+      "title_en": "Rava Upma (Savory Semolina Porridge)",
+      "name_en": "Rava Upma (Savory Semolina Porridge)",
+      "desc_en": "A comforting South Indian breakfast of toasted semolina simmered with mustard seeds, cashews, ginger, green peas, and carrots.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "แป้งเซโมลินา",
+      "mainIngredient_en": "Semolina (Rava)",
+      "time": "18 นาที",
+      "time_en": "18 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "310 kcal",
+      "kcal": 310,
+      "dietaryTags": [
+        "Vegan",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_082.webp",
+      "ingredients": [
+        "แป้งเซโมลินาหยาบ (Rava/Sooji): 150 g",
+        "แครอทหั่นเต๋าและถั่วลันเตา: 80 g",
+        "หอมใหญ่ซอยและขิงสับ: 60 g",
+        "เม็ดมะม่วงหิมพานต์: 25 g",
+        "เมล็ดมัสตาร์ดดำและใบแกง: 10 g"
+      ],
+      "ingredients_en": [
+        "Coarse Semolina (Rava): 150 g",
+        "Diced Carrot & Green Peas: 80 g",
+        "Sliced Onion & Minced Ginger: 60 g",
+        "Cashew Nuts: 25 g",
+        "Black Mustard Seeds & Curry Leaves: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งเซโมลินา",
+          "name_en": "Semolina (Rava)",
+          "image": "semolina.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "แครอทและถั่วลันเตา",
+          "name_en": "Carrot & Green Peas",
+          "image": "carrot.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "หอมใหญ่และขิงสับ",
+          "name_en": "Onion & Ginger",
+          "image": "onion.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "เม็ดมะม่วงหิมพานต์",
+          "name_en": "Cashew Nuts",
+          "image": "cashew.webp",
+          "metric": "25 g",
+          "imperial": "0.9 oz"
+        },
+        {
+          "name_th": "เมล็ดมัสตาร์ดและใบแกง",
+          "name_en": "Mustard Seeds & Curry Leaves",
+          "image": "mustard_seeds.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "คั่วแป้งเซโมลินาในกระทะแห้งไฟอ่อน 3–4 นาทีจนหอมแล้วตักพักไว้",
+        "เจียวเมล็ดมัสตาร์ด ใบแกง เม็ดมะม่วงหิมพานต์ ขิงสับ และหอมใหญ่ในน้ำมัน ใส่แครอทและถั่วลันเตาผัดพอสุก",
+        "เติมน้ำร้อน 450 มล. และเกลือ เมื่อน้ำเดือดค่อยๆ โรยแป้งเซโมลินาลงคนตลอดเวลาจนดูดน้ำและนุ่มฟู",
+        "ปิดฝาอบไฟอ่อน 2 นาที บีบน้ำมะนาวและโรยผักชีซอยก่อนเสิร์ฟ"
+      ],
+      "steps_en": [
+        "Dry-roast semolina over low heat for 3-4 minutes until fragrant, then transfer to a plate.",
+        "Temper mustard seeds, curry leaves, cashews, ginger, and onions in oil, then saute diced carrots and peas.",
+        "Pour in 450 ml hot water and salt; once boiling, slowly rain in the toasted semolina while stirring continuously until fluffy.",
+        "Cover and steam on low heat for 2 minutes, then finish with lime juice and fresh cilantro."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "in_pop_083",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "แพนเค้กแป้งถั่วลูกไก่ใส่ผัก (เบซันชีลา)",
+      "title_en": "Besan Chilla (Savory Chickpea Flour Pancakes)",
+      "name_en": "Besan Chilla (Savory Chickpea Flour Pancakes)",
+      "desc_en": "Protein-rich golden North Indian crepes made from spiced chickpea flour batter studded with finely chopped onions, tomatoes, and cilantro.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "แป้งถั่วลูกไก่",
+      "mainIngredient_en": "Chickpea Flour (Besan)",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "260 kcal",
+      "kcal": 260,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "High-Protein"
+      ],
+      "image": "images/packs/in_popular/in_pop_083.webp",
+      "ingredients": [
+        "แป้งถั่วลูกไก่ (Besan): 150 g",
+        "หอมแดงและมะเขือเทศสับละเอียด: 80 g",
+        "ผักชีซอยและพริกเขียวซอย: 20 g",
+        "ผงขมิ้นและเมล็ดยี่หร่า: 6 g",
+        "น้ำสะอาดสำหรับผสมแป้ง: 180 ml"
+      ],
+      "ingredients_en": [
+        "Chickpea Flour (Besan): 150 g",
+        "Finely Chopped Shallot & Tomato: 80 g",
+        "Cilantro & Green Chili: 20 g",
+        "Turmeric & Cumin Seeds: 6 g",
+        "Water: 180 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งถั่วลูกไก่",
+          "name_en": "Chickpea Flour (Besan)",
+          "image": "chickpea_flour.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "หอมแดงและมะเขือเทศสับ",
+          "name_en": "Chopped Shallot & Tomato",
+          "image": "tomato.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "ผักชีและพริกเขียว",
+          "name_en": "Cilantro & Green Chili",
+          "image": "cilantro.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        },
+        {
+          "name_th": "ผงขมิ้นและเมล็ดยี่หร่า",
+          "name_en": "Turmeric & Cumin Seeds",
+          "image": "turmeric_powder.webp",
+          "metric": "6 g",
+          "imperial": "1.5 tsp"
+        }
+      ],
+      "steps": [
+        "ตีแป้งถั่วลูกไก่กับน้ำสะอาด ผงขมิ้น เมล็ดยี่หร่า และเกลือให้เนียนไม่เป็นเม็ด แล้วใส่หอมแดง มะเขือเทศ พริกเขียว และผักชีลงผสม",
+        "ตั้งกระทะเทฟลอนไฟกลางทาน้ำมันบางๆ ตักแป้งลงเกลี่ยเป็นแผ่นกลมบาง",
+        "จี่จนขอบกรอบและสุกเหลืองทั้งสองด้าน พับเสิร์ฟร้อนๆ คู่กับซอสชัทนีย์สะระแหน่หรือโยเกิร์ต"
+      ],
+      "steps_en": [
+        "Whisk chickpea flour, water, turmeric, cumin seeds, and salt into a smooth batter, then stir in chopped shallots, tomatoes, green chili, and cilantro.",
+        "Lightly grease a heated nonstick skillet and ladle in batter, swirling it into a thin round crepe.",
+        "Cook until golden and crisp on both sides, then serve hot with mint chutney or plain yogurt."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_084",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "แพนเค้กข้าวและถั่วเลนทิลหน้าหอมแดงมะเขือเทศ (อุตตาปัม)",
+      "title_en": "Onion Tomato Uttapam (Thick Savory Rice Pancake)",
+      "name_en": "Onion Tomato Uttapam (Thick Savory Rice Pancake)",
+      "desc_en": "Thick, fluffy South Indian fermented rice-and-lentil pancakes studded with sweet caramelized onions, juicy tomatoes, and cilantro.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "แป้งข้าวและถั่วเลนทิล",
+      "mainIngredient_en": "Rice and Lentil Batter",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "290 kcal",
+      "kcal": 290,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_084.webp",
+      "ingredients": [
+        "แป้งโดซา/อิดลีพร้อมใช้ (ข้าวและถั่วอุรัดปั่นหมัก): 300 g",
+        "หอมแดงสับหยาบ: 80 g",
+        "มะเขือเทศหั่นเต๋าเล็ก: 80 g",
+        "พริกเขียวซอยและผักชีซอย: 20 g",
+        "น้ำมันพืชสำหรับจี่: 15 ml"
+      ],
+      "ingredients_en": [
+        "Fermented Rice & Lentil Batter: 300 g",
+        "Chopped Shallots: 80 g",
+        "Finely Diced Tomato: 80 g",
+        "Green Chili & Cilantro: 20 g",
+        "Cooking Oil: 15 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งข้าวและถั่วอุรัดหมัก",
+          "name_en": "Rice & Lentil Batter",
+          "image": "rice_flour.webp",
+          "metric": "300 g",
+          "imperial": "10.6 oz"
+        },
+        {
+          "name_th": "หอมแดงสับ",
+          "name_en": "Chopped Shallots",
+          "image": "shallot.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "มะเขือเทศหั่นเต๋า",
+          "name_en": "Diced Tomato",
+          "image": "tomato.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "พริกเขียวและผักชี",
+          "name_en": "Green Chili & Cilantro",
+          "image": "cilantro.webp",
+          "metric": "20 g",
+          "imperial": "0.7 oz"
+        }
+      ],
+      "steps": [
+        "ตั้งกระทะแบนไฟกลาง ทาน้ำมันบางๆ ตักแป้งข้าวและถั่วลงหยอดเป็นแผ่นหนาพอประมาณ",
+        "โรยหอมแดง มะเขือเทศ พริกเขียว และผักชีลงบนหน้าแป้งขณะยังไม่สุก ใช้ตะหลิวกดเบาๆ ให้ติดเนื้อแป้ง",
+        "หยอดน้ำมันรอบขอบจี่จนด้านล่างเหลืองกรอบ แล้วพลิกกลับจี่หน้าผักอีก 1–2 นาที เสิร์ฟคู่ซอสมะพร้าวหรือซัมบาร์"
+      ],
+      "steps_en": [
+        "Heat a lightly greased griddle over medium heat and pour a ladle of batter into a thick, fluffy circle.",
+        "Scatter chopped shallots, tomatoes, green chili, and cilantro over the wet surface and press gently with a spatula.",
+        "Drizzle oil around the edges, cook until crisp underneath, then flip for 1-2 minutes to caramelize the toppings and serve."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_085",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "โรตีแผ่นชั้นกรอบนุ่มสไตล์เกรละ (มาลาบาร์ปาโรตตา)",
+      "title_en": "Malabar Parotta (Flaky Layered Flatbread)",
+      "name_en": "Malabar Parotta (Flaky Layered Flatbread)",
+      "desc_en": "Famous Kerala street-style flatbread coiled and griddled with ghee into countless crisp, flaky, pull-apart layers.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "แป้งสาลีอเนกประสงค์",
+      "mainIngredient_en": "All-Purpose Flour",
+      "time": "45 นาที",
+      "time_en": "45 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "350 kcal",
+      "kcal": 350,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/in_popular/in_pop_085.webp",
+      "ingredients": [
+        "แป้งสาลีอเนกประสงค์: 300 g",
+        "นมสดหรือน้ำอุ่น: 160 ml",
+        "เนยใส (Ghee) หรือน้ำมันพืช: 45 ml",
+        "น้ำตาลทรายและเกลือ: 10 g"
+      ],
+      "ingredients_en": [
+        "All-Purpose Flour: 300 g",
+        "Warm Milk or Water: 160 ml",
+        "Ghee or Oil: 45 ml",
+        "Sugar & Salt: 10 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งสาลีอเนกประสงค์",
+          "name_en": "All-Purpose Flour",
+          "image": "flour.webp",
+          "metric": "300 g",
+          "imperial": "10.6 oz"
+        },
+        {
+          "name_th": "นมสด",
+          "name_en": "Milk",
+          "image": "milk.webp",
+          "metric": "160 ml",
+          "imperial": "0.65 cup"
+        },
+        {
+          "name_th": "เนยใส",
+          "name_en": "Ghee",
+          "image": "ghee.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "น้ำตาลทรายและเกลือ",
+          "name_en": "Sugar & Salt",
+          "image": "salt.webp",
+          "metric": "10 g",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "นวดแป้งสาลี เกลือ น้ำตาล น้ำมัน 1 ช้อนโต๊ะ และนมสดอุ่นจนเนียนนุ่ม พักแป้งไว้ 30 นาทีแล้วแบ่งเป็นก้อน",
+        "คลึงแป้งแต่ละก้อนให้บางใส ทาเนยใสให้ทั่ว พับทบเป็นจีบพัดแล้วม้วนขดเป็นก้นหอย พักอีก 10 นาที",
+        "กดแผ่ก้อนแป้งเป็นแผ่นกลมแล้วจี่บนกระทะร้อนทาเนยใสจนสุกเกรียมทองทั้งสองด้าน",
+        "ตบแผ่นปาโรตตาเบาๆ ด้วยสองมือขณะร้อนเพื่อให้ชั้นแป้งฟูแยกออกจากกัน"
+      ],
+      "steps_en": [
+        "Knead flour, salt, sugar, oil, and warm milk into a soft, elastic dough; rest 30 minutes and divide into balls.",
+        "Roll each ball paper-thin, brush with ghee, pleat like a fan, coil into a spiral, and rest 10 minutes.",
+        "Flatten gently into discs and griddle on a hot pan with ghee until golden and crisp on both sides.",
+        "Clap the hot parotta gently between your palms to separate the flaky layers before serving."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "in_pop_086",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "แป้งทอดพองสีทองเสิร์ฟคู่แกงมันฝรั่ง (ปูรีภาจี)",
+      "title_en": "Puri Bhaji (Puffed Whole Wheat Bread with Spiced Potatoes)",
+      "name_en": "Puri Bhaji (Puffed Whole Wheat Bread with Spiced Potatoes)",
+      "desc_en": "Classic Indian weekend breakfast of golden, pillowy deep-fried whole wheat puris paired with turmeric-spiced potato curry.",
+      "category": "มื้อเช้า",
+      "universalCategory": "breakfast_bakery",
+      "mainIngredient": "แป้งโฮลวีตและมันฝรั่ง",
+      "mainIngredient_en": "Whole Wheat Flour and Potato",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "440 kcal",
+      "kcal": 440,
+      "dietaryTags": [
+        "Vegan",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_086.webp",
+      "ingredients": [
+        "แป้งโฮลวีตอินเดีย (Atta): 200 g",
+        "มันฝรั่งต้มสุกบี้หยาบ: 250 g",
+        "หอมใหญ่ซอยและพริกเขียว: 70 g",
+        "เมล็ดมัสตาร์ดดำ ใบแกง และผงขมิ้น: 12 g",
+        "น้ำมันสำหรับทอดปูรี: 250 ml"
+      ],
+      "ingredients_en": [
+        "Whole Wheat Flour (Atta): 200 g",
+        "Roughly Mashed Boiled Potatoes: 250 g",
+        "Sliced Onion & Green Chili: 70 g",
+        "Mustard Seeds, Curry Leaves & Turmeric: 12 g",
+        "Oil for Deep-Frying: 250 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งโฮลวีต",
+          "name_en": "Whole Wheat Flour",
+          "image": "whole_wheat_flour.webp",
+          "metric": "200 g",
+          "imperial": "7.1 oz"
+        },
+        {
+          "name_th": "มันฝรั่งต้มสุก",
+          "name_en": "Boiled Potatoes",
+          "image": "potato.webp",
+          "metric": "250 g",
+          "imperial": "8.8 oz"
+        },
+        {
+          "name_th": "หอมใหญ่ซอยและพริกเขียว",
+          "name_en": "Sliced Onion & Green Chili",
+          "image": "onion.webp",
+          "metric": "70 g",
+          "imperial": "2.5 oz"
+        },
+        {
+          "name_th": "เมล็ดมัสตาร์ดและใบแกง",
+          "name_en": "Mustard Seeds & Curry Leaves",
+          "image": "mustard_seeds.webp",
+          "metric": "12 g",
+          "imperial": "2.5 tsp"
+        }
+      ],
+      "steps": [
+        "นวดแป้งโฮลวีตกับเกลือและน้ำอุ่นให้เป็นก้อนแน่นพอดี พักไว้ 15 นาทีแล้วแบ่งคลึงเป็นแผ่นกลมเล็ก",
+        "ทำภาจีโดยเจียวเมล็ดมัสตาร์ด ใบแกง หอมใหญ่ซอย และพริกเขียว ใส่มันฝรั่งต้มบี้หยาบ ผงขมิ้น น้ำเล็กน้อย และเกลือเคี่ยวจนนุ่มข้น",
+        "ทอดแผ่นแป้งปูรีในน้ำมันร้อนจัด กดเบาๆ ให้พองฟูเป็นลูกบอลสีทอง ตักสะเด็ดน้ำมันแล้วเสิร์ฟร้อนๆ คู่แกงมันฝรั่ง"
+      ],
+      "steps_en": [
+        "Knead whole wheat flour, salt, and warm water into a firm dough; rest 15 minutes and roll into small rounds.",
+        "For the bhaji, temper mustard seeds, curry leaves, onions, and green chili, then simmer mashed boiled potatoes with turmeric, salt, and a splash of water.",
+        "Deep-fry the dough rounds in hot oil, pressing gently until they puff into golden balloons, and serve hot alongside the spiced potatoes."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_087",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "มันฝรั่งบดทอดกรอบเครื่องเทศ (อาลูทิกกี)",
+      "title_en": "Aloo Tikki (Crispy Spiced Potato Patties)",
+      "name_en": "Aloo Tikki (Crispy Spiced Potato Patties)",
+      "desc_en": "Golden pan-fried North Indian potato croquettes seasoned with roasted cumin, coriander, ginger, and green peas.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "มันฝรั่งบด",
+      "mainIngredient_en": "Mashed Potato",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "280 kcal",
+      "kcal": 280,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_087.webp",
+      "ingredients": [
+        "มันฝรั่งต้มสุกบดละเอียด: 350 g",
+        "ถั่วลันเตาต้มสุก: 50 g",
+        "แป้งข้าวโพดหรือแป้งข้าวเจ้า: 30 g",
+        "ผงยี่หร่า ผงชาตมาซาลา และขิงสับ: 12 g",
+        "ผักชีซอยและน้ำมันสำหรับทอด: 40 ml"
+      ],
+      "ingredients_en": [
+        "Mashed Boiled Potatoes: 350 g",
+        "Boiled Green Peas: 50 g",
+        "Cornstarch or Rice Flour: 30 g",
+        "Cumin, Chaat Masala & Minced Ginger: 12 g",
+        "Cilantro & Oil for Pan-Frying: 40 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มันฝรั่งต้มสุก",
+          "name_en": "Boiled Potatoes",
+          "image": "potato.webp",
+          "metric": "350 g",
+          "imperial": "12.3 oz"
+        },
+        {
+          "name_th": "ถั่วลันเตาต้มสุก",
+          "name_en": "Boiled Green Peas",
+          "image": "green_peas.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "แป้งข้าวโพด",
+          "name_en": "Cornstarch",
+          "image": "cornstarch.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "ผงยี่หร่าและผงชาตมาซาลา",
+          "name_en": "Cumin & Chaat Masala",
+          "image": "cumin_seeds.webp",
+          "metric": "12 g",
+          "imperial": "2.5 tsp"
+        }
+      ],
+      "steps": [
+        "ผสมมันฝรั่งต้มบดละเอียดกับถั่วลันเตา แป้งข้าวโพด ขิงสับ ผงยี่หร่า ผงชาตมาซาลา ผักชีซอย และเกลือจนเนียนเข้ากัน",
+        "ปั้นส่วนผสมเป็นชิ้นกลมแบนขนาดเท่าๆ กัน",
+        "ตั้งกระทะใส่น้ำมันพอท่วมก้น ทอดอาลูทิกกีไฟกลางจนผิวกรอบสีทองทั้งสองด้าน เสิร์ฟคู่ชัทนีย์มะขามและชัทนีย์สะระแหน่"
+      ],
+      "steps_en": [
+        "Mix mashed boiled potatoes with green peas, cornstarch, minced ginger, cumin, chaat masala, cilantro, and salt.",
+        "Shape the spiced potato mixture into even, flat round patties.",
+        "Shallow-fry in a hot skillet over medium heat until deeply golden and crisp on both sides; serve with tamarind and mint chutneys."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_088",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ข้าวพองคลุกซอสมะขามและผักสด (เบลปูรี)",
+      "title_en": "Bhel Puri (Tangy Puffed Rice Street Chaat)",
+      "name_en": "Bhel Puri (Tangy Puffed Rice Street Chaat)",
+      "desc_en": "Mumbai's iconic crunchy beachside snack tossing puffed rice with potatoes, onions, peanuts, crispy sev, and sweet-tangy chutneys.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "ข้าวพองกรอบ",
+      "mainIngredient_en": "Puffed Rice",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "250 kcal",
+      "kcal": 250,
+      "dietaryTags": [
+        "Vegan",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_088.webp",
+      "ingredients": [
+        "ข้าวพองกรอบ (Murmura): 100 g",
+        "มันฝรั่งต้ม หอมแดง และมะเขือเทศหั่นเต๋า: 120 g",
+        "ถั่วลิสงคั่วและเส้นหมี่กรอบอินเดีย (Sev): 60 g",
+        "ชัทนีย์มะขามและชัทนีย์สะระแหน่: 50 ml",
+        "ผงชาตมาซาลาและน้ำมะนาวสด: 15 g"
+      ],
+      "ingredients_en": [
+        "Crispy Puffed Rice: 100 g",
+        "Diced Boiled Potato, Shallot & Tomato: 120 g",
+        "Roasted Peanuts & Crispy Sev: 60 g",
+        "Tamarind & Mint Chutneys: 50 ml",
+        "Chaat Masala & Lime Juice: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ข้าวพองกรอบ",
+          "name_en": "Crispy Puffed Rice",
+          "image": "puffed_rice.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "มันฝรั่งต้ม หอมแดง และมะเขือเทศ",
+          "name_en": "Potato, Shallot & Tomato",
+          "image": "potato.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "ถั่วลิสงคั่ว",
+          "name_en": "Roasted Peanuts",
+          "image": "peanuts.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "ชัทนีย์มะขามและสะระแหน่",
+          "name_en": "Tamarind & Mint Chutneys",
+          "image": "tamarind.webp",
+          "metric": "50 ml",
+          "imperial": "3.5 tbsp"
+        }
+      ],
+      "steps": [
+        "ใส่ข้าวพองกรอบ มันฝรั่งต้มหั่นเต๋า หอมแดง มะเขือเทศ และถั่วลิสงคั่วลงในชามใหญ่",
+        "ราดชัทนีย์มะขาม ชัทนีย์สะระแหน่ โรยผงชาตมาซาลา และบีบน้ำมะนาวสด",
+        "คลุกเคล้าเร็วๆ ให้เข้ากัน โรยเส้นกรอบเซฟและผักชีซอยแล้วเสิร์ฟทันทีเพื่อให้คงความกรอบ"
+      ],
+      "steps_en": [
+        "Combine puffed rice, diced boiled potato, shallots, tomatoes, and roasted peanuts in a large mixing bowl.",
+        "Drizzle with sweet tamarind chutney and spicy mint chutney, then sprinkle chaat masala and lime juice.",
+        "Toss briskly, top with crispy sev and fresh cilantro, and serve immediately while crunchy."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_089",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ขนมปังยัดไส้มันฝรั่งชุบแป้งทอด (เบรดปาโกรา)",
+      "title_en": "Bread Pakora (Spiced Potato-Stuffed Fritters)",
+      "name_en": "Bread Pakora (Spiced Potato-Stuffed Fritters)",
+      "desc_en": "Hearty Indian tea-time sandwiches stuffed with spiced mashed potatoes, dipped in seasoned chickpea batter, and fried golden.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "ขนมปังและมันฝรั่ง",
+      "mainIngredient_en": "Bread and Potato",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "360 kcal",
+      "kcal": 360,
+      "dietaryTags": [
+        "Vegan",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_089.webp",
+      "ingredients": [
+        "ขนมปังแผ่น: 6 แผ่น",
+        "มันฝรั่งต้มบดปรุงรสเครื่องเทศ: 200 g",
+        "แป้งถั่วลูกไก่ (Besan): 120 g",
+        "ผงขมิ้น ผงพริก และเมล็ดยี่หร่า: 8 g",
+        "น้ำมันพืชสำหรับทอด: 300 ml"
+      ],
+      "ingredients_en": [
+        "Sandwich Bread Slices: 6 slices",
+        "Spiced Mashed Potato Filling: 200 g",
+        "Chickpea Flour (Besan): 120 g",
+        "Turmeric, Chili & Cumin: 8 g",
+        "Oil for Deep-Frying: 300 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ขนมปังแผ่น",
+          "name_en": "Sandwich Bread",
+          "image": "bread.webp",
+          "metric": "6 แผ่น",
+          "imperial": "6 slices"
+        },
+        {
+          "name_th": "มันฝรั่งต้มบด",
+          "name_en": "Mashed Potatoes",
+          "image": "potato.webp",
+          "metric": "200 g",
+          "imperial": "7.1 oz"
+        },
+        {
+          "name_th": "แป้งถั่วลูกไก่",
+          "name_en": "Chickpea Flour (Besan)",
+          "image": "chickpea_flour.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "ผงขมิ้นและผงพริก",
+          "name_en": "Turmeric & Chili Powder",
+          "image": "turmeric_powder.webp",
+          "metric": "8 g",
+          "imperial": "2 tsp"
+        }
+      ],
+      "steps": [
+        "คลุกมันฝรั่งต้มบดกับผงการัมมาซาลา พริกป่น ผักชีซอย และเกลือ ปาดลงบนขนมปังแล้วประกบอีกแผ่น หั่นทแยงเป็นสามเหลี่ยม",
+        "ตีแป้งถั่วลูกไก่กับผงขมิ้น เกลือ และน้ำสะอาดให้เป็นแป้งชุบข้นกำลังดี",
+        "ชุบแซนด์วิชขนมปังลงในแป้งถั่วลูกไก่ให้ทั่ว แล้วทอดในน้ำมันร้อนไฟกลางจนเหลืองกรอบ เสิร์ฟร้อนๆ คู่ซอสชัทนีย์หรือซอสมะเขือเทศ"
+      ],
+      "steps_en": [
+        "Season mashed potatoes with garam masala, chili powder, cilantro, and salt; spread between bread slices and cut diagonally into triangles.",
+        "Whisk chickpea flour, turmeric, salt, and water into a smooth, medium-thick batter.",
+        "Dip each stuffed bread triangle into the batter and deep-fry over medium heat until golden and crisp; serve hot with chutney."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.7"
+    },
+    {
+      "recipe_id": "in_pop_090",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "เค้กนึ่งแป้งถั่วลูกไก่ราดเมล็ดมัสตาร์ด (คามันโดคลา)",
+      "title_en": "Khaman Dhokla (Steamed Chickpea Flour Cake)",
+      "name_en": "Khaman Dhokla (Steamed Chickpea Flour Cake)",
+      "desc_en": "Light, spongy Gujarati steamed chickpea flour squares drenched in a sweet-tangy mustard seed, curry leaf, and green chili tempering.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "แป้งถั่วลูกไก่",
+      "mainIngredient_en": "Chickpea Flour (Besan)",
+      "time": "25 นาที",
+      "time_en": "25 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "220 kcal",
+      "kcal": 220,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_090.webp",
+      "ingredients": [
+        "แป้งถั่วลูกไก่ (Besan): 150 g",
+        "น้ำมะนาวสดและน้ำตาลทราย: 30 g",
+        "ผงฟูหรือเบกกิ้งโซดา: 5 g",
+        "เมล็ดมัสตาร์ดดำ ใบแกง และพริกเขียว: 15 g",
+        "มะพร้าวขูดและผักชีสำหรับโรยหน้า: 25 g"
+      ],
+      "ingredients_en": [
+        "Chickpea Flour (Besan): 150 g",
+        "Fresh Lime Juice & Sugar: 30 g",
+        "Baking Powder or Fruit Salt: 5 g",
+        "Mustard Seeds, Curry Leaves & Green Chili: 15 g",
+        "Grated Coconut & Cilantro: 25 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งถั่วลูกไก่",
+          "name_en": "Chickpea Flour (Besan)",
+          "image": "chickpea_flour.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "น้ำมะนาวและน้ำตาลทราย",
+          "name_en": "Lime Juice & Sugar",
+          "image": "lime.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "เมล็ดมัสตาร์ดดำและใบแกง",
+          "name_en": "Mustard Seeds & Curry Leaves",
+          "image": "mustard_seeds.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "มะพร้าวขูดและผักชี",
+          "name_en": "Grated Coconut & Cilantro",
+          "image": "coconut.webp",
+          "metric": "25 g",
+          "imperial": "0.9 oz"
+        }
+      ],
+      "steps": [
+        "ผสมแป้งถั่วลูกไก่ ผงขมิ้นเล็กน้อย น้ำมะนาว น้ำตาล เกลือ และน้ำสะอาดให้เนียน ก่อนนึ่งใส่ผงฟูคนเร็วๆ ให้ฟูแล้วเทใส่พิมพ์",
+        "นึ่งบนน้ำเดือดไฟกลาง 15 นาทีจนสุกฟู ทดสอบด้วยไม้จิ้มฟันแล้วพักให้คลายร้อน หั่นเป็นชิ้นสี่เหลี่ยม",
+        "เจียวเมล็ดมัสตาร์ด ใบแกง และพริกเขียวในน้ำมัน เติมน้ำ 60 มล. น้ำตาล และน้ำมะนาวต้มพอเดือดแล้วตักราดให้ทั่วโดคลา โรยมะพร้าวขูดและผักชี"
+      ],
+      "steps_en": [
+        "Whisk chickpea flour, a pinch of turmeric, lime juice, sugar, salt, and water into a smooth batter; fold in leavening right before pouring into a greased pan.",
+        "Steam over boiling water for 15 minutes until spongy and cooked through, then cool slightly and cut into squares.",
+        "Temper mustard seeds, curry leaves, and slit green chilies in oil, simmer briefly with 60 ml water, sugar, and lime juice, pour over the dhokla, and garnish."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_091",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "แป้งกรอบราดโยเกิร์ตและซอสมะขาม (ดะฮีปาปดีชาต)",
+      "title_en": "Dahi Papdi Chaat (Crispy Wafer Yogurt Chaat)",
+      "name_en": "Dahi Papdi Chaat (Crispy Wafer Yogurt Chaat)",
+      "desc_en": "Crisp fried flour wafers piled high with boiled potatoes, chickpeas, chilled sweet yogurt, tamarind and mint chutneys, and pomegranate.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "แป้งปาปดีกรอบและโยเกิร์ต",
+      "mainIngredient_en": "Crispy Papdi Wafers and Yogurt",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "290 kcal",
+      "kcal": 290,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/in_popular/in_pop_091.webp",
+      "ingredients": [
+        "แป้งปาปดีทอดกรอบ (Papdi): 12 แผ่น",
+        "โยเกิร์ตรสธรรมชาติตีเนียน: 150 g",
+        "มันฝรั่งต้มและถั่วลูกไก่ต้มสุก: 100 g",
+        "ชัทนีย์มะขามและชัทนีย์สะระแหน่: 50 ml",
+        "เมล็ดทับทิมและผงชาตมาซาลา: 30 g"
+      ],
+      "ingredients_en": [
+        "Crispy Papdi Wafers: 12 pcs",
+        "Whisked Plain Yogurt: 150 g",
+        "Boiled Potato & Chickpeas: 100 g",
+        "Tamarind & Mint Chutneys: 50 ml",
+        "Pomegranate Arils & Chaat Masala: 30 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งปาปดีกรอบ",
+          "name_en": "Crispy Papdi Wafers",
+          "image": "papadum.webp",
+          "metric": "12 แผ่น",
+          "imperial": "12 pcs"
+        },
+        {
+          "name_th": "โยเกิร์ตรสธรรมชาติ",
+          "name_en": "Plain Yogurt",
+          "image": "yogurt.webp",
+          "metric": "150 g",
+          "imperial": "0.6 cup"
+        },
+        {
+          "name_th": "มันฝรั่งต้มและถั่วลูกไก่",
+          "name_en": "Potato & Chickpeas",
+          "image": "chickpeas.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "ชัทนีย์มะขามและสะระแหน่",
+          "name_en": "Tamarind & Mint Chutneys",
+          "image": "tamarind.webp",
+          "metric": "50 ml",
+          "imperial": "3.5 tbsp"
+        },
+        {
+          "name_th": "เมล็ดทับทิม",
+          "name_en": "Pomegranate Arils",
+          "image": "pomegranate.webp",
+          "metric": "30 g",
+          "imperial": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "เรียงแผ่นแป้งปาปดีกรอบบนจาน วางมันฝรั่งต้มหั่นเต๋าและถั่วลูกไก่ต้มสุกด้านบน",
+        "ตีโยเกิร์ตเย็นจัดกับน้ำตาลเล็กน้อยให้เนียนแล้วตักราดให้ทั่วแผ่นแป้ง",
+        "ราดชัทนีย์มะขาม ชัทนีย์สะระแหน่ โรยผงชาตมาซาลา ผงยี่หร่าคั่ว เมล็ดทับทิม และผักชีซอย เสิร์ฟทันที"
+      ],
+      "steps_en": [
+        "Arrange crispy papdi wafers on a platter and top with diced boiled potatoes and cooked chickpeas.",
+        "Whisk chilled yogurt with a pinch of sugar until smooth and spoon generously over the wafers.",
+        "Drizzle with tamarind and mint chutneys, dust with chaat masala and roasted cumin, garnish with pomegranate, and serve immediately."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "in_pop_092",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ซอสมะขามเปียกหวานเปรี้ยวอินเดีย (อิมลีชัทนีย์)",
+      "title_en": "Sweet Tamarind Date Chutney (Imli Chutney)",
+      "name_en": "Sweet Tamarind Date Chutney (Imli Chutney)",
+      "desc_en": "An essential glossy Indian dipping sauce simmering tangy tamarind, sweet dates, jaggery, and roasted cumin for samosas and chaat.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "มะขามเปียกและอินทผลัม",
+      "mainIngredient_en": "Tamarind and Dates",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "140 kcal",
+      "kcal": 140,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_092.webp",
+      "ingredients": [
+        "มะขามเปียกไร้เมล็ด: 80 g",
+        "อินทผลัมไร้เมล็ด: 80 g",
+        "น้ำตาลโตนดหรือน้ำตาลทรายแดง: 50 g",
+        "ผงยี่หร่าคั่วและผงขิงแห้ง: 8 g",
+        "พริกป่นและเกลือ: 4 g"
+      ],
+      "ingredients_en": [
+        "Seedless Tamarind: 80 g",
+        "Pitted Dates: 80 g",
+        "Jaggery or Brown Sugar: 50 g",
+        "Roasted Cumin & Dry Ginger Powder: 8 g",
+        "Chili Powder & Salt: 4 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มะขามเปียกไร้เมล็ด",
+          "name_en": "Seedless Tamarind",
+          "image": "tamarind.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "อินทผลัมไร้เมล็ด",
+          "name_en": "Pitted Dates",
+          "image": "dates.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "น้ำตาลโตนด",
+          "name_en": "Jaggery or Brown Sugar",
+          "image": "palm_sugar.webp",
+          "metric": "50 g",
+          "imperial": "1.8 oz"
+        },
+        {
+          "name_th": "ผงยี่หร่าคั่วและขิงผง",
+          "name_en": "Roasted Cumin & Ginger Powder",
+          "image": "cumin_seeds.webp",
+          "metric": "8 g",
+          "imperial": "1.5 tsp"
+        }
+      ],
+      "steps": [
+        "ต้มมะขามเปียกและอินทผลัมกับน้ำสะอาด 300 มล. ประมาณ 10 นาทีจนนุ่มเปื่อย",
+        "นำไปปั่นให้เนียนละเอียดแล้วกรองผ่านกระชอนเอาแต่น้ำซอสเนื้อเนียน",
+        "นำกลับขึ้นตั้งไฟ ใส่น้ำตาลโตนด ผงยี่หร่าคั่ว ผงขิง พริกป่น และเกลือ เคี่ยวไฟอ่อน 5–7 นาทีจนข้นเงา พักให้เย็นแล้วเก็บใส่ขวดโหล"
+      ],
+      "steps_en": [
+        "Simmer seedless tamarind and pitted dates in 300 ml water for 10 minutes until completely soft.",
+        "Blend until smooth and strain through a fine-mesh sieve to remove any fibrous pulp.",
+        "Return the puree to low heat with jaggery, roasted cumin, ginger powder, chili powder, and salt; simmer 5-7 minutes until glossy and cool before serving."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_093",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ซอสมะพร้าวขูดสดอินเดียใต้ (โคโคนัทชัทนีย์)",
+      "title_en": "South Indian Coconut Chutney",
+      "name_en": "South Indian Coconut Chutney",
+      "desc_en": "Creamy fresh coconut blended with roasted chana dal, green chili, and ginger, finished with a fragrant mustard seed tempering.",
+      "category": "ทานเล่น",
+      "universalCategory": "snacks_sides",
+      "mainIngredient": "มะพร้าวขูดขาวสด",
+      "mainIngredient_en": "Fresh Grated Coconut",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "170 kcal",
+      "kcal": 170,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_093.webp",
+      "ingredients": [
+        "มะพร้าวขูดขาวสด: 150 g",
+        "ถั่วลูกไก่ผ่าซีกคั่ว (Roasted Chana Dal): 30 g",
+        "พริกเขียวและขิงสด: 15 g",
+        "เมล็ดมัสตาร์ดดำและใบแกง: 8 g",
+        "เกลือและน้ำสะอาดสำหรับปั่น: 100 ml"
+      ],
+      "ingredients_en": [
+        "Fresh Grated Coconut: 150 g",
+        "Roasted Split Chickpeas (Chana Dal): 30 g",
+        "Green Chili & Fresh Ginger: 15 g",
+        "Black Mustard Seeds & Curry Leaves: 8 g",
+        "Salt & Water: 100 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "มะพร้าวขูดขาวสด",
+          "name_en": "Fresh Grated Coconut",
+          "image": "coconut.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "ถั่วลูกไก่ผ่าซีกคั่ว",
+          "name_en": "Roasted Split Chickpeas",
+          "image": "chickpeas.webp",
+          "metric": "30 g",
+          "imperial": "1.1 oz"
+        },
+        {
+          "name_th": "พริกเขียวและขิงสด",
+          "name_en": "Green Chili & Ginger",
+          "image": "ginger.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        },
+        {
+          "name_th": "เมล็ดมัสตาร์ดดำและใบแกง",
+          "name_en": "Mustard Seeds & Curry Leaves",
+          "image": "mustard_seeds.webp",
+          "metric": "8 g",
+          "imperial": "1.5 tsp"
+        }
+      ],
+      "steps": [
+        "ปั่นมะพร้าวขูดขาวสด ถั่วลูกไก่คั่ว พริกเขียว ขิงสด เกลือ และน้ำสะอาดจนเนียนข้นเป็นเนื้อครีม",
+        "ตั้งกระทะเล็กใส่น้ำมัน เจียวเมล็ดมัสตาร์ดดำ พริกแห้ง และใบแกงจนแตกหอม",
+        "ราดน้ำมันเครื่องเทศลงบนซอสมะพร้าว คนเบาๆ เสิร์ฟคู่โดซา อิดลี หรือวาดา"
+      ],
+      "steps_en": [
+        "Blend fresh grated coconut, roasted split chickpeas, green chili, ginger, salt, and water into a smooth, thick dip.",
+        "Heat a teaspoon of oil in a small pan and splutter black mustard seeds, dried red chili, and curry leaves.",
+        "Pour the hot tempering over the coconut chutney and serve alongside dosa, idli, or vada."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_094",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ขนมแป้งเกลียวทอดชุบน้ำเชื่อมหญ้าฝรั่น (จาเลบี)",
+      "title_en": "Crispy Saffron Jalebi",
+      "name_en": "Crispy Saffron Jalebi",
+      "desc_en": "Festive golden-orange spiral fritters fried crisp and soaked briefly in warm cardamom and saffron-infused sugar syrup.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "แป้งสาลีและน้ำเชื่อมหญ้าฝรั่น",
+      "mainIngredient_en": "Flour and Saffron Syrup",
+      "time": "35 นาที",
+      "time_en": "35 min",
+      "difficulty": "ปานกลาง",
+      "difficulty_en": "Medium",
+      "calories": "340 kcal",
+      "kcal": 340,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/in_popular/in_pop_094.webp",
+      "ingredients": [
+        "แป้งสาลีอเนกประสงค์และแป้งข้าวโพด: 150 g",
+        "โยเกิร์ตรสธรรมชาติ: 45 g",
+        "น้ำตาลทรายสำหรับน้ำเชื่อม: 200 g",
+        "หญ้าฝรั่นและผงกระวานเขียว: 4 g",
+        "เนยใสหรือน้ำมันสำหรับทอด: 300 ml"
+      ],
+      "ingredients_en": [
+        "All-Purpose Flour & Cornstarch: 150 g",
+        "Plain Yogurt: 45 g",
+        "Granulated Sugar: 200 g",
+        "Saffron & Green Cardamom: 4 g",
+        "Ghee or Oil for Frying: 300 ml"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งสาลีและแป้งข้าวโพด",
+          "name_en": "Flour & Cornstarch",
+          "image": "flour.webp",
+          "metric": "150 g",
+          "imperial": "5.3 oz"
+        },
+        {
+          "name_th": "โยเกิร์ตรสธรรมชาติ",
+          "name_en": "Plain Yogurt",
+          "image": "yogurt.webp",
+          "metric": "45 g",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "น้ำตาลทราย",
+          "name_en": "Granulated Sugar",
+          "image": "sugar.webp",
+          "metric": "200 g",
+          "imperial": "7.1 oz"
+        },
+        {
+          "name_th": "หญ้าฝรั่นและผงกระวาน",
+          "name_en": "Saffron & Cardamom",
+          "image": "cardamom.webp",
+          "metric": "4 g",
+          "imperial": "1 tsp"
+        }
+      ],
+      "steps": [
+        "เคี่ยวน้ำตาลทรายกับน้ำ 150 มล. หญ้าฝรั่น ผงกระวาน และน้ำมะนาวเล็กน้อยจนเป็นน้ำเชื่อมข้นพอติดช้อน พักให้อุ่น",
+        "ผสมแป้งสาลี แป้งข้าวโพด โยเกิร์ต ผงฟูเล็กน้อย และน้ำอุ่นจนเป็นแป้งข้นเนียน ใส่ขวดบีบ",
+        "บีบแป้งเป็นวงก้นหอยลงในน้ำมันหรือเนยใสไฟกลาง ทอดจนเหลืองกรอบทั้งสองด้าน",
+        "ตักจาเลบีร้อนๆ แช่ในน้ำเชื่อมหญ้าฝรั่นอุ่นประมาณ 30 วินาทีให้ชุ่มฉ่ำ แล้วตักขึ้นเสิร์ฟทันที"
+      ],
+      "steps_en": [
+        "Simmer sugar, 150 ml water, saffron, cardamom, and a few drops of lime juice into a glossy one-string syrup and keep warm.",
+        "Whisk flour, cornstarch, yogurt, a pinch of baking powder, and warm water into a smooth batter and fill a squeeze bottle.",
+        "Pipe spirals into hot ghee or oil over medium heat and fry until crisp and golden on both sides.",
+        "Dip the hot spirals into the warm saffron syrup for 30 seconds to soak, then lift out and serve crisp."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_095",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ลูกบอลแป้งถั่วลูกไก่คั่วเนยใส (เบซันลัดดู)",
+      "title_en": "Besan Ladoo (Roasted Chickpea Flour Sweets)",
+      "name_en": "Besan Ladoo (Roasted Chickpea Flour Sweets)",
+      "desc_en": "Rich, nutty Diwali sweet spheres made from slow-roasted chickpea flour in golden ghee, scented with cardamom and topped with pistachios.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "แป้งถั่วลูกไก่และเนยใส",
+      "mainIngredient_en": "Chickpea Flour and Ghee",
+      "time": "30 นาที",
+      "time_en": "30 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "290 kcal",
+      "kcal": 290,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_095.webp",
+      "ingredients": [
+        "แป้งถั่วลูกไก่ (Besan): 200 g",
+        "เนยใส (Ghee): 80 g",
+        "น้ำตาลไอซิ่งหรือน้ำตาลป่น: 100 g",
+        "ผงกระวานเขียว: 4 g",
+        "ถั่วพิสตาชิโอและอัลมอนด์สับ: 25 g"
+      ],
+      "ingredients_en": [
+        "Chickpea Flour (Besan): 200 g",
+        "Ghee: 80 g",
+        "Powdered Sugar: 100 g",
+        "Ground Green Cardamom: 4 g",
+        "Chopped Pistachios & Almonds: 25 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งถั่วลูกไก่",
+          "name_en": "Chickpea Flour (Besan)",
+          "image": "chickpea_flour.webp",
+          "metric": "200 g",
+          "imperial": "7.1 oz"
+        },
+        {
+          "name_th": "เนยใส",
+          "name_en": "Ghee",
+          "image": "ghee.webp",
+          "metric": "80 g",
+          "imperial": "2.8 oz"
+        },
+        {
+          "name_th": "น้ำตาลป่น",
+          "name_en": "Powdered Sugar",
+          "image": "sugar.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "ผงกระวานเขียว",
+          "name_en": "Ground Green Cardamom",
+          "image": "cardamom.webp",
+          "metric": "4 g",
+          "imperial": "1 tsp"
+        },
+        {
+          "name_th": "พิสตาชิโอและอัลมอนด์",
+          "name_en": "Pistachios & Almonds",
+          "image": "pistachio.webp",
+          "metric": "25 g",
+          "imperial": "0.9 oz"
+        }
+      ],
+      "steps": [
+        "ละลายเนยใสในกระทะไฟอ่อน ใส่แป้งถั่วลูกไก่ลงคั่วคนตลอดเวลา 15–18 นาทีจนแป้งหอมฟุ้งและเปลี่ยนเป็นสีทองเข้ม",
+        "ยกลงพักให้คลายร้อนจนอุ่นมือ จากนั้นใส่น้ำตาลป่น ผงกระวานเขียว และถั่วสับลงคลุกเคล้าให้เข้ากัน",
+        "ปั้นส่วนผสมขณะอุ่นให้เป็นลูกกลมแน่นพอดีคำ ตกแต่งด้วยพิสตาชิโอด้านบน พักให้เซ็ตตัว"
+      ],
+      "steps_en": [
+        "Melt ghee over low heat and roast chickpea flour, stirring constantly for 15-18 minutes until deeply fragrant and golden.",
+        "Remove from heat and cool until warm to the touch, then mix in powdered sugar, ground cardamom, and chopped nuts.",
+        "Shape the warm mixture into smooth bite-sized spheres, press a pistachio on top, and let set."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_096",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "ขนมเซโมลินากวนเนยใสและลูกเกด (ซูจีฮัลวา)",
+      "title_en": "Suji Halwa (Semolina Ghee Pudding)",
+      "name_en": "Suji Halwa (Semolina Ghee Pudding)",
+      "desc_en": "A warm, fragrant temple-style pudding of toasted semolina cooked in ghee, cardamom-scented sugar syrup, cashews, and golden raisins.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "แป้งเซโมลินาและเนยใส",
+      "mainIngredient_en": "Semolina and Ghee",
+      "time": "20 นาที",
+      "time_en": "20 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "330 kcal",
+      "kcal": 330,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/in_popular/in_pop_096.webp",
+      "ingredients": [
+        "แป้งเซโมลินา (Sooji): 120 g",
+        "เนยใส (Ghee): 60 g",
+        "น้ำตาลทราย: 100 g",
+        "เม็ดมะม่วงหิมพานต์และลูกเกดเหลือง: 40 g",
+        "ผงกระวานเขียวและหญ้าฝรั่น: 4 g"
+      ],
+      "ingredients_en": [
+        "Semolina (Sooji): 120 g",
+        "Ghee: 60 g",
+        "Granulated Sugar: 100 g",
+        "Cashews & Golden Raisins: 40 g",
+        "Cardamom & Saffron: 4 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "แป้งเซโมลินา",
+          "name_en": "Semolina (Sooji)",
+          "image": "semolina.webp",
+          "metric": "120 g",
+          "imperial": "4.2 oz"
+        },
+        {
+          "name_th": "เนยใส",
+          "name_en": "Ghee",
+          "image": "ghee.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        },
+        {
+          "name_th": "น้ำตาลทราย",
+          "name_en": "Granulated Sugar",
+          "image": "sugar.webp",
+          "metric": "100 g",
+          "imperial": "3.5 oz"
+        },
+        {
+          "name_th": "เม็ดมะม่วงหิมพานต์และลูกเกด",
+          "name_en": "Cashews & Raisins",
+          "image": "raisins.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        }
+      ],
+      "steps": [
+        "ทอดเม็ดมะม่วงหิมพานต์และลูกเกดในเนยใสจนเหลืองพองแล้วตักพักไว้",
+        "ใส่แป้งเซโมลินาลงคั่วในเนยใสเดิมไฟอ่อนจนหอมและเปลี่ยนเป็นสีทองอ่อน",
+        "ค่อยๆ เทน้ำร้อน 350 มล. ลงคนจนแป้งสุกฟู เติมน้ำตาลทราย ผงกระวาน และหญ้าฝรั่น กวนต่อจนเนียนร่อนจากกระทะแล้วโรยถั่วและลูกเกดเสิร์ฟอุ่นๆ"
+      ],
+      "steps_en": [
+        "Fry cashews and golden raisins in ghee until golden and plump, then remove and set aside.",
+        "Roast semolina in the remaining ghee over low heat until fragrant and lightly golden.",
+        "Carefully stir in 350 ml hot water until absorbed, then add sugar, cardamom, and saffron, cooking until glossy and soft before topping with nuts."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_097",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "นมสดอุ่นผสมขมิ้นและเครื่องเทศ (ฮัลดีดูธ / โกลเด้นมิลค์)",
+      "title_en": "Haldi Doodh (Indian Spiced Turmeric Milk)",
+      "name_en": "Haldi Doodh (Indian Spiced Turmeric Milk)",
+      "desc_en": "A soothing traditional Ayurvedic golden milk simmered with turmeric, ginger, cinnamon, cardamom, a pinch of black pepper, and honey.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "นมสดและผงขมิ้นชัน",
+      "mainIngredient_en": "Milk and Turmeric",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "160 kcal",
+      "kcal": 160,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_097.webp",
+      "ingredients": [
+        "นมสดเต็มมันเนยหรือนมพืช: 350 ml",
+        "ผงขมิ้นชัน: 4 g",
+        "ผงอบเชยและผงกระวานเขียว: 3 g",
+        "พริกไทยดำป่นเล็กน้อย: 1 g",
+        "น้ำผึ้งหรือน้ำตาลโตนด: 15 g"
+      ],
+      "ingredients_en": [
+        "Whole Milk or Plant Milk: 350 ml",
+        "Turmeric Powder: 4 g",
+        "Cinnamon & Cardamom Powder: 3 g",
+        "Pinch of Black Pepper: 1 g",
+        "Honey or Jaggery: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "นมสด",
+          "name_en": "Whole Milk",
+          "image": "milk.webp",
+          "metric": "350 ml",
+          "imperial": "1.5 cups"
+        },
+        {
+          "name_th": "ผงขมิ้นชัน",
+          "name_en": "Turmeric Powder",
+          "image": "turmeric_powder.webp",
+          "metric": "4 g",
+          "imperial": "1 tsp"
+        },
+        {
+          "name_th": "ผงอบเชยและผงกระวาน",
+          "name_en": "Cinnamon & Cardamom",
+          "image": "cinnamon.webp",
+          "metric": "3 g",
+          "imperial": "0.75 tsp"
+        },
+        {
+          "name_th": "น้ำผึ้ง",
+          "name_en": "Honey",
+          "image": "honey.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "เทนมสดลงหม้อเล็ก ใส่ผงขมิ้นชัน ผงอบเชย ผงกระวาน ขิงทุบเล็กน้อย และพริกไทยดำป่น",
+        "ตั้งไฟอ่อนคนให้เข้ากันแล้วเคี่ยวพอเดือดปุดๆ 3–4 นาทีเพื่อให้กลิ่นเครื่องเทศออกเต็มที่",
+        "กรองใส่แก้ว เติมน้ำผึ้งหรือน้ำตาลโตนดคนให้ละลาย เสิร์ฟดื่มอุ่นๆ ก่อนนอน"
+      ],
+      "steps_en": [
+        "Pour milk into a small saucepan and whisk in turmeric, cinnamon, cardamom, a slice of ginger, and a pinch of black pepper.",
+        "Simmer gently over low heat for 3-4 minutes until fragrant and golden yellow.",
+        "Strain into a mug, sweeten with honey or jaggery, and enjoy warm."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.8"
+    },
+    {
+      "recipe_id": "in_pop_098",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "น้ำมะนาวโซดาเครื่องเทศอินเดีย (นิมบูปานี / ชิคันจี)",
+      "title_en": "Shikanji (Indian Spiced Lemonade)",
+      "name_en": "Shikanji (Indian Spiced Lemonade)",
+      "desc_en": "An ultra-refreshing North Indian summer cooler mixing fresh lime juice with roasted cumin powder, black salt, mint, and sparkling water.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "มะนาวสดและสะระแหน่",
+      "mainIngredient_en": "Fresh Lime and Mint",
+      "time": "5 นาที",
+      "time_en": "5 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "85 kcal",
+      "kcal": 85,
+      "dietaryTags": [
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_098.webp",
+      "ingredients": [
+        "น้ำมะนาวคั้นสด: 45 ml",
+        "น้ำเย็นหรือน้ำโซดา: 300 ml",
+        "น้ำเชื่อมหรือน้ำตาลทราย: 25 g",
+        "ผงยี่หร่าคั่วและเกลือดำอินเดีย (Kala Namak): 4 g",
+        "ใบสะระแหน่สดและน้ำแข็ง: 15 g"
+      ],
+      "ingredients_en": [
+        "Fresh Lime Juice: 45 ml",
+        "Chilled Water or Soda Water: 300 ml",
+        "Sugar or Simple Syrup: 25 g",
+        "Roasted Cumin & Black Salt: 4 g",
+        "Fresh Mint Leaves & Ice: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "น้ำมะนาวสด",
+          "name_en": "Fresh Lime Juice",
+          "image": "lime.webp",
+          "metric": "45 ml",
+          "imperial": "3 tbsp"
+        },
+        {
+          "name_th": "น้ำโซดา",
+          "name_en": "Soda Water",
+          "image": "soda_water.webp",
+          "metric": "300 ml",
+          "imperial": "1.25 cups"
+        },
+        {
+          "name_th": "ผงยี่หร่าคั่ว",
+          "name_en": "Roasted Cumin Powder",
+          "image": "cumin_seeds.webp",
+          "metric": "4 g",
+          "imperial": "1 tsp"
+        },
+        {
+          "name_th": "ใบสะระแหน่สด",
+          "name_en": "Fresh Mint Leaves",
+          "image": "mint.webp",
+          "metric": "15 g",
+          "imperial": "0.5 oz"
+        }
+      ],
+      "steps": [
+        "ละลายน้ำตาลทราย ผงยี่หร่าคั่ว และเกลือดำอินเดียในน้ำมะนาวคั้นสด",
+        "ใส่ใบสะระแหน่บุบเบาๆ และน้ำแข็งลงในแก้วสูง",
+        "เทน้ำมะนาวเครื่องเทศลงไป ตามด้วยน้ำเย็นจัดหรือโซดา คนให้เข้ากันแล้วตกแต่งด้วยมะนาวฝาน"
+      ],
+      "steps_en": [
+        "Dissolve sugar, roasted cumin powder, and Indian black salt into freshly squeezed lime juice.",
+        "Add lightly muddled mint leaves and plenty of ice cubes to tall glasses.",
+        "Pour in the spiced lime base, top with chilled water or soda, stir briskly, and garnish with a lime wheel."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "in_pop_099",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "นมกุหลาบเย็นใส่เม็ดแมงลักและวุ้นเส้นหวาน (ฟาลูดา)",
+      "title_en": "Rose Falooda (Chilled Rose Milk Dessert Drink)",
+      "name_en": "Rose Falooda (Chilled Rose Milk Dessert Drink)",
+      "desc_en": "A beloved layered Indian dessert drink combining chilled rose milk, basil seeds, silky vermicelli, jelly, and creamy vanilla ice cream.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "นมสดและไซรัปกุหลาบ",
+      "mainIngredient_en": "Milk and Rose Syrup",
+      "time": "15 นาที",
+      "time_en": "15 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "360 kcal",
+      "kcal": 360,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "image": "images/packs/in_popular/in_pop_099.webp",
+      "ingredients": [
+        "นมสดเย็นจัด: 250 ml",
+        "ไซรัปกลิ่นกุหลาบ (Rooh Afza): 35 ml",
+        "เม็ดแมงลักแช่น้ำพอง: 20 g",
+        "เส้นหมี่หวานหรือวุ้นเส้นต้มสุก: 40 g",
+        "ไอศกรีมวานิลลาและพิสตาชิโอสับ: 60 g"
+      ],
+      "ingredients_en": [
+        "Chilled Whole Milk: 250 ml",
+        "Rose Syrup: 35 ml",
+        "Soaked Sweet Basil Seeds: 20 g",
+        "Cooked Falooda Vermicelli: 40 g",
+        "Vanilla Ice Cream & Chopped Pistachios: 60 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "นมสดเย็นจัด",
+          "name_en": "Chilled Whole Milk",
+          "image": "milk.webp",
+          "metric": "250 ml",
+          "imperial": "1 cup"
+        },
+        {
+          "name_th": "ไซรัปกลิ่นกุหลาบ",
+          "name_en": "Rose Syrup",
+          "image": "rose_syrup.webp",
+          "metric": "35 ml",
+          "imperial": "2.5 tbsp"
+        },
+        {
+          "name_th": "เม็ดแมงลักแช่น้ำ",
+          "name_en": "Soaked Sweet Basil Seeds",
+          "image": "basil_seeds.webp",
+          "metric": "20 g",
+          "imperial": "1.5 tbsp"
+        },
+        {
+          "name_th": "เส้นหมี่หวานต้มสุก",
+          "name_en": "Cooked Vermicelli",
+          "image": "vermicelli.webp",
+          "metric": "40 g",
+          "imperial": "1.4 oz"
+        },
+        {
+          "name_th": "ไอศกรีมวานิลลาและพิสตาชิโอ",
+          "name_en": "Vanilla Ice Cream & Pistachios",
+          "image": "ice_cream.webp",
+          "metric": "60 g",
+          "imperial": "2.1 oz"
+        }
+      ],
+      "steps": [
+        "เทไซรัปกุหลาบลงก้นแก้วทรงสูง ตามด้วยเม็ดแมงลักแช่น้ำพองและเส้นฟาลูดาต้มสุกเย็น",
+        "รินนมสดเย็นจัดผสมไซรัปกุหลาบเล็กน้อยลงไปให้เป็นชั้นสีชมพูสวย",
+        "ตักไอศกรีมวานิลลาโปะด้านบน โรยพิสตาชิโอสับและกลีบกุหลาบแห้ง เสิร์ฟพร้อมช้อนยาวและหลอด"
+      ],
+      "steps_en": [
+        "Layer rose syrup at the bottom of a tall glass, followed by soaked basil seeds and chilled cooked vermicelli.",
+        "Pour in chilled rose-tinted milk slowly to create vibrant pink layers.",
+        "Top with a scoop of vanilla ice cream and chopped pistachios, serving immediately with a long spoon."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
+    },
+    {
+      "recipe_id": "in_pop_100",
+      "packId": "in_popular",
+      "country": "IN",
+      "cuisine_th": "อินเดีย",
+      "cuisine_en": "Indian",
+      "title": "กาแฟดริปนมสดฟองนุ่มสไตล์อินเดียใต้ (ฟิลเตอร์กาแฟ)",
+      "title_en": "South Indian Filter Coffee (Kaapi)",
+      "name_en": "South Indian Filter Coffee (Kaapi)",
+      "desc_en": "Rich, frothy South Indian dark-roast coffee decoction frothed dramatically with hot milk and sugar until velvety and aromatic.",
+      "category": "ของหวาน",
+      "universalCategory": "desserts_drinks",
+      "mainIngredient": "กาแฟคั่วเข้มและนมสด",
+      "mainIngredient_en": "Dark Roast Coffee and Milk",
+      "time": "10 นาที",
+      "time_en": "10 min",
+      "difficulty": "ง่าย",
+      "difficulty_en": "Easy",
+      "calories": "140 kcal",
+      "kcal": 140,
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "image": "images/packs/in_popular/in_pop_100.webp",
+      "ingredients": [
+        "ผงกาแฟคั่วเข้มบดละเอียด (หรือกาแฟผสมชิโครี): 20 g",
+        "น้ำเดือดสำหรับสกัดกาแฟ: 80 ml",
+        "นมสดเต็มมันเนยต้มร้อน: 220 ml",
+        "น้ำตาลทราย: 15 g"
+      ],
+      "ingredients_en": [
+        "Finely Ground Dark Roast Coffee: 20 g",
+        "Boiling Water: 80 ml",
+        "Hot Whole Milk: 220 ml",
+        "Granulated Sugar: 15 g"
+      ],
+      "ingredientsData": [
+        {
+          "name_th": "ผงกาแฟคั่วเข้ม",
+          "name_en": "Dark Roast Coffee",
+          "image": "coffee.webp",
+          "metric": "20 g",
+          "imperial": "2 tbsp"
+        },
+        {
+          "name_th": "นมสดเต็มมันเนย",
+          "name_en": "Whole Milk",
+          "image": "milk.webp",
+          "metric": "220 ml",
+          "imperial": "0.9 cup"
+        },
+        {
+          "name_th": "น้ำตาลทราย",
+          "name_en": "Granulated Sugar",
+          "image": "sugar.webp",
+          "metric": "15 g",
+          "imperial": "1 tbsp"
+        },
+        {
+          "name_th": "น้ำร้อน",
+          "name_en": "Hot Water",
+          "image": "water.webp",
+          "metric": "80 ml",
+          "imperial": "0.35 cup"
+        }
+      ],
+      "steps": [
+        "สกัดน้ำกาแฟเข้มข้นโดยชงผงกาแฟคั่วเข้มกับน้ำเดือด 80 มล. ผ่านตัวกรองฟิลเตอร์หรือดริปเปอร์จนได้น้ำกาแฟเข้มหอม",
+        "ต้มนมสดเต็มมันเนยจนร้อนจัดและมีฟองละเอียด",
+        "ผสมน้ำกาแฟเข้มข้น น้ำตาลทราย และนมสดร้อน จากนั้นเทสลับไปมาระหว่างแก้ว 2 ใบจากมุมสูงจนเกิดฟองนุ่มละเอียด เสิร์ฟร้อนทันที"
+      ],
+      "steps_en": [
+        "Brew a strong coffee decoction by pouring 80 ml boiling water over finely ground dark roast coffee through a filter.",
+        "Heat whole milk until steaming hot and lightly frothy.",
+        "Combine the coffee decoction, sugar, and hot milk, then pour back and forth between two tumblers from a height to create a thick frothy top."
+      ],
+      "isDailyFeatured": false,
+      "rating": "4.9"
     }
   ]
 };

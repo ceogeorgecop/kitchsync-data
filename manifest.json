@@ -1,8 +1,8 @@
 {
   "version": "1.1.0",
-  "updatedAt": "2026-12-01T06:24:51.447Z",
+  "updatedAt": "2026-12-04T07:13:18.043Z",
   "totalCountries": 11,
-  "totalRecipes": 1754,
+  "totalRecipes": 1944,
   "countriesFile": "data/countries.json",
   "ingredientsFile": "data/ingredients.js",
   "packs": [
@@ -16,7 +16,7 @@
       "count": 48,
       "limit": 48,
       "sizeMb": "2 MB",
-      "version": "2026.12.01.4",
+      "version": "2026.12.04.1",
       "defaultInstalled": true
     },
     {
@@ -29,7 +29,7 @@
       "count": 48,
       "limit": 48,
       "sizeMb": "2 MB",
-      "version": "2026.12.01.3",
+      "version": "2026.12.04.1",
       "defaultInstalled": true
     },
     {
@@ -41,7 +41,7 @@
       "file": "data/packs/th_full.js",
       "count": 492,
       "sizeMb": "18 MB",
-      "version": "2026.12.01.4"
+      "version": "2026.12.04.1"
     },
     {
       "id": "th_north",
@@ -53,7 +53,7 @@
       "file": "data/packs/th_full.js",
       "count": 21,
       "sizeMb": "1 MB",
-      "version": "2026.12.01.4"
+      "version": "2026.12.04.1"
     },
     {
       "id": "th_isan",
@@ -65,7 +65,7 @@
       "file": "data/packs/th_full.js",
       "count": 39,
       "sizeMb": "1 MB",
-      "version": "2026.12.01.4"
+      "version": "2026.12.04.1"
     },
     {
       "id": "th_south",
@@ -77,7 +77,7 @@
       "file": "data/packs/th_full.js",
       "count": 30,
       "sizeMb": "1 MB",
-      "version": "2026.12.01.4"
+      "version": "2026.12.04.1"
     },
     {
       "id": "th_central",
@@ -89,7 +89,7 @@
       "file": "data/packs/th_full.js",
       "count": 402,
       "sizeMb": "14 MB",
-      "version": "2026.12.01.4"
+      "version": "2026.12.04.1"
     },
     {
       "id": "us_popular",
@@ -100,7 +100,7 @@
       "file": "data/packs/us_popular.js",
       "count": 219,
       "sizeMb": "8 MB",
-      "version": "2026.12.01.3"
+      "version": "2026.12.04.1"
     },
     {
       "id": "jp_full",
@@ -111,7 +111,7 @@
       "file": "data/packs/jp_full.js",
       "count": 374,
       "sizeMb": "13 MB",
-      "version": "2026.12.01.3"
+      "version": "2026.12.04.1"
     },
     {
       "id": "fr_popular",
@@ -122,7 +122,7 @@
       "file": "data/packs/fr_popular.js",
       "count": 149,
       "sizeMb": "5 MB",
-      "version": "2026.12.01.3"
+      "version": "2026.12.04.1"
     },
     {
       "id": "uk_popular",
@@ -133,7 +133,7 @@
       "file": "data/packs/uk_popular.js",
       "count": 100,
       "sizeMb": "4 MB",
-      "version": "2026.12.01.3"
+      "version": "2026.12.04.1"
     },
     {
       "id": "it_popular",
@@ -144,7 +144,7 @@
       "file": "data/packs/it_popular.js",
       "count": 110,
       "sizeMb": "4 MB",
-      "version": "2026.12.01.3"
+      "version": "2026.12.04.1"
     },
     {
       "id": "mx_popular",
@@ -153,9 +153,9 @@
       "name_th": "อาหารเม็กซิโก (ชุดเต็ม)",
       "name_en": "Mexican (Full Pack)",
       "file": "data/packs/mx_popular.js",
-      "count": 72,
+      "count": 100,
       "sizeMb": "3 MB",
-      "version": "2026.12.01.3"
+      "version": "2026.12.04.2"
     },
     {
       "id": "kr_popular",
@@ -164,9 +164,9 @@
       "name_th": "อาหารเกาหลี (ชุดเต็ม)",
       "name_en": "Korean (Full Pack)",
       "file": "data/packs/kr_popular.js",
-      "count": 62,
+      "count": 100,
       "sizeMb": "2 MB",
-      "version": "2026.12.01.3"
+      "version": "2026.12.04.2"
     },
     {
       "id": "cn_popular",
@@ -175,9 +175,9 @@
       "name_th": "อาหารจีน (ชุดเต็ม)",
       "name_en": "Chinese (Full Pack)",
       "file": "data/packs/cn_popular.js",
-      "count": 62,
+      "count": 100,
       "sizeMb": "2 MB",
-      "version": "2026.12.01.3"
+      "version": "2026.12.04.2"
     },
     {
       "id": "es_popular",
@@ -186,9 +186,9 @@
       "name_th": "อาหารสเปน (ชุดเต็ม)",
       "name_en": "Spanish (Full Pack)",
       "file": "data/packs/es_popular.js",
-      "count": 58,
+      "count": 100,
       "sizeMb": "2 MB",
-      "version": "2026.12.01.3"
+      "version": "2026.12.04.2"
     },
     {
       "id": "in_popular",
@@ -197,9 +197,9 @@
       "name_th": "อาหารอินเดีย (ชุดเต็ม)",
       "name_en": "Indian (Full Pack)",
       "file": "data/packs/in_popular.js",
-      "count": 56,
+      "count": 100,
       "sizeMb": "2 MB",
-      "version": "2026.12.01.3"
+      "version": "2026.12.04.2"
     }
   ]
 }
