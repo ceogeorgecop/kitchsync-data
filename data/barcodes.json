@@ -1,0 +1,66 @@
+{
+  "version": "2026.12.07.1",
+  "updatedAt": "2026-12-07T07:45:00.000Z",
+  "barcodes": [
+    {
+      "barcode": "8850206016501",
+      "code": "8850206016501",
+      "name": "ซีอิ๊วพริก ตราเด็กสมบูรณ์",
+      "category": "เครื่องปรุง",
+      "unit": "ขวด",
+      "qty": 1,
+      "days": 365,
+      "image": "images/ingredients/ซีอิ๊วขาว.webp"
+    },
+    {
+      "barcode": "041390022234",
+      "code": "041390022234",
+      "name": "ซอสโซบะสึยุ คิคโคแมน 300 มล.",
+      "category": "เครื่องปรุง",
+      "unit": "ขวด",
+      "qty": 1,
+      "days": 365,
+      "image": "images/ingredients/ซอสเทริยากิ.webp"
+    },
+    {
+      "barcode": "8850487005119",
+      "code": "8850487005119",
+      "name": "น้ำพริกนรก ตราแม่ประนอม 67 กรัม",
+      "category": "เครื่องปรุง",
+      "unit": "กระปุก",
+      "qty": 1,
+      "days": 180,
+      "image": "images/ingredients/chili_oil.webp"
+    },
+    {
+      "barcode": "8851954101020",
+      "code": "8851954101020",
+      "name": "ภูเขาทอง น้ำซอสปรุงรสฝาเหลือง 210 มล.",
+      "category": "เครื่องปรุง",
+      "unit": "ขวด",
+      "qty": 1,
+      "days": 365,
+      "image": "images/ingredients/ซอสหอยนางรม.webp"
+    },
+    {
+      "barcode": "8850291108525",
+      "code": "8850291108525",
+      "name": "เนยถั่วลิสง ชนิดหยาบ 340 กรัม",
+      "category": "อาหารแปรรูป",
+      "unit": "ขวด",
+      "qty": 1,
+      "days": 180,
+      "image": "images/ingredients/peanut_butter.webp"
+    },
+    {
+      "barcode": "8852021707923",
+      "code": "8852021707923",
+      "name": "น้ำพริกผัดทูน่า สูตรน้ำพริกนรก 85 กรัม",
+      "category": "เครื่องกระป๋อง",
+      "unit": "กระป๋อง",
+      "qty": 1,
+      "days": 365,
+      "image": "images/ingredients/ปลาทูน่ากระป๋อง.webp"
+    }
+  ]
+}
