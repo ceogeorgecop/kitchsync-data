@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.07.5",
-  "updatedAt": "2026-12-07T11:38:45.599Z",
+  "version": "2026.12.07.6",
+  "updatedAt": "2026-12-07T11:45:43.164Z",
   "barcodes": [
     {
       "barcode": "8850282391011",
@@ -50,7 +50,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ซอสหอยนางรม.webp"
+      "image": "images/barcodes/8851954101020.webp"
     },
     {
       "barcode": "8850291108525",

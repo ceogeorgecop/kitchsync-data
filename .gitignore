@@ -9,3 +9,7 @@ Thumbs.db
 app/build/
 .gradle/
 _raw_grids/
+
+# Local importer scripts & candidate exports
+exports/
+scripts/
