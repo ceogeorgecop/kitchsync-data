@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.07.3",
-  "updatedAt": "2026-12-07T11:26:01.664Z",
+  "version": "2026.12.07.5",
+  "updatedAt": "2026-12-07T11:38:45.599Z",
   "barcodes": [
     {
       "barcode": "8850282391011",
@@ -30,7 +30,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ซอสเทริยากิ.webp"
+      "image": "images/barcodes/041390022234.webp"
     },
     {
       "barcode": "8850487005119",
@@ -40,7 +40,7 @@
       "unit": "กระปุก",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/chili_oil.webp"
+      "image": "images/barcodes/8850487005119.webp"
     },
     {
       "barcode": "8851954101020",

@@ -702,7 +702,7 @@ const MASTER_INGREDIENT_DB = [
   {
     "name": "ไข่ไก่สด",
     "en": "fresh brown chicken eggs",
-    "category": "ไข่และผลิตภัณฑ์",
+    "category": "",
     "unit": "ฟอง",
     "defaultQty": 10,
     "days": 14,
@@ -742,7 +742,7 @@ const MASTER_INGREDIENT_DB = [
   {
     "name": "นมเมจิ",
     "en": "Meiji pasteurized fresh milk plastic bottle with blue cap",
-    "category": "นมและผลิตภัณฑ์",
+    "category": "",
     "unit": "ขวด",
     "defaultQty": 1,
     "days": 7,
