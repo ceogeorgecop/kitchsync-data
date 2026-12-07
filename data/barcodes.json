@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.07.9",
-  "updatedAt": "2026-12-07T14:13:10.154Z",
+  "version": "2026.12.07.10",
+  "updatedAt": "2026-12-07T14:25:19.573Z",
   "totalItems": 2235,
   "barcodes": [
     {
@@ -487,10 +487,10 @@
       "barcode": "8858661110024",
       "code": "8858661110024",
       "name": "เต้าหู้ผสมงาดำ moki 300 กรัม",
-      "category": "ไข่และผลิตภัณฑ์",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ก้อน",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
@@ -1731,7 +1731,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850123160226",
@@ -3437,10 +3437,10 @@
       "barcode": "8859473100555",
       "code": "8859473100555",
       "name": "โทฟุซัง สูตรโปรตีนสูง น้ำตาล 0% TOFUSAN 350 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
@@ -5867,20 +5867,20 @@
       "barcode": "8857072000207",
       "code": "8857072000207",
       "name": "ฟอร์แคร์ บาลานซ์ น้ำจมูกข้าว สูตรน้ำตาลน้อย 180 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8857072000429",
       "code": "8857072000429",
       "name": "ฟอร์แคร์ บาลานซ์ สูตรไม่เติมน้ำตาล 180 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
@@ -6467,30 +6467,30 @@
       "barcode": "8850267900122",
       "code": "8850267900122",
       "name": "แลคตาซอยสูตรไม่เติมน้ำตาลทราย 250 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": "images/ingredients/น้ำตาลทราย.webp"
     },
     {
       "barcode": "8850267900153",
       "code": "8850267900153",
       "name": "แลคตาซอยสูตรไม่เติมน้ำตาลทราย 300 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": "images/ingredients/น้ำตาลทราย.webp"
     },
     {
       "barcode": "8850267900139",
       "code": "8850267900139",
       "name": "แลคตาซอย สูตรไม่เติมน้ำตาลทราย 500 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": "images/ingredients/น้ำตาลทราย.webp"
     },
     {
@@ -6537,60 +6537,60 @@
       "barcode": "8851028006312",
       "code": "8851028006312",
       "name": "วีซอย สูตรไม่มีน้ำตาลทราย 1 ลิตร",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": "images/ingredients/น้ำตาลทราย.webp"
     },
     {
       "barcode": "8851028111016",
       "code": "8851028111016",
       "name": "วี-ซอย ไฮแคลเซียม สูตรไม่เติมน้ำตาล 230 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850813400908",
       "code": "8850813400908",
       "name": "วี-ฟิทสูตรน้ำตาลน้อย 250 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028004585",
       "code": "8851028004585",
       "name": "ไวตามิลค์ แชมป์ สูตรน้ำตาลน้อย ไวตามิ้ลค์ 110 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028007050",
       "code": "8851028007050",
       "name": "ไวตามิ้ลค์ ไฮ-โปรตีน สูตร งาดำคั่ว น้ำตาลน้อยกว่า 500 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028007043",
       "code": "8851028007043",
       "name": "ไวตามิ้ลค์ ไฮ-โปรตีน สูตร ออริจินอล น้ำตาลน้อยกว่า vitamilk 500 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
@@ -7531,7 +7531,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8858942400059",
@@ -7561,7 +7561,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8857200214513",
@@ -7571,7 +7571,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850144232667",
@@ -7741,7 +7741,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850653204490",
@@ -12607,20 +12607,20 @@
       "barcode": "8854961002007",
       "code": "8854961002007",
       "name": "ลูกพรุน ฟูจิพลัม 65 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8858768831402",
       "code": "8858768831402",
       "name": "ลูกพรุนแห้งไร้เมล็ด ฟรุ๊ตมาเนีย 30 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
@@ -12891,7 +12891,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8851425210336",
@@ -12911,7 +12911,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8858893917491",
@@ -12921,7 +12921,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850123110115",
@@ -12931,7 +12931,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850123110108",
@@ -12941,7 +12941,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8855416300488",
@@ -12951,7 +12951,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850231032989",
@@ -12961,7 +12961,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8858894100489",
@@ -12971,7 +12971,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850123110146",
@@ -12981,7 +12981,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8851886024572",
@@ -12991,7 +12991,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850123111204",
@@ -13001,7 +13001,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8858668840214",
@@ -13011,7 +13011,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8851351611177",
@@ -13021,7 +13021,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8851886017468",
@@ -13031,7 +13031,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "1818524170708",
@@ -13041,7 +13041,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8855416300624",
@@ -13051,7 +13051,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8855416300761",
@@ -13061,7 +13061,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8851351910331",
@@ -13071,7 +13071,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850123130427",
@@ -13081,7 +13081,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "18534748",
@@ -13091,7 +13091,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8859290400029",
@@ -13101,7 +13101,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8851351610491",
@@ -13111,7 +13111,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850231035782",
@@ -13121,7 +13121,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8859095601232",
@@ -13191,7 +13191,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "23570726",
@@ -13201,7 +13201,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8858894100427",
@@ -13211,7 +13211,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8851351911505",
@@ -13221,7 +13221,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8858894100472",
@@ -13231,7 +13231,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8851886023643",
@@ -13241,7 +13241,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850653797190",
@@ -13541,7 +13541,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850025062017",
@@ -13621,7 +13621,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8857125610513",
@@ -13691,7 +13691,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/มะม่วง.webp"
+      "image": ""
     },
     {
       "barcode": "8858714703111",
@@ -13741,7 +13741,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ผักโขม.webp"
+      "image": ""
     },
     {
       "barcode": "8801085883395",
@@ -13781,7 +13781,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8850122344153",
@@ -13881,7 +13881,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ผักโขม.webp"
+      "image": ""
     },
     {
       "barcode": "8850144224396",
@@ -13891,7 +13891,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/เห็ด.webp"
+      "image": ""
     },
     {
       "barcode": "8853474014941",
@@ -13901,7 +13901,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ปลาหมึก.webp"
+      "image": ""
     },
     {
       "barcode": "8853474047581",
@@ -14401,7 +14401,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/หอมใหญ่.webp"
+      "image": ""
     },
     {
       "barcode": "8851359985621",
@@ -14687,31 +14687,31 @@
       "barcode": "8851483300031",
       "code": "8851483300031",
       "name": "ข้าวทอง ถั่วลิสงดิบ 100 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850316010048",
       "code": "8850316010048",
       "name": "ขิงผงสำเร็จรูป รสยอดนิยม สูตร 3, น้ำขิง จินเจ็น 180 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ขิง.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8850369034060",
       "code": "8850369034060",
       "name": "ขิงผงสำเร็จรูป Hotta",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ขิง.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8851919600155",
@@ -14727,31 +14727,31 @@
       "barcode": "8859194200244",
       "code": "8859194200244",
       "name": "คีนัวและถั่วผสม bean bag superfood and nuts 100 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8851212052002",
       "code": "8851212052002",
       "name": "คุณยุ้ย โปรตีนเกษตร 300 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8859376000211",
       "code": "8859376000211",
       "name": "เครื่องดื่มขิงผงผสมเลม่อนสำเร็จรูป เจอจินน์ 100 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ขิง.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8859488115025",
@@ -14817,50 +14817,50 @@
       "barcode": "8857121082536",
       "code": "8857121082536",
       "name": "งาขาวลูกเดือย WHITE SESAME BAR ไทไท 90 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/งาขาว.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8850248009059",
       "code": "8850248009059",
       "name": "งาขาว krungsrifood 100 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/งาขาว.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8856977000930",
       "code": "8856977000930",
       "name": "งาดำ 2 เท่า เครื่องดื่มธัญพืช 8 ชนิด xongdur 250 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8857122477379",
       "code": "8857122477379",
       "name": "งาดำคั่ว ละเออออ 150 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8857121082529",
       "code": "8857121082529",
       "name": "งาดำคั่วลูกเดือย ไทไท 90 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
@@ -14877,10 +14877,10 @@
       "barcode": "8850248009080",
       "code": "8850248009080",
       "name": "งาดำ krungsrifood 100 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
@@ -14907,10 +14907,10 @@
       "barcode": "8856977000053",
       "code": "8856977000053",
       "name": "ซองเดอร์ งาดำจืด 25 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
@@ -14987,21 +14987,21 @@
       "barcode": "8850773510327",
       "code": "8850773510327",
       "name": "ดอยคำน้ำมะเขือเทศ",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850773510488",
       "code": "8850773510488",
       "name": "ดอยคำน้ำมะเขือเทศ P.4 220 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8851717908217",
@@ -15097,7 +15097,7 @@
       "barcode": "8850208450143",
       "code": "8850208450143",
       "name": "เต้าหู้ก้อนญี่ปุ่น(ชนิดเนื้อนิ่ม) SAKURA TOFU 300 กรัม",
-      "category": "ผัก",
+      "category": "ไข่และผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
       "days": 7,
@@ -15107,120 +15107,120 @@
       "barcode": "8858492014140",
       "code": "8858492014140",
       "name": "เต้าฮวยน้ำขิงทรงเครื่อง เอเต้ 75 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ขิง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8857121172121",
       "code": "8857121172121",
       "name": "ถั่วเขียวซีกทอด j-n 125 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8851683000267",
       "code": "8851683000267",
       "name": "ถั่วเขียวซีกแห้ง ไร่ทิพย์ 500 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8859049801183",
       "code": "8859049801183",
       "name": "ถั่วเขียว เสือบิน 500 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8851683000250",
       "code": "8851683000250",
       "name": "ถั่วเขียวแห้ง ไร่ทิพย์ 500 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850248009165",
       "code": "8850248009165",
       "name": "ถั่วดำ krungsrifood 100 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8851483300086",
       "code": "8851483300086",
       "name": "ถั่วแดง",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8853474010752",
       "code": "8853474010752",
       "name": "ถั่วแดง Tops 300 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850291106750",
       "code": "8850291106750",
       "name": "ถั่วปากอ้าเคลือบรสผัดขี้เมา ตราทองการ์เด้น 40 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850783001211",
       "code": "8850783001211",
       "name": "ถั่วมารูโจ้ รสสไปซี่แม็กซิกัน 35 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8851683100059",
       "code": "8851683100059",
       "name": "ถั่วเหลืองซีก ไร่ทิพย์ 1000 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8852383100059",
       "code": "8852383100059",
       "name": "ถั่วเหลืองเต้าหู้ ไร่ทิพย์",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
@@ -15247,20 +15247,20 @@
       "barcode": "8859748500011",
       "code": "8859748500011",
       "name": "เทียนเชียง ก้านเห็ดหอมปรุงรสเจ 500 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เห็ดหอม.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8859473101392",
       "code": "8859473101392",
       "name": "โทฟุซัง สูตรโปรตีนสูง รสงาดำ TOFUSAN 350 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -15277,31 +15277,31 @@
       "barcode": "8856467000020",
       "code": "8856467000020",
       "name": "นมข้าวโพด จัมโบ้ 280 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ข้าวโพด.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850813700107",
       "code": "8850813700107",
       "name": "นมลูกเดือยรสจืด โปร-ฟิท 250 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8859577501142",
       "code": "8859577501142",
       "name": "น้ำขิงสกัด คิวมินซี",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ขิง.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850045193852",
@@ -15397,21 +15397,21 @@
       "barcode": "8857123232014",
       "code": "8857123232014",
       "name": "น้ำถั่วเขียว ฟรุตชั่น",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850388540962",
       "code": "8850388540962",
       "name": "น้ำมะเขือเทศยูนิฟ-ขวด 300 กรัม",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850125081925",
@@ -15427,20 +15427,20 @@
       "barcode": "8850127061901",
       "code": "8850127061901",
       "name": "เนสวีต้า รสข้าวโพด 23 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ข้าวโพด.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8850127003499",
       "code": "8850127003499",
       "name": "เนสวีต้าสูตรดั้งเดิม 25 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
@@ -15467,31 +15467,31 @@
       "barcode": "8850231520363",
       "code": "8850231520363",
       "name": "บัวลอยน้ำขิง เอส-แอนด์-พี 150 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ขิง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8850231521032",
       "code": "8850231521032",
       "name": "บัวลอยเผือก เอสแอนด์พี 160 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เผือก.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "85190597",
       "code": "85190597",
       "name": "บิ๊กแบ็กรสมะเขือเทศ 5 บ.",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8859127600240",
@@ -15507,11 +15507,11 @@
       "barcode": "8859304500462",
       "code": "8859304500462",
       "name": "ใบไม้แดง เครื่องดื่มผงกลิ่นเผือก 300 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เผือก.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8854743001242",
@@ -15527,100 +15527,100 @@
       "barcode": "8851123225007",
       "code": "8851123225007",
       "name": "เปปทีน 4000 สูตรออริจินอล 100 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851123225052",
       "code": "8851123225052",
       "name": "เปปทีน 8000 สูตรออริจินอล 150 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8859816001471",
       "code": "8859816001471",
       "name": "เปี๊ยะงาดำลาวา",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8854217000092",
       "code": "8854217000092",
       "name": "แป้งถั่วเหลือง ไม่ระบุ 100 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850743010284",
       "code": "8850743010284",
       "name": "โปรตีนถั่วเหลือง เจ-วี 350 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850035080629",
       "code": "8850035080629",
       "name": "ผักกาดดองเค็ม (ฮั่วนํ่าฉ่าย) นกพิราบ 145 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850035081237",
       "code": "8850035081237",
       "name": "ผักกาดดองเค็ม (ฮั่วน่ำฉ่าย) สูตรลดโซเดียม ตรานกพิราบ 145 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850035804003",
       "code": "8850035804003",
       "name": "ผักกาดดองเค็ม ฮั่วน้ำฉ่าย (สูตรลดโซเดียม) Pegeon",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8851919630169",
       "code": "8851919630169",
       "name": "ผักกาดดองปรุงรส สูตรลดโซเดียม วัชรธนก้าว",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850035081626",
       "code": "8850035081626",
       "name": "ผักกาดดองยำเกี่ยมฉ่าย นกพิราบ 145 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
@@ -15677,11 +15677,11 @@
       "barcode": "8854099002412",
       "code": "8854099002412",
       "name": "เผือกกรอบไส้เสาวรส บ้านมะขาม 40 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เผือก.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "4582409182588",
@@ -15707,20 +15707,20 @@
       "barcode": "8857072000436",
       "code": "8857072000436",
       "name": "ฟอร์แคร์ บาลานซ์ รสวานิลลา 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8857072000443",
       "code": "8857072000443",
       "name": "ฟอร์แคร์ บาลานซ์ รสสตรอเบอร์รี่ ตราไอแคร์ บาลานซ์ 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -15747,31 +15747,31 @@
       "barcode": "8851101999135",
       "code": "8851101999135",
       "name": "มะม่วงกวน วรพร 250 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะม่วง.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8851101991733",
       "code": "8851101991733",
       "name": "มะม่วงกวน วรพร 32 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะม่วง.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8852740800134",
       "code": "8852740800134",
       "name": "มะม่วงคลุกบ๊วย ฟรุทซี 50 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะม่วง.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8850773104779",
@@ -15787,20 +15787,20 @@
       "barcode": "8850773108210",
       "code": "8850773108210",
       "name": "มัลเบอร์รีทาขนมปัง mulberry spread ดอยคำ 220 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8850144203100",
       "code": "8850144203100",
       "name": "มาร์การีน เบสฟู๊ด 1 กก.",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
@@ -15817,51 +15817,51 @@
       "barcode": "9316434288602",
       "code": "9316434288602",
       "name": "มูสลี่บาร์ yogood 23 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8859389703437",
       "code": "8859389703437",
       "name": "เมล็ดแตงโม พี่รี่ 110 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/แตงโม.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "6924187843011",
       "code": "6924187843011",
       "name": "เมล็ดทานตะวันกลิ่นมะพร้าว chacha 45 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850284010514",
       "code": "8850284010514",
       "name": "เมล็ดฟักทอง ตรามือ",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8850284010415",
       "code": "8850284010415",
       "name": "เมล็ดฟักทอง ตรามือ 45 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8850189016109",
@@ -15877,11 +15877,11 @@
       "barcode": "8851351820210",
       "code": "8851351820210",
       "name": "โมจิปัง ฟักทองลูกเกด เลอแปง 260 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "5900020033437",
@@ -15897,50 +15897,50 @@
       "barcode": "8850125088207",
       "code": "8850125088207",
       "name": "ไมโลโฮลเกรน เนสท์เล่ 70 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "0051500051115",
       "code": "0051500051115",
       "name": "แยมราสเบอรี่ สมัคเกอร์ส 340 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850773108197",
       "code": "8850773108197",
       "name": "แยมสตรอว์เบอร์รี่ ดอยคำ 240 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/สตรอว์เบอร์รี.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8850134301618",
       "code": "8850134301618",
       "name": "รถม้ากระเทียมดอง",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กระเทียม.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "5300618810240",
       "code": "5300618810240",
       "name": "เรกกูล่าร์ ซอย มิลค์ SO GOOD 250 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -15967,300 +15967,300 @@
       "barcode": "8850358374139",
       "code": "8850358374139",
       "name": "โรลด์วีท แม็กกาแรต 400 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8851683000274",
       "code": "8851683000274",
       "name": "ไร่ทิพย์ ถั่วดำ 500 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8851683000373",
       "code": "8851683000373",
       "name": "ลูกเดือยแห้ง ไร่ทิพย์ 500 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "0070450021955",
       "code": "0070450021955",
       "name": "ลูกพรุน ซันสวีท 240 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850267900627",
       "code": "8850267900627",
       "name": "แลคตาซอย ผสมโสมสกัด 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850267112822",
       "code": "8850267112822",
       "name": "แลคตาซอยสูตรดั่งเดิม 1 ลิตร",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850267112228",
       "code": "8850267112228",
       "name": "แลคตาซอยสูตรดั่งเดิม 500 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850267112129",
       "code": "8850267112129",
       "name": "แลคตาซอย สูตรต้นตำรับ 300 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850267900108",
       "code": "8850267900108",
       "name": "แลคตาซอย สูตรไม่หวาน 125 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850267900146",
       "code": "8850267900146",
       "name": "แลคตาซอยสูตรไม่หวาน 1 ลิตร",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850267900115",
       "code": "8850267900115",
       "name": "แลคตาซอยสูตรไม่หวาน 250 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850267112624",
       "code": "8850267112624",
       "name": "แลคตาซอยสูตรออริจินัล 125 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850267112648",
       "code": "8850267112648",
       "name": "แลคตาซอยสูตรไฮแคลเซียม 125 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850267112846",
       "code": "8850267112846",
       "name": "แลคตาซอยสูตรไฮแคลเซียม 1 ลิตร",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850267112143",
       "code": "8850267112143",
       "name": "แลคตาซอยสูตรไฮแคลเซียม 300 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850267112242",
       "code": "8850267112242",
       "name": "แลคตาซอยสูตรไฮแคลเซียม 500 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850267900603",
       "code": "8850267900603",
       "name": "แลคตาซอย เอ็กซ์ตร้าช็อกโก 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850998010084",
       "code": "8850998010084",
       "name": "วนัสนันท์กระเทียมดอง 850 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กระเทียม.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8851028000723",
       "code": "8851028000723",
       "name": "วี-ซอย รสงาขาวและงาดำ 230 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/งาขาว.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8851028004080",
       "code": "8851028004080",
       "name": "วีซอยรสงาขาวและงาดำ วี-ซอย 230 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/งาขาว.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8851028004066",
       "code": "8851028004066",
       "name": "วีซอยรสจืด วี-ซอย 230 กรัม",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028006053",
       "code": "8851028006053",
       "name": "วีซอย สูตรงามอลต์ วี-ซอย 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028005384",
       "code": "8851028005384",
       "name": "วีซอย สูตรธัญพืชรวม วี-ซอย 230 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028111412",
       "code": "8851028111412",
       "name": "วี-ซอย สูตรหวานน้อย 230 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028004073",
       "code": "8851028004073",
       "name": "วีซอยสูตรหวานน้อย วี-ซอย 230 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028006039",
       "code": "8851028006039",
       "name": "วีซอย สูตรอัลมอนด์ - วี-ซอย - 180 ml v-soy",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850813402025",
       "code": "8850813402025",
       "name": "วี-ฟิทงาดำ 1 ลิตร",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850813403008",
       "code": "8850813403008",
       "name": "วี-ฟิทสูตร 5 ธัญพืช 250 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850813402001",
       "code": "8850813402001",
       "name": "วี-ฟิทสูตรงาดำ 250 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028004608",
       "code": "8851028004608",
       "name": "ไวตามิลค์ 110 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -16277,150 +16277,150 @@
       "barcode": "8851028002758",
       "code": "8851028002758",
       "name": "ไวตามิ้ลค์ ชาไทย 300 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028000525",
       "code": "8851028000525",
       "name": "ไวตามิลค์ แชมป์ ไวตามิ้ลค์ 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028004554",
       "code": "8851028004554",
       "name": "ไวตามิลค์ แชมป์ สูตร ออริจินัล ไวตามิ้ลค์ 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028001881",
       "code": "8851028001881",
       "name": "ไวตามิ้ลค์ ดับเบิ้ลช็อกโก 300 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028002505",
       "code": "8851028002505",
       "name": "ไวตามิ้ลค์ ดับเบิ้ลช็อกโกเชค 1.02 กรัม",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028001423",
       "code": "8851028001423",
       "name": "ไวตามิ้ลค์ดับเบิ้ลแบล็ค 300 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028001447",
       "code": "8851028001447",
       "name": "ไวตามิ้ลค์ ทูโก อิน แบล็ก VITAMILK 300 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028001553",
       "code": "8851028001553",
       "name": "ไวตามิ้ลค์ทูโกอินแบล๊ค 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028000501",
       "code": "8851028000501",
       "name": "ไวตามิลค์โลชูการ์ ไวตามิ้ลค์ 250 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028003625",
       "code": "8851028003625",
       "name": "ไวตามิลค์ไลท์ 300 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028003649",
       "code": "8851028003649",
       "name": "ไวตามิ้ลค์ ไวตามิลค์ 300 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028140047",
       "code": "8851028140047",
       "name": "ไวตามิ้ลค์ สูตรดั้งเดิม 300 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028110019",
       "code": "8851028110019",
       "name": "ไวตามิ้ลค์ สูตร ออริจินัล 250 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028005193",
       "code": "8851028005193",
       "name": "ไวตามิ้ลค์ สูตร ออริจินัล 300 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028004417",
       "code": "8851028004417",
       "name": "ไวตามิ้ลค์อัลมอนด์โอ๊ต 230 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -16497,31 +16497,31 @@
       "barcode": "8857106930579",
       "code": "8857106930579",
       "name": "หน่อไม้ในน้ำใบย่านาง ตราแม่บ้าน 150 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ใบย่านาง.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8858705602737",
       "code": "8858705602737",
       "name": "หมีโกลด์ ไขมันต่ำผสมถั่วขาวและโปรตีนถั่วเหลือง เนสท์เล่ 140 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8852043613233",
       "code": "8852043613233",
       "name": "หมูกระเทียมดงบุริ เบทาโกร 215 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กระเทียม.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859544300013",
@@ -16547,11 +16547,11 @@
       "barcode": "0885936981584",
       "code": "0885936981584",
       "name": "เห็ดเข็มทองเส้นกรอบ dai-jai-by-huahed",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เห็ดเข็มทอง.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8857125110013",
@@ -16567,21 +16567,21 @@
       "barcode": "6939112648265",
       "code": "6939112648265",
       "name": "เห็ดเยื่อไผ่แห้ง 100 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เห็ด.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8858418029630",
       "code": "8858418029630",
       "name": "เห็ดหอมกรอบ โครงการหลวง 46 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เห็ดหอม.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8851583002262",
@@ -16591,7 +16591,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 7,
-      "image": "images/ingredients/หอมใหญ่.webp"
+      "image": "images/ingredients/เห็ดหอม.webp"
     },
     {
       "barcode": "8858817410046",
@@ -16607,17 +16607,17 @@
       "barcode": "8850096848558",
       "code": "8850096848558",
       "name": "อัลมอนด์บรีส บลูไดมอนด์ 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8852634622125",
       "code": "8852634622125",
       "name": "แอปเปิ้ล โดล 150 กรัม",
-      "category": "ผัก",
+      "category": "ผลไม้",
       "unit": "แพ็ค",
       "qty": 1,
       "days": 7,
@@ -16627,30 +16627,30 @@
       "barcode": "6937298366836",
       "code": "6937298366836",
       "name": "โอทาโกะซุปไข่ผสมผักโขม 6 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ผักโขม.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8850086142970",
       "code": "8850086142970",
       "name": "โอวัลติน 3-1 สูตรสวิส 29.8 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "7612100500040",
       "code": "7612100500040",
       "name": "โอวัลติน ซอย 35 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
@@ -16667,41 +16667,41 @@
       "barcode": "8850987364815",
       "code": "8850987364815",
       "name": "โฮมมี่ งาดำ 80 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8859520301874",
       "code": "8859520301874",
       "name": "CK ฟักทองญี่ปุ่นย่าง kc 120 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859577503955",
       "code": "8859577503955",
       "name": "Daily Dose ขมิ้นขิง QminC",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ขิง.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850291111723",
       "code": "8850291111723",
       "name": "Tong Garden ถั่วลันเตาวาซาบิ",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ถั่วลันเตา.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8850025200020",
