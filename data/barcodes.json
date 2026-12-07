@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.07.7",
-  "updatedAt": "2026-12-07T13:57:47.707Z",
+  "version": "2026.12.07.9",
+  "updatedAt": "2026-12-07T14:13:10.154Z",
   "totalItems": 2235,
   "barcodes": [
     {
@@ -81,7 +81,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ไข่เยี่ยวม้า.webp"
+      "image": ""
     },
     {
       "barcode": "8850653432220",
@@ -187,10 +187,10 @@
       "barcode": "8858684509263",
       "code": "8858684509263",
       "name": "ไข่ขาว พร้อมทาน ซีพี 100 กรัม",
-      "category": "ไข่และผลิตภัณฑ์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
@@ -307,11 +307,11 @@
       "barcode": "8851351620957",
       "code": "8851351620957",
       "name": "คัสตาร์ด ไข่เค็มบัน ซีพี 60 กรัม",
-      "category": "ไข่และผลิตภัณฑ์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ไข่เค็ม.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8853334001098",
@@ -477,10 +477,10 @@
       "barcode": "8853652012448",
       "code": "8853652012448",
       "name": "เต้าหู้ปลาทอด พรานทะเล 70 กรัม",
-      "category": "ไข่และผลิตภัณฑ์",
+      "category": "อาหารแปรรูป",
       "unit": "ก้อน",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -527,71 +527,71 @@
       "barcode": "8858661111014",
       "code": "8858661111014",
       "name": "บะหมี่เต้าหู้ MOKI 150 กรัม",
-      "category": "ไข่และผลิตภัณฑ์",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "ก้อน",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8858867827108",
       "code": "8858867827108",
       "name": "เบค อะ วิช ครีมคัสตาร์ดไข่เค็ม nsl-selection-brand",
-      "category": "ไข่และผลิตภัณฑ์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ไข่เค็ม.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8852014201360",
       "code": "8852014201360",
       "name": "ปลาม้วนไส้ไข่เค็ม พีเอฟพี 500 กรัม",
-      "category": "ไข่และผลิตภัณฑ์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ไข่เค็ม.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8857125000536",
       "code": "8857125000536",
       "name": "ปังลาวาไข่เค็ม วรรณวนัช 95 กรัม",
-      "category": "ไข่และผลิตภัณฑ์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ไข่เค็ม.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8850511421847",
       "code": "8850511421847",
       "name": "พะโล้ไก่ไข่นกกระทาพร้อมทาน โรซ่า 120 กรัม",
-      "category": "ไข่และผลิตภัณฑ์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8858709608476",
       "code": "8858709608476",
       "name": "ยูยี ไข่เค็มลาวา",
-      "category": "ไข่และผลิตภัณฑ์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ไข่เค็ม.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8858709608537",
       "code": "8858709608537",
       "name": "ยูยี พัฟไข่เค็ม",
-      "category": "ไข่และผลิตภัณฑ์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ไข่เค็ม.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8853334001227",
@@ -651,7 +651,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ข้าวโพด.webp"
+      "image": ""
     },
     {
       "barcode": "8850088150003",
@@ -701,7 +701,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/สับปะรด.webp"
+      "image": ""
     },
     {
       "barcode": "8850088150362",
@@ -761,7 +761,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ถั่วลันเตา.webp"
+      "image": ""
     },
     {
       "barcode": "8850229103714",
@@ -801,7 +801,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/เห็ด.webp"
+      "image": ""
     },
     {
       "barcode": "8850088204744",
@@ -931,7 +931,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850468208058",
@@ -941,7 +941,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850026209244",
@@ -951,7 +951,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8853474031382",
@@ -961,7 +961,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850468208423",
@@ -991,7 +991,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ใบกะเพรา.webp"
+      "image": ""
     },
     {
       "barcode": "8850088602458",
@@ -1061,7 +1061,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850088002890",
@@ -1071,7 +1071,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8852768060831",
@@ -1081,7 +1081,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850229105923",
@@ -1091,7 +1091,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8859346800193",
@@ -1101,7 +1101,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850468208850",
@@ -1111,7 +1111,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850468208041",
@@ -1121,7 +1121,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8858850000549",
@@ -1131,7 +1131,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850035310221",
@@ -1141,7 +1141,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850229101857",
@@ -1151,7 +1151,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8859268755588",
@@ -1161,7 +1161,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850088000971",
@@ -1171,7 +1171,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850511121198",
@@ -1181,7 +1181,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850153333096",
@@ -1191,7 +1191,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850511121020",
@@ -1201,7 +1201,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850511121181",
@@ -1211,7 +1211,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850088825307",
@@ -1221,7 +1221,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ขิง.webp"
+      "image": ""
     },
     {
       "barcode": "8858788644242",
@@ -1231,7 +1231,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850035000214",
@@ -1271,7 +1271,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "9300657278823",
@@ -1281,7 +1281,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850511221096",
@@ -1291,7 +1291,7 @@
       "unit": "กระป๋อง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ปลาทู.webp"
+      "image": ""
     },
     {
       "barcode": "8850511221140",
@@ -1351,17 +1351,17 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8857112520191",
       "code": "8857112520191",
       "name": "กล้วยตากอบน้ำผึ้ง เวรี่ไทย 250 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "อาหารแปรรูป",
       "unit": "ขวด",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/กล้วย.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8851613101392",
@@ -1521,7 +1521,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะม่วง.webp"
+      "image": ""
     },
     {
       "barcode": "8850904418157",
@@ -1631,7 +1631,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8850088816626",
@@ -1691,7 +1691,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8850653530391",
@@ -1781,17 +1781,17 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/เนื้อปลา.webp"
+      "image": ""
     },
     {
       "barcode": "8859526802634",
       "code": "8859526802634",
       "name": "ข้าวกล้องหมูผัดตะไคร้ เทสโก้ 285 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ขวด",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/ตะไคร้.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8851351385610",
@@ -1811,7 +1811,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8852240010965",
@@ -1917,11 +1917,11 @@
       "barcode": "7622202006548",
       "code": "7622202006548",
       "name": "คลอเร็ท วอเตอร์เมลอน ฟรีซ (เม็ดอมปราศจากน้ำตาล กลิ่นแตงโมและเมนทอล) clorets",
-      "category": "เครื่องปรุง",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/แตงโม.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850291530463",
@@ -1947,10 +1947,10 @@
       "barcode": "8851919630053",
       "code": "8851919630053",
       "name": "คอร์นซอย น้ำตาลน้อยงาดำ 180 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
@@ -2061,7 +2061,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ขิง.webp"
+      "image": ""
     },
     {
       "barcode": "4903088014166",
@@ -2111,7 +2111,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8851016002685",
@@ -2131,7 +2131,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มันฝรั่ง.webp"
+      "image": ""
     },
     {
       "barcode": "2000000070831",
@@ -2211,7 +2211,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะม่วง.webp"
+      "image": ""
     },
     {
       "barcode": "8851639001515",
@@ -2251,7 +2251,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8850124065407",
@@ -2441,7 +2441,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8851954103116",
@@ -2631,7 +2631,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850511321123",
@@ -2641,7 +2641,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850511321147",
@@ -2651,7 +2651,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850511321802",
@@ -2661,7 +2661,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850343003259",
@@ -2671,7 +2671,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "6921956645388",
@@ -2681,7 +2681,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850343000173",
@@ -2691,7 +2691,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850773660015",
@@ -2701,7 +2701,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8853704001123",
@@ -2721,7 +2721,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "0027000422380",
@@ -2891,16 +2891,16 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8858463002596",
       "code": "8858463002596",
       "name": "ซีซูเปอร์เชฟ ปลาซาบะในซอสเทริยากิ 200 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ขวด",
       "qty": 1,
-      "days": 365,
+      "days": 5,
       "image": "images/ingredients/ซอสเทริยากิ.webp"
     },
     {
@@ -3107,40 +3107,40 @@
       "barcode": "8853002319944",
       "code": "8853002319944",
       "name": "ดัชมิลล์ 4อิน1 ไมโครแอคทีฟ โยเกิร์ตพร้อมดื่มยูเอชที สูตรน้ำตาลน้อยกว่า กลิ่นแอปเปิ้ลอาโอโมริและลิ้นจี่ 165 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/แอปเปิ้ล.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8851351810433",
       "code": "8851351810433",
       "name": "ดับเบิ้ลชีสซี่ไส้กรอกซอสศรีราชามาโย และ ไส้หมูหยองมายองเนส เลอแปง",
-      "category": "เครื่องปรุง",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ขวด",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/ไส้กรอก.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8851351801417",
       "code": "8851351801417",
       "name": "ดับเบิ้ลแวนดืวิชกระเป๋า ไส้แฮมมายองเนส และไส้หมูหยองน้ำพริกเผา ซีพี 100 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ขวด",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/แฮม.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8853002302823",
       "code": "8853002302823",
       "name": "ดีมอลต์สูตรน้ำตาลน้อยกว่า50% ดัชมิลล์ 180 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
@@ -3251,7 +3251,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ถั่วลันเตา.webp"
+      "image": ""
     },
     {
       "barcode": "8850291102110",
@@ -3367,7 +3367,7 @@
       "barcode": "8850229102595",
       "code": "8850229102595",
       "name": "ทูน่าชนิดก้อนในน้ำเกลือ ซีคราวน์ 140 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "เครื่องกระป๋อง",
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
@@ -3397,7 +3397,7 @@
       "barcode": "8852021220019",
       "code": "8852021220019",
       "name": "ทูน่าสเต็กในน้ำเกลือ ซีเล็ค 185 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "เครื่องกระป๋อง",
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
@@ -3427,10 +3427,10 @@
       "barcode": "8858820100347",
       "code": "8858820100347",
       "name": "โทฟุซัง น้ำนมถั่วเหลืองสูตรหวานน้อย น้ำตาล 2% Tofusan 320 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
@@ -3467,80 +3467,80 @@
       "barcode": "8851717908552",
       "code": "8851717908552",
       "name": "นมคืนรูปปรุงแต่ง พร่องมันเนย พาสเจอร์ไรส์ โปรตีนสูง กลิ่นอัลมอนด์ สูตรเวย์พลัส ไม่เติมน้ำตาลทราย - 350 ml Dutch Mill",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": "images/ingredients/น้ำตาลทราย.webp"
     },
     {
       "barcode": "8851919610024",
       "code": "8851919610024",
       "name": "นมถั่วเหลือง 100% ไม่มีน้ำตาลทราย มารูซัน 250 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": "images/ingredients/น้ำตาลทราย.webp"
     },
     {
       "barcode": "8858820100378",
       "code": "8858820100378",
       "name": "นมถั่วเหลืองโทฟุซัง สูตรไม่เติมน้ำตาล 250 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8858820100224",
       "code": "8858820100224",
       "name": "นมถั่วเหลืองไม่เติมน้ำตาล ตรา โทฟุซัง 830 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028004578",
       "code": "8851028004578",
       "name": "นมถั่วเหลือง สูตรน้ำตาลน้อย ไวตามิ้ลค์-แชมป์ 180 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8858820100545",
       "code": "8858820100545",
       "name": "นมถั่วเหลือง สูตรโปรตีนสูง น้ำตาล 50% โทฟุซัง 350 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8852512501047",
       "code": "8852512501047",
       "name": "นมเปรี้ยวโยเกิร์ตพร้อมดื่ม กลิ่นพรุน สูตรลดปริมาณน้ำตาล 37% richeese",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850329446308",
       "code": "8850329446308",
       "name": "นมเปรี้ยวโยเกิร์ตพร้อมดื่ม สูตรไม่มีน้ำตาลทราย เมจิ-ไพเกน 155 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": "images/ingredients/น้ำตาลทราย.webp"
     },
     {
@@ -3601,7 +3601,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ขิง.webp"
+      "image": ""
     },
     {
       "barcode": "8854692002178",
@@ -3771,7 +3771,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กวางตุ้ง.webp"
+      "image": ""
     },
     {
       "barcode": "8850058009652",
@@ -3781,7 +3781,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กวางตุ้ง.webp"
+      "image": ""
     },
     {
       "barcode": "8850058003728",
@@ -3851,7 +3851,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กวางตุ้ง.webp"
+      "image": ""
     },
     {
       "barcode": "8850534118564",
@@ -3997,50 +3997,50 @@
       "barcode": "8858820100927",
       "code": "8858820100927",
       "name": "น้ำเต้าหู้ ไม่ใส่น้ำตาล โทฟุซัง 320 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "6974854975743",
       "code": "6974854975743",
       "name": "น้ำเต้าหู้ รสชาติ น้ำตาลดำพุทราจีน โต้วโซล 1 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8857121846664",
       "code": "8857121846664",
       "name": "น้ำเต้าหู้ สูตรไม่มีน้ำตาล ฟอง 2 ลิตร",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8857121846633",
       "code": "8857121846633",
       "name": "น้ำนมถั่วเหลือง ผสมฟองเต้าหู้ สูตรไม่มีน้ำตาล (ตราฟองฟอง) 1 ลิตร",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851028004592",
       "code": "8851028004592",
       "name": "น้ำนมถั่วเหลือง รสจืด ปราศจากน้ำตาลแลคโตส Vitamilk 180 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
@@ -4151,7 +4151,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ปลาหมึก.webp"
+      "image": ""
     },
     {
       "barcode": "8850620888289",
@@ -4161,7 +4161,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ปลาหมึก.webp"
+      "image": ""
     },
     {
       "barcode": "8859299810102",
@@ -4211,7 +4211,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ปลาหมึก.webp"
+      "image": ""
     },
     {
       "barcode": "8850813200201",
@@ -4311,7 +4311,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ลำไย.webp"
+      "image": ""
     },
     {
       "barcode": "8856128004589",
@@ -4341,7 +4341,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ลำไย.webp"
+      "image": ""
     },
     {
       "barcode": "8853474015603",
@@ -4351,7 +4351,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ลำไย.webp"
+      "image": ""
     },
     {
       "barcode": "8851583003566",
@@ -4451,7 +4451,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ตะไคร้.webp"
+      "image": ""
     },
     {
       "barcode": "9999990377364",
@@ -4541,7 +4541,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/เห็ดหอม.webp"
+      "image": ""
     },
     {
       "barcode": "8857126635706",
@@ -4831,7 +4831,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/พริกหวาน.webp"
+      "image": ""
     },
     {
       "barcode": "24000002",
@@ -4841,7 +4841,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "24000001",
@@ -4851,7 +4851,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8858684512348",
@@ -4971,7 +4971,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/องุ่น.webp"
+      "image": ""
     },
     {
       "barcode": "8850210000022",
@@ -4981,7 +4981,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/องุ่น.webp"
+      "image": ""
     },
     {
       "barcode": "8851494007523",
@@ -5091,7 +5091,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/เลมอน.webp"
+      "image": ""
     },
     {
       "barcode": "8850038500049",
@@ -5361,7 +5361,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850511121266",
@@ -5371,7 +5371,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850153533090",
@@ -5381,7 +5381,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850153533083",
@@ -5391,7 +5391,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850088204805",
@@ -5407,11 +5407,11 @@
       "barcode": "8859205300147",
       "code": "8859205300147",
       "name": "ปลาซาบะนอร์เวย์ย่างพร้อมซอสเทอริยากิแช่แข็ง อีซี่โก 85 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ขวด",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/ปลาซาบะ.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8850229100232",
@@ -5421,7 +5421,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ปลาซาบะ.webp"
+      "image": ""
     },
     {
       "barcode": "8850088204683",
@@ -5437,21 +5437,21 @@
       "barcode": "8853652011137",
       "code": "8853652011137",
       "name": "ปลาแซลมอนย่างซอสมิโซะ มายช้อยส์ 100 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ขวด",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/ปลาแซลมอน.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859205300888",
       "code": "8859205300888",
       "name": "ปลาแซลมอนย่างพร้อมซอสเทอริยากิแช่แข็ง อีซี่โก 65 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ขวด",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/ปลาแซลมอน.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8850229105534",
@@ -5461,7 +5461,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850229101819",
@@ -5471,7 +5471,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850229104728",
@@ -5491,7 +5491,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850511121280",
@@ -5511,7 +5511,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850229103288",
@@ -5541,7 +5541,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8857200331128",
@@ -5591,7 +5591,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "0819442600064",
@@ -5611,7 +5611,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ใบย่านาง.webp"
+      "image": ""
     },
     {
       "barcode": "8859348691072",
@@ -5891,7 +5891,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850154020452",
@@ -5931,7 +5931,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศเชอร์รี.webp"
+      "image": ""
     },
     {
       "barcode": "8856677880054",
@@ -5951,7 +5951,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะม่วง.webp"
+      "image": ""
     },
     {
       "barcode": "8859344901663",
@@ -6031,7 +6031,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะม่วง.webp"
+      "image": ""
     },
     {
       "barcode": "8859601603842",
@@ -6041,7 +6041,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะม่วง.webp"
+      "image": ""
     },
     {
       "barcode": "8850256000659",
@@ -6061,7 +6061,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะม่วง.webp"
+      "image": ""
     },
     {
       "barcode": "8809022201479",
@@ -6071,7 +6071,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะม่วง.webp"
+      "image": ""
     },
     {
       "barcode": "8850284030512",
@@ -6137,21 +6137,21 @@
       "barcode": "8850189015256",
       "code": "8850189015256",
       "name": "เมล็ดฟักทองอบไม่ใส่เกลือ ฟลาวเวอร์ฟู๊ด 200 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850189071221",
       "code": "8850189071221",
       "name": "เมล็ดฟักทองอบ ไม่ใส่เกลือ ฟลาวเวอร์ฟู๊ด 60 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 365,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850051016855",
@@ -6161,7 +6161,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะม่วง.webp"
+      "image": ""
     },
     {
       "barcode": "8850291211607",
@@ -6171,7 +6171,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะม่วง.webp"
+      "image": ""
     },
     {
       "barcode": "8852023664675",
@@ -6181,7 +6181,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะม่วง.webp"
+      "image": ""
     },
     {
       "barcode": "8850124065018",
@@ -6321,7 +6321,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กุ้งสด.webp"
+      "image": ""
     },
     {
       "barcode": "8850250014195",
@@ -6331,7 +6331,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/เห็ด.webp"
+      "image": ""
     },
     {
       "barcode": "8850250012405",
@@ -6367,10 +6367,10 @@
       "barcode": "8859645300080",
       "code": "8859645300080",
       "name": "โยเกิร์ตพร้อมดื่ม รสส้มสายน้ำผึ้ง ไอวี 180 มล.",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ขวด",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": "images/ingredients/ส้มสายน้ำผึ้ง.webp"
     },
     {
@@ -6401,7 +6401,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850511321055",
@@ -6411,7 +6411,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "0728107742288",
@@ -6461,7 +6461,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ลำไย.webp"
+      "image": ""
     },
     {
       "barcode": "8850267900122",
@@ -6531,7 +6531,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/สับปะรด.webp"
+      "image": ""
     },
     {
       "barcode": "8851028006312",
@@ -6671,7 +6671,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8850231800854",
@@ -6691,7 +6691,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850653192346",
@@ -6781,7 +6781,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/สับปะรด.webp"
+      "image": ""
     },
     {
       "barcode": "8710448588771",
@@ -6827,11 +6827,11 @@
       "barcode": "8858152000032",
       "code": "8858152000032",
       "name": "หน่อไม้ฝรั่งในน้ำเกลือ",
-      "category": "เครื่องปรุง",
+      "category": "เครื่องกระป๋อง",
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/หน่อไม้ฝรั่ง.webp"
+      "image": ""
     },
     {
       "barcode": "20001328",
@@ -6891,7 +6891,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มันฝรั่ง.webp"
+      "image": ""
     },
     {
       "barcode": "8856446000430",
@@ -6951,7 +6951,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/เห็ดชิเมจิ.webp"
+      "image": ""
     },
     {
       "barcode": "6944639060025",
@@ -6961,17 +6961,17 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/เห็ดชิเมจิ.webp"
+      "image": ""
     },
     {
       "barcode": "6901073080156",
       "code": "6901073080156",
       "name": "เห็ดแชมปิญองในน้ำเกลือ กู่หลง 400 กรัม",
-      "category": "เครื่องปรุง",
+      "category": "เครื่องกระป๋อง",
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/เห็ดแชมปิญอง.webp"
+      "image": ""
     },
     {
       "barcode": "8850343011254",
@@ -6981,7 +6981,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/เห็ด.webp"
+      "image": ""
     },
     {
       "barcode": "8859212600490",
@@ -6991,7 +6991,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8859212600742",
@@ -7001,7 +7001,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8850653206555",
@@ -7011,7 +7011,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8850653195408",
@@ -7021,7 +7021,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8859333730052",
@@ -7031,7 +7031,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8859176600703",
@@ -7041,7 +7041,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8858684522583",
@@ -7051,7 +7051,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8858935312529",
@@ -7071,7 +7071,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/อะโวคาโด.webp"
+      "image": ""
     },
     {
       "barcode": "8852966003272",
@@ -7301,7 +7301,7 @@
       "unit": "ถุง",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/แตงโม.webp"
+      "image": ""
     },
     {
       "barcode": "8851359708282",
@@ -7327,10 +7327,10 @@
       "barcode": "8851359702112",
       "code": "8851359702112",
       "name": "ไฮคิว เอกซ์พลอเรอร์ พรีไบโอ โพรเทก นมคืนรูป กลิ่นน้ำผึ้ง ยูเอที, Nutricia",
-      "category": "เครื่องปรุง",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ขวด",
       "qty": 1,
-      "days": 365,
+      "days": 30,
       "image": ""
     },
     {
@@ -7341,7 +7341,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "6921956699084",
@@ -7541,7 +7541,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/สับปะรด.webp"
+      "image": ""
     },
     {
       "barcode": "8857122275586",
@@ -7551,7 +7551,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/สับปะรด.webp"
+      "image": ""
     },
     {
       "barcode": "8851351640214",
@@ -7581,7 +7581,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/ข้าวโพด.webp"
+      "image": ""
     },
     {
       "barcode": "8857129029137",
@@ -7591,7 +7591,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/ถั่วลันเตา.webp"
+      "image": ""
     },
     {
       "barcode": "9300650451919",
@@ -7621,7 +7621,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/ข้าวโพด.webp"
+      "image": ""
     },
     {
       "barcode": "8858705610329",
@@ -7671,7 +7671,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/ถั่วลันเตา.webp"
+      "image": ""
     },
     {
       "barcode": "8850025060037",
@@ -7791,7 +7791,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/เนื้อปลา.webp"
+      "image": ""
     },
     {
       "barcode": "9415007038955",
@@ -7941,7 +7941,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/มันฝรั่ง.webp"
+      "image": ""
     },
     {
       "barcode": "8850773580023",
@@ -8161,7 +8161,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/มะม่วง.webp"
+      "image": ""
     },
     {
       "barcode": "8850329104406",
@@ -8791,7 +8791,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/ข้าวโพด.webp"
+      "image": ""
     },
     {
       "barcode": "8858820100095",
@@ -9271,7 +9271,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/กล้วย.webp"
+      "image": ""
     },
     {
       "barcode": "8850274013020",
@@ -9541,7 +9541,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "image": ""
     },
     {
       "barcode": "8859295000606",
@@ -9991,7 +9991,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/มันฝรั่ง.webp"
+      "image": ""
     },
     {
       "barcode": "8852371400505",
@@ -10241,7 +10241,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/สับปะรด.webp"
+      "image": ""
     },
     {
       "barcode": "8719200183780",
@@ -10271,7 +10271,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8851359985577",
@@ -10451,7 +10451,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/กล้วย.webp"
+      "image": ""
     },
     {
       "barcode": "8858937500030",
@@ -10481,7 +10481,7 @@
       "unit": "ก้อน",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/ผักโขม.webp"
+      "image": ""
     },
     {
       "barcode": "8851359702099",
@@ -10557,201 +10557,201 @@
       "barcode": "8858684513567",
       "code": "8858684513567",
       "name": "ก๋วยเตี๋ยวคั่วหมูแดง CP 230 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8850653530032",
       "code": "8850653530032",
       "name": "ไก่ย่างบุลโกกิ ซีพี 300 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8854808002047",
       "code": "8854808002047",
       "name": "ไก่หยอง ตราสะเบียง 30 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8859000905615",
       "code": "8859000905615",
       "name": "ไก่หยองทรงเครื่อง - 30 g Mayo",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850653192797",
       "code": "8850653192797",
       "name": "ไก่ห่อสาหร่าย CP 90 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8858684523504",
       "code": "8858684523504",
       "name": "ไข่เจียวหมูสับ (ตรา ซีพี) 100 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/หมูสับ.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8850088101203",
       "code": "8850088101203",
       "name": "คั่วกลิ้งหอยลาย ปุ้มปุ้ย 40 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 365,
       "image": ""
     },
     {
       "barcode": "8857129013099",
       "code": "8857129013099",
       "name": "เครื่องดื่มอกไก่ปั่นผสมโยเกิร์ต รสมิกเบอรี่ แม๊กซ์ 500 มล.",
-      "category": "เนื้อสัตว์",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8857129013068",
       "code": "8857129013068",
       "name": "เครื่องดื่มอกไก่ปั่น ผสมโยเกิร์ต รสเสาวรสและบีทรูท แม๊กซ์ 500 มล.",
-      "category": "เนื้อสัตว์",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8857128009161",
       "code": "8857128009161",
       "name": "เครื่องดื่มอกไก่ปั่นรสโยเกิร์ต ผสมบลูเบอร์รี่ (ตรามัสท์) 500 มล.",
-      "category": "เนื้อสัตว์",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850269522438",
       "code": "8850269522438",
       "name": "แคบหมู รสโนริกิมจิ everee 14 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850269019570",
       "code": "8850269019570",
       "name": "แคบหมูไร้มัน ส-ขอนแก่นฟู้ดส์-จำกัด-มหาชน 32 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8855917001655",
       "code": "8855917001655",
       "name": "โคโคริ ปลาหมึก",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ปลาหมึก.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850511421434",
       "code": "8850511421434",
       "name": "โจ๊กปลาแซลมอน โรซ่า",
-      "category": "เนื้อสัตว์",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ปลาแซลมอน.webp"
+      "days": 365,
+      "image": ""
     },
     {
       "barcode": "8859734900009",
       "code": "8859734900009",
       "name": "เชียงแซลมอน ทำจากเนื้อปลาแซลมอน โจรสลัด-บางบ่อ 250 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ปลาแซลมอน.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859127600219",
       "code": "8859127600219",
       "name": "ซุปเนื้อไก่ผสมมะเขือเทศ blendee 150 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859127600073",
       "code": "8859127600073",
       "name": "ซุปฟักทอง กล้วยน้ำว้า เนื้อไก่ ผสมไข่ (ซุปเข้มข้น) blendee 175 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "25661262",
       "code": "25661262",
       "name": "แซลมอนรมควัน Captain Hook’s Smokehouse 50 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8852240040467",
       "code": "8852240040467",
       "name": "แท่งกรอบ รสฮอทแอนด์สไปซี่ ชาชู",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8852528005379",
       "code": "8852528005379",
       "name": "นิสชิน รสลาบหมูสับ (แบบแห้ง) 70 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/หมูสับ.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "2000000126023",
@@ -10837,21 +10837,21 @@
       "barcode": "8850524561752",
       "code": "8850524561752",
       "name": "เนื้อปลาทะเลบดปรุงรส - 75 g คานิ-แฟมิลี่",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เนื้อปลา.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850016634872",
       "code": "8850016634872",
       "name": "เนื้อปลาบดปรุงรสผสมกลิ่นปู tvi 50 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เนื้อปลา.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "2000000126016",
@@ -10877,20 +10877,20 @@
       "barcode": "8852001113768",
       "code": "8852001113768",
       "name": "แบรนด์ ซุปไก่สกัด 65 มล.",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8852001106364",
       "code": "8852001106364",
       "name": "แบรนด์ ซุปไก่สกัด ซันโทรี่ 252 มล.",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -10907,180 +10907,180 @@
       "barcode": "8850112121719",
       "code": "8850112121719",
       "name": "ปลาหมึกบดปรุงรส - 10 g เต่าทอง",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ปลาหมึก.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850112061732",
       "code": "8850112061732",
       "name": "ปลาหมึกบดปรุงรส เต่าทอง 10 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ปลาหมึก.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8858921930430",
       "code": "8858921930430",
       "name": "ปลาหมึกเส้นปรุงรส รสสไปซี่แมกซ์ kabklong kabklam 15 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ปลาหมึก.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8856950001671",
       "code": "8856950001671",
       "name": "ปลาหมึกหยองปรุงรส คุณแม่จู๊ 130 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ปลาหมึก.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850653192711",
       "code": "8850653192711",
       "name": "ปีกกลางไก่ออลิ้น kitchen-joy 200 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ปีกกลางไก่.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859646800121",
       "code": "8859646800121",
       "name": "ปีกบนไก่สไตล์อเมริกัน tyson 200 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ปีกบนไก่.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8850088605602",
       "code": "8850088605602",
       "name": "ปุ้มปุ้ย หอยลายทอดรสเผ็ด 70 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 365,
       "image": ""
     },
     {
       "barcode": "8850088100909",
       "code": "8850088100909",
       "name": "ปุ้มปุ้ย หอยลายผัดขี้เมา 40 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 365,
       "image": ""
     },
     {
       "barcode": "8850088101029",
       "code": "8850088101029",
       "name": "ปุ้มปุ้ย หอยลายผัดนํ้าพริกเผา 40 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 365,
       "image": ""
     },
     {
       "barcode": "8850765010941",
       "code": "8850765010941",
       "name": "ปูไทย รสปลาหมึก 14 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ปลาหมึก.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8856001000219",
       "code": "8856001000219",
       "name": "ผงวุ้นอะการ์ ห้าดาว 25 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8851602070227",
       "code": "8851602070227",
       "name": "พลอยทะเล 35 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851602070456",
       "code": "8851602070456",
       "name": "พลอยทะเล 35 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8857123502179",
       "code": "8857123502179",
       "name": "มิสเตอร์แชมป์ 300 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8858805739180",
       "code": "8858805739180",
       "name": "ยำสาหร่ายญี่ปุ่น ฮาโตะ 70 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8852966001711",
       "code": "8852966001711",
       "name": "แร็พ เอ็น โรล ไก่ทอด (แป้งเม็กซิกันห่อไก่ทอด) 80 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8851351383807",
       "code": "8851351383807",
       "name": "โรลหมูทงคัตสึ 7เฟรช 107 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8858826200225",
       "code": "8858826200225",
       "name": "ลาซานญ่าหมู รีโอส์ เดลิ 100 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
@@ -11097,31 +11097,31 @@
       "barcode": "8858223002026",
       "code": "8858223002026",
       "name": "วีฟู้ดส์ ขาไก่ ดั้งเดิม 400 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850653207125",
       "code": "8850653207125",
       "name": "สเต็กเนื้ออกไก่โมชิโอะ ยูฟาร์ม 105 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8850653203196",
       "code": "8850653203196",
       "name": "สเต็กอกไก่โมชิโอะ เบญญา 90 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8851894617766",
@@ -11137,271 +11137,271 @@
       "barcode": "8850653196597",
       "code": "8850653196597",
       "name": "สันในไก่นุ่มย่างถ่าน ซีพี 84 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8858702400466",
       "code": "8858702400466",
       "name": "สาหร่ายเด็กเส้น tao-kae-noi 10 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8852116806944",
       "code": "8852116806944",
       "name": "สาหร่ายทอด รสก๋วยเตี๋ยวเรือ - 12 g ซีลีโกะ",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8852116800508",
       "code": "8852116800508",
       "name": "สาหร่ายทอดรสสไปซี่ ซีลีโกะ 3.5 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8801047223207",
       "code": "8801047223207",
       "name": "สาหร่ายทะเลปรุงรสด้วยน้ำมันเมล็ดองุ่น Yangban 15 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/องุ่น.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8852047600017",
       "code": "8852047600017",
       "name": "สาหร่ายปรุงรส ยูนิ555 5 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851583021041",
       "code": "8851583021041",
       "name": "สาหร่ายวาคาเมะ ตันตะวัน 25 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850999005218",
       "code": "8850999005218",
       "name": "สาหร่ายอบมาชิตะ 5 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850269200497",
       "code": "8850269200497",
       "name": "หนังปลาแซลมอนกรอบ ส-ขอนแก่น 14 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ปลาแซลมอน.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8857200381420",
       "code": "8857200381420",
       "name": "หมูแดง แสงทอง 1 กก.",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8852240040184",
       "code": "8852240040184",
       "name": "หมูแท่งกรอบ รสออริจินัล เจ้าสัว 120 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8852240040276",
       "code": "8852240040276",
       "name": "หมูแท่ง กรุบกรอบ รสออริจินัล เจ้าสัว 22 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850269010447",
       "code": "8850269010447",
       "name": "หมูสวรรค์อบ ส.ขอนแก่น 220 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850269045951",
       "code": "8850269045951",
       "name": "หมูสี่",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8854808001132",
       "code": "8854808001132",
       "name": "หมูเส้นหอม - 90 g สะเบียง",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8855550006475",
       "code": "8855550006475",
       "name": "หมูฮ่องเต้ ชนิดแท่ง ปึงหงี่เชียง 115 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850088605435",
       "code": "8850088605435",
       "name": "หอยลายทอดรสเผ็ด ปุ๋มปุ้ย 40 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 365,
       "image": ""
     },
     {
       "barcode": "8850088100961",
       "code": "8850088100961",
       "name": "หอยลายผัดฉ่า ตราปุ้มปุ้ย - 40 g",
-      "category": "เนื้อสัตว์",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 365,
       "image": ""
     },
     {
       "barcode": "8858774130292",
       "code": "8858774130292",
       "name": "อกไก่ฉีก พรีม่าแฮม 80 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8852043595669",
       "code": "8852043595669",
       "name": "อกไก่ฉีก Betagro 70 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8857124252042",
       "code": "8857124252042",
       "name": "อกไก่นมควัน guyyy 150 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859212600483",
       "code": "8859212600483",
       "name": "อกไก่นึ่ง รสต้นตำรับ เอ็นเอช ฟู้ดส์ เอ็นเอช-ฟู้ดส์ 90 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859369811275",
       "code": "8859369811275",
       "name": "อกไก่นึ่งสมุนไพร White Story 200 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8850653205268",
       "code": "8850653205268",
       "name": "อกไก่นุ่มกระเทียมพริกสด CP Delight 80 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กระเทียม.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8850653799682",
       "code": "8850653799682",
       "name": "อกไก่นุ่ม (ตรา ซีพีดีไลท์) CP Delight 80 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859176600697",
       "code": "8859176600697",
       "name": "อกไก่นุ่ม Betagro 75 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8850653196580",
       "code": "8850653196580",
       "name": "อกไก่นุ่ม CP",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8850653199314",
@@ -11417,111 +11417,111 @@
       "barcode": "2000000124657",
       "code": "2000000124657",
       "name": "อกไก่ปั่นพร้อมดื่มรสสตอเบอรี่โยเกิร์ต แม็กซ์โปรตีน 500 มล.",
-      "category": "เนื้อสัตว์",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8857128009017",
       "code": "8857128009017",
       "name": "อกไก่ปั่น มัสท์ 500 มล.",
-      "category": "เนื้อสัตว์",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859901001423",
       "code": "8859901001423",
       "name": "อกไก่ปั่น รสสตรอว์เบอร์รี CHUCKEN UP",
-      "category": "เนื้อสัตว์",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/สตรอว์เบอร์รี.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859001402397",
       "code": "8859001402397",
       "name": "อกไก่ปั่นสมูทตี่ Kleens",
-      "category": "เนื้อสัตว์",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "7790300000055",
       "code": "7790300000055",
       "name": "อกไก่ปั่น Ginzy",
-      "category": "เนื้อสัตว์",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "7790100003782",
       "code": "7790100003782",
       "name": "อกไก่ปั่น Ginzy To Go",
-      "category": "เนื้อสัตว์",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859001409693",
       "code": "8859001409693",
       "name": "อกไก่ปั่น kleen",
-      "category": "เนื้อสัตว์",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8857129013013",
       "code": "8857129013013",
       "name": "อกไก่ปั่น max",
-      "category": "เนื้อสัตว์",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8858783101580",
       "code": "8858783101580",
       "name": "อกไก่ยอ รสดั้งเดิม ลุงโหน่ง 140 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8858982900076",
       "code": "8858982900076",
       "name": "อกไก่ยอ สูตรลิ้น ชิคเวย์-ไฮโปรตีน 110 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8858774130087",
       "code": "8858774130087",
       "name": "อกไก่รมควัน พรีม่าแฮม 90 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "2000000152519",
@@ -11537,70 +11537,70 @@
       "barcode": "8850051020944",
       "code": "8850051020944",
       "name": "อีซี่เทส จัมโบ้บิ๊กเปาไส้หมูสับผสมไก่ 120 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/หมูสับ.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8858684525232",
       "code": "8858684525232",
       "name": "เอ้ก คอร์นสลัด (สลัดข้าวโพดไข่และอกไก่) ซีพี 120 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ข้าวโพด.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859555600102",
       "code": "8859555600102",
       "name": "CHICKY SHAKE ขนมอกไก่กรอบโปรตีนสูง รสออริจินอล 14 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859555600072",
       "code": "8859555600072",
       "name": "CHICKY SHAKE ขนมอกไก่กรอบโปรตีนสูง รสonion 14 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/อกไก่.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850250014706",
       "code": "8850250014706",
       "name": "YamYum สไปซี่หอยเชลล์​ผัดXO YumYum Ajinomoto 75 กรัม",
-      "category": "เนื้อสัตว์",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8857200341134",
       "code": "8857200341134",
       "name": "กระท้อนแก้ว อินทิพร",
-      "category": "ผลไม้",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8851996000145",
       "code": "8851996000145",
       "name": "กล้วงเบรคแตก - 200 g ลานทอง",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -11617,31 +11617,31 @@
       "barcode": "8859520301980",
       "code": "8859520301980",
       "name": "กล้วยน้ำว้าหนึบ เคซี 55 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กล้วย.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859117000142",
       "code": "8859117000142",
       "name": "กล้วยน้ำว้าอบแห้ง Namwah 220 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กล้วย.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "2000000153228",
       "code": "2000000153228",
       "name": "กล้วยอบม้วน เจย์เมา 200 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กล้วย.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850624231296",
@@ -11657,81 +11657,81 @@
       "barcode": "8859380300512",
       "code": "8859380300512",
       "name": "กู๊ดดี้ กีวี่อบแห้ง 100 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8857125299404",
       "code": "8857125299404",
       "name": "เกี๊ยวโกะ ซาวครีมและหัวหอม ไส้สับปะรด ศาลาลัย 130 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/สับปะรด.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "20001112",
       "code": "20001112",
       "name": "ไก่นิวออร์ลีนส์ และมันฝรั่งบด turtle-kitchenery 1 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มันฝรั่ง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859600800150",
       "code": "8859600800150",
       "name": "ขนมบิ๊งเกี๊ยวกรอบไส้สับปะรด ตราแม็กเก็ต 100 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/สับปะรด.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8851351911574",
       "code": "8851351911574",
       "name": "ขนมปังมันฝรั่ง เลอแปง",
-      "category": "ผลไม้",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มันฝรั่ง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859644901028",
       "code": "8859644901028",
       "name": "ขนมปังโมจิมะม่วงมหาชนก After You",
-      "category": "ผลไม้",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "9300605124882",
       "code": "9300605124882",
       "name": "ขนมอบอาหารเช้า รสแอปเปิ้ลและซินนามอน nestle 65 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/แอปเปิ้ล.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859174100304",
       "code": "8859174100304",
       "name": "ข้าวต้มมัดไส้มะม่วง แม่นภา 80 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะม่วง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8851952141288",
@@ -11787,10 +11787,10 @@
       "barcode": "8858768831907",
       "code": "8858768831907",
       "name": "แครนเบอร์รี่อบแห้ง ฟรุ๊ตมาเนีย 30 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -11807,31 +11807,31 @@
       "barcode": "8850025124616",
       "code": "8850025124616",
       "name": "เงาะในน้ำเชื่อม ufc 230 กรัม",
-      "category": "ผลไม้",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 365,
       "image": ""
     },
     {
       "barcode": "8850025123817",
       "code": "8850025123817",
       "name": "เงาะยัดไส้สับปะรด UFC",
-      "category": "ผลไม้",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/สับปะรด.webp"
+      "days": 365,
+      "image": ""
     },
     {
       "barcode": "8853333000474",
       "code": "8853333000474",
       "name": "เงาะไส้สับปะรดในนํ้าเชื่อม มาลี 234 กรัม",
-      "category": "ผลไม้",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/สับปะรด.webp"
+      "days": 365,
+      "image": ""
     },
     {
       "barcode": "8855153100204",
@@ -11847,21 +11847,21 @@
       "barcode": "2000000151431",
       "code": "2000000151431",
       "name": "เจ้ม่วย กล้วยตาก 200 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กล้วย.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "2000000151605",
       "code": "2000000151605",
       "name": "เจ๊ม่วย กล้วยตาก 200 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กล้วย.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850389119976",
@@ -11877,50 +11877,50 @@
       "barcode": "8852634042459",
       "code": "8852634042459",
       "name": "ชิ้นส้มในน้ำองุ่นขาว โดล 113 กรัม",
-      "category": "ผลไม้",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/องุ่น.webp"
+      "days": 365,
+      "image": ""
     },
     {
       "barcode": "8851717040245",
       "code": "8851717040245",
       "name": "ดัชมิลล์ 4 อิน 1 บลูเบอร์รี่ 165 มล.",
-      "category": "ผลไม้",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "6924513908407",
       "code": "6924513908407",
       "name": "เดนทีน กลิ่นเสาวรสเคลือบกลิ่นมะนาว 38.7 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะนาว.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859315520046",
       "code": "8859315520046",
       "name": "ทองม้วนรสทุเรียน แก้ว 80 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8856950001992",
       "code": "8856950001992",
       "name": "ท๊อฟฟี่นมทุเรียน ตรา คุณแม่จู 120 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -11957,60 +11957,60 @@
       "barcode": "8850490003416",
       "code": "8850490003416",
       "name": "ทุเรียนกวนพิเศษ - 45 g Thai",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8853477002211",
       "code": "8853477002211",
       "name": "ทุเรียนทอด DuriO 100 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8854881002897",
       "code": "8854881002897",
       "name": "ทุเรียนหมอนทอง ฟรีชดราย เวรี่-ไทย 210 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851004402053",
       "code": "8851004402053",
       "name": "เทสโต มันฝรั่งแท้ BJC 11 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มันฝรั่ง.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8852512701041",
       "code": "8852512701041",
       "name": "นมถัวเหลืองหมัดจุลินทรีย์ผสมบลูเบอร์รี่ ริวิว ซอยเกิร์ต 130 กรัม",
-      "category": "ผลไม้",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850773580184",
       "code": "8850773580184",
       "name": "นมอัดเม็ด รสทุเรียน ดอยคำ",
-      "category": "ผลไม้",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -12047,21 +12047,21 @@
       "barcode": "8853474093328",
       "code": "8853474093328",
       "name": "นำ้ผึ้งจากดอกลำไย กลอรี่ 700 กรัม",
-      "category": "ผลไม้",
+      "category": "เครื่องปรุง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ลำไย.webp"
+      "days": 365,
+      "image": ""
     },
     {
       "barcode": "8853474050338",
       "code": "8853474050338",
       "name": "นำ้ผึ้งดอกลำไย ท็อปส์ 700 กรัม",
-      "category": "ผลไม้",
+      "category": "เครื่องปรุง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ลำไย.webp"
+      "days": 365,
+      "image": ""
     },
     {
       "barcode": "8853188001039",
@@ -12107,40 +12107,40 @@
       "barcode": "8852528004099",
       "code": "8852528004099",
       "name": "นิสชินคัพหมูมะนาว",
-      "category": "ผลไม้",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะนาว.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8852528002941",
       "code": "8852528002941",
       "name": "นิสชิน หมูมะนาว",
-      "category": "ผลไม้",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะนาว.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8854961001802",
       "code": "8854961001802",
       "name": "บ๊วยซากุระ plum",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8854099000944",
       "code": "8854099000944",
       "name": "บ๊วยแผ่นนุ่ม แพทโต 14 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -12157,30 +12157,30 @@
       "barcode": "9300605124790",
       "code": "9300605124790",
       "name": "เบรคฟาสต์ เบคส์ รสแอปเปิ้ลและอบเชย OR RA 260 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/แอปเปิ้ล.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8851004102052",
       "code": "8851004102052",
       "name": "ปาร์ตี้ กล้วยหอม 12 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กล้วย.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859048310280",
       "code": "8859048310280",
       "name": "แป้งมะพร้าวใยอาหารสูง - 300 g Nut tarin",
-      "category": "ผลไม้",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
@@ -12247,10 +12247,10 @@
       "barcode": "8858768830009",
       "code": "8858768830009",
       "name": "ฟรุ๊ตมาเนีย กีวี่อบแห้ง 38 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -12337,31 +12337,31 @@
       "barcode": "8850773104601",
       "code": "8850773104601",
       "name": "มะม่วงอบแห้ง ดอยคำ 40 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะม่วง.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859408904975",
       "code": "8859408904975",
       "name": "มะม่วงอบแห้ง ตรา ทองพูน ทองทิพย์ 200 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะม่วง.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "2000000152966",
       "code": "2000000152966",
       "name": "มะม่วงอบแห้ง, Dehydrated Mango Slices munchy 150 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะม่วง.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859508300028",
@@ -12507,10 +12507,10 @@
       "barcode": "8859174100298",
       "code": "8859174100298",
       "name": "แม่นภา ข้าวต้มมัดไส้ทุเรียน 80 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
@@ -12537,20 +12537,20 @@
       "barcode": "8850250009153",
       "code": "8850250009153",
       "name": "ยำ ยำ รสหมึกมะนาว ยำยำ 60 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะนาว.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8851717030185",
       "code": "8851717030185",
       "name": "โยเกิร์ตพร้อมดื่ม รสบลูเบอร์รี่ Dutch Mill 400 กรัม",
-      "category": "ผลไม้",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -12567,11 +12567,11 @@
       "barcode": "8850035210316",
       "code": "8850035210316",
       "name": "ลำไยในน้ำเชื่อม พีเจี้ยน 565 กรัม",
-      "category": "ผลไม้",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ลำไย.webp"
+      "days": 365,
+      "image": ""
     },
     {
       "barcode": "8850248005099",
@@ -12587,10 +12587,10 @@
       "barcode": "8853474064069",
       "code": "8853474064069",
       "name": "ลิ้นจี่ในน้ำเชื่อมหวานน้อย (Lychee in light syrup) my-choice 565 กรัม",
-      "category": "ผลไม้",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 365,
       "image": ""
     },
     {
@@ -12657,11 +12657,11 @@
       "barcode": "8857103210254",
       "code": "8857103210254",
       "name": "ศรีภา กล้วยอบเล็บมือนางโรยงาม้อน 30 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กล้วย.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8851013201531",
@@ -12677,11 +12677,11 @@
       "barcode": "8859408905156",
       "code": "8859408905156",
       "name": "สับปะรดอบแห้ง ตรา ทองพูน 200 กรัม",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/สับปะรด.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859173307612",
@@ -12727,11 +12727,11 @@
       "barcode": "8854545889925",
       "code": "8854545889925",
       "name": "อิ่มไทยมะม่วงอบแห้ง180ก",
-      "category": "ผลไม้",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะม่วง.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8851952131234",
@@ -14487,91 +14487,91 @@
       "barcode": "8850011061178",
       "code": "8850011061178",
       "name": "2901118 ถั่วเหลืองไมโล พ.4",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "9415007053606",
       "code": "9415007053606",
       "name": "2901210 แอนลีนโกลงาดำ แพ็ค",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8857105730606",
       "code": "8857105730606",
       "name": "กระเจี๊ยบกรอบ ไพรทิพ 30 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8858358005022",
       "code": "8858358005022",
       "name": "กระเจี๊ยบกรอบ greenday 25 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851583000497",
       "code": "8851583000497",
       "name": "กระเทียมโทนดอน 3 รส แสนผึ้ง 140 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กระเทียม.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8853282000846",
       "code": "8853282000846",
       "name": "กราโนล่า สูตร อัลมอนด์ และ ธัญพืช กราโนไวบ์ส 350 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8853162695537",
       "code": "8853162695537",
       "name": "กล้วยตากเคลือบครีมสตอเบอรี่ บานาน่าโซไซตี้ 25 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กล้วย.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8857122695537",
       "code": "8857122695537",
       "name": "กล้วยตากเคลือบครีมสตอเบอรี่ บานาน่าโซไซตี้ 25 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กล้วย.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8858358008139",
       "code": "8858358008139",
       "name": "กล้วยหอมแผ่นกรอบ กรีนเดย์ 25 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/กล้วย.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "4715325958405",
@@ -14587,101 +14587,101 @@
       "barcode": "8859526805222",
       "code": "8859526805222",
       "name": "กิมจิผักกาดขาว king-chef",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ผักกาดขาว.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "0658141074055",
       "code": "0658141074055",
       "name": "เก๋ากี้อบแห้ง บีน แฟมมิลี่ 75 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "4200367088048",
       "code": "4200367088048",
       "name": "โกโก้ครั้นช์ เนสเล่ 25 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8851919620399",
       "code": "8851919620399",
       "name": "โกโก้ซอย บีเอสซี 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850511421182",
       "code": "8850511421182",
       "name": "ไก่ผัดกะเพราพร้อมทาน โรซ่า 85 กรัม",
-      "category": "ผัก",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 365,
       "image": ""
     },
     {
       "barcode": "8857125746069",
       "code": "8857125746069",
       "name": "ไก่ผัดขิงพร้อมทาน ชิมดู 110 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ขิง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859638599002",
       "code": "8859638599002",
       "name": "ไก่สับผัดกะเพรา leanlicious",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ไก่สับ.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8855723006370",
       "code": "8855723006370",
       "name": "ขนมงาขาวตัด แต้-เซ่ง-เฮง",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/งาขาว.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850357001333",
       "code": "8850357001333",
       "name": "ข้าว 4 พับ ข้าว-4-พัฒน์ 1 กก.",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8850144847625",
       "code": "8850144847625",
       "name": "ข้าวต้ม รสหมูเห็ดหอม knorr",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เห็ดหอม.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8851483300031",
@@ -14717,10 +14717,10 @@
       "barcode": "8851919600155",
       "code": "8851919600155",
       "name": "คอร์นซอย งาดำ 180 กรัม",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -14757,60 +14757,60 @@
       "barcode": "8859488115025",
       "code": "8859488115025",
       "name": "เครื่องดื่มน้ำนมเฮเซลนัทผสมน้ำนมข้าว รสกลมกล่อม ตรา ฮูเร่ 250 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850282924189",
       "code": "8850282924189",
       "name": "เครื่องดื่มรําข้าวผสมงาดำสำเร็จรูป ชนิดผง (ตราไรซ์ลี่) 27 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "2000000155518",
       "code": "2000000155518",
       "name": "เครื่องดื่มรำข้าวผสมงาดำสำเร็จรูปชนิดผง ricely 27 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "1868075304060",
       "code": "1868075304060",
       "name": "เคลล็อกส์ ฟรอสตี้ 30 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "9310055615021",
       "code": "9310055615021",
       "name": "เคลล็อกส์ ฟรอสตี้ 30 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8851919620436",
       "code": "8851919620436",
       "name": "โคโค่นัทซอย บีเอสซี 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -14867,10 +14867,10 @@
       "barcode": "8852898000516",
       "code": "8852898000516",
       "name": "งาดำตัด km 113 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -14887,21 +14887,21 @@
       "barcode": "8855723004291",
       "code": "8855723004291",
       "name": "งาตัด (ขนมงาดำผสมถั่ว) แต้เซ่งเฮง 168 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8850144223887",
       "code": "8850144223887",
       "name": "โจ๊กรสแซลมอนและแครอท คนอร์ 35 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/แครอท.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8856977000053",
@@ -14917,70 +14917,70 @@
       "barcode": "4800361028004",
       "code": "4800361028004",
       "name": "ซีเรียลไมโล nestle 25 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
       "barcode": "8859127600325",
       "code": "8859127600325",
       "name": "ซุปกล้วยน้ำว้าและฟักทองผสมโปรตีนจากถั่วเหลืองและถั่วลันเตา blenddee-quik 175 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ถั่วลันเตา.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "6937298355090",
       "code": "6937298355090",
       "name": "ซุปไข่และผักโขม โอทาโกะ 9 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ผักโขม.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "6937298366843",
       "code": "6937298366843",
       "name": "ซุปไข่และผักโขม โอทาโกะ 9 กรัม",
-      "category": "ผัก",
+      "category": "อาหารกึ่งสำเร็จรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ผักโขม.webp"
+      "days": 180,
+      "image": ""
     },
     {
       "barcode": "8852022110159",
       "code": "8852022110159",
       "name": "ซุปครีมผสมเห็ด คิวพี 170 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เห็ด.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8851919630046",
       "code": "8851919630046",
       "name": "เซซามิซอยสูตรหวานน้อย บีเอสซี 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851919600148",
       "code": "8851919600148",
       "name": "เซซามิซอย สูตรออริจินอล บีเอสซี 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -15007,81 +15007,81 @@
       "barcode": "8851717908217",
       "code": "8851717908217",
       "name": "ดีน่า โทนิว 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8853002305367",
       "code": "8853002305367",
       "name": "ดีน่าแบล็ค ดัชมิลล์ 230 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8853002080042",
       "code": "8853002080042",
       "name": "ดีน่า สูตรงาดำสองเท่า ดัชมิลล์ 110 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851717200670",
       "code": "8851717200670",
       "name": "ดีน่าสูตรงาดำสองเท่า ดัชมิลล์ 180 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851717200649",
       "code": "8851717200649",
       "name": "ดีน่าสูตรงาดำสองเท่า ดัชมิลล์ 230 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8853002318602",
       "code": "8853002318602",
       "name": "ดีน่าไฮโปรตีน 15 กรัม สูตร Black soybean 230 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8851004899457",
       "code": "8851004899457",
       "name": "โดโซะ ไรซ์ รสมะเขือเทศ 15 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859457400176",
       "code": "8859457400176",
       "name": "ได้ใจเห็ดเข็มทองกรอบ",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เห็ดเข็มทอง.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "2085002870002",
@@ -15227,21 +15227,21 @@
       "barcode": "8859626100272",
       "code": "8859626100272",
       "name": "ทองม้วนกลิ่นเผือก aitol 40 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เผือก.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859315550036",
       "code": "8859315550036",
       "name": "ทองม้วนรสเผือก แก้ว 80 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/เผือก.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8859748500011",
@@ -15267,10 +15267,10 @@
       "barcode": "8859144080049",
       "code": "8859144080049",
       "name": "ธัญพืชผสมผลไม้อบแห้ง สตั๊น 210 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -15307,91 +15307,91 @@
       "barcode": "8850045193852",
       "code": "8850045193852",
       "name": "น้ำเต้าหู้ ชินโป 200 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850045193456",
       "code": "8850045193456",
       "name": "น้ำเต้าหู้ ชินโป 200 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850157552585",
       "code": "8850157552585",
       "name": "น้ำเต้าหู้ทรงเครื่อง เมจิคฟาร์ม 220 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8858820100859",
       "code": "8858820100859",
       "name": "น้ำเต้าหู้ โทฟุซัง 225 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8858820100354",
       "code": "8858820100354",
       "name": "น้ำเต้าหู้ บุกธัญพืช 5 สี โทฟุซัง 225 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850127003697",
       "code": "8850127003697",
       "name": "น้ำเต้าหู้ผสมธัญพืช เนสวิต้า 25 กรัม",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8858820100293",
       "code": "8858820100293",
       "name": "น้ำเต้าหู้ผสมเม็ดแมงลัก ตราโทฟุซัง 225 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "6974854974999",
       "code": "6974854974999",
       "name": "น้ำเต้าหู้ รสชาติดั้งเดิม โต้โซล",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8858820100323",
       "code": "8858820100323",
       "name": "น้ำเต้าหู้หวานน้อย TOFUSAN 225 มล.",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8857123232014",
@@ -15417,11 +15417,11 @@
       "barcode": "8850125081925",
       "code": "8850125081925",
       "name": "เนสวีต้าน้ำเต้าหู้ผสมเมล็ดเชีย 23 กรัม",
-      "category": "ผัก",
+      "category": "นมและผลิตภัณฑ์",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/น้ำเต้า.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850127061901",
@@ -15447,20 +15447,20 @@
       "barcode": "8858893922792",
       "code": "8858893922792",
       "name": "แน็คซ์แน็คซ์ ทองม้วนกรอบงาดำ 60 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
       "barcode": "8859169811314",
       "code": "8859169811314",
       "name": "บ๊วยแผ่นปรุงรส hoshi 17 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 30,
       "image": ""
     },
     {
@@ -15497,11 +15497,11 @@
       "barcode": "8859127600240",
       "code": "8859127600240",
       "name": "เบลนด์ดี อีซี่ ซุปฟักทอง กล้วย และไก่ ผสมโปรตีนถั่วเหลือง และนม (ชนิดผง) blenddee-ezy",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8859304500462",
@@ -15517,10 +15517,10 @@
       "barcode": "8854743001242",
       "code": "8854743001242",
       "name": "ปิ่นเงิน ข้าวเสาไห้ 5 กก.",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
@@ -15627,10 +15627,10 @@
       "barcode": "8850511621087",
       "code": "8850511621087",
       "name": "ผักกาดดองหวาน (แบบแต้จิ๋ว) โรซ่า",
-      "category": "ผัก",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 365,
       "image": ""
     },
     {
@@ -15657,20 +15657,20 @@
       "barcode": "8859049300518",
       "code": "8859049300518",
       "name": "ผักสลัด 4-6 ชนิด 100% - 100 g Super Fresh",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8850088815360",
       "code": "8850088815360",
       "name": "ผัดกะเพราไก่ ปุ้มปุ้ย 85 กรัม",
-      "category": "ผัก",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 365,
       "image": ""
     },
     {
@@ -15687,20 +15687,20 @@
       "barcode": "4582409182588",
       "code": "4582409182588",
       "name": "พอคคาซุปฟักทอง49.5ก 47 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8857072000177",
       "code": "8857072000177",
       "name": "ฟอร์แคร์ บาลานซ์ น้ำจมูกข้าว สูตรต้นตำรับ 180 มล.",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
@@ -15777,11 +15777,11 @@
       "barcode": "8850773104779",
       "code": "8850773104779",
       "name": "มะม่วงโชคอนันต์อบแห้ง ดอยคำ 180 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/มะม่วง.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8850773108210",
@@ -15867,11 +15867,11 @@
       "barcode": "8850189016109",
       "code": "8850189016109",
       "name": "เมล็ดฟักทองอบ Flower Food Brand 25 กรัม",
-      "category": "ผัก",
+      "category": "อาหารแปรรูป",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 30,
+      "image": ""
     },
     {
       "barcode": "8851351820210",
@@ -15887,10 +15887,10 @@
       "barcode": "5900020033437",
       "code": "5900020033437",
       "name": "ไมโลโปรตีนกราโนล่า เนสท์เล่ 300 กรัม",
-      "category": "ผัก",
+      "category": "ผลิตภัณฑ์จากแป้ง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 180,
       "image": ""
     },
     {
@@ -15947,21 +15947,21 @@
       "barcode": "8850511621582",
       "code": "8850511621582",
       "name": "โรซ่า ผักกาดดองเค็ม",
-      "category": "ผัก",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 365,
       "image": ""
     },
     {
       "barcode": "8850511421410",
       "code": "8850511421410",
       "name": "โรซ่าพร้อม ซุปฟักทองแครอทพร้อมทาน 210 กรัม",
-      "category": "ผัก",
+      "category": "เครื่องกระป๋อง",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 365,
+      "image": ""
     },
     {
       "barcode": "8850358374139",
@@ -16267,10 +16267,10 @@
       "barcode": "8851028001539",
       "code": "8851028001539",
       "name": "ไวตามิ้ลค์ งาดำและข้าวสีนิล 110 มล.",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
@@ -16427,70 +16427,70 @@
       "barcode": "8852022150018",
       "code": "8852022150018",
       "name": "สลัดข้าวโพดหวานและถั่ว - 110 g kewpie",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "ถุง",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ข้าวโพด.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8852022150049",
       "code": "8852022150049",
       "name": "สลัดไข่ผสมฟักทองญี่ปุ่น คิวพี 110 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "8852022131437",
       "code": "8852022131437",
       "name": "สลัดซีซาร์ ผสมไก่สไลด์ คิวพี 165 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8853474056651",
       "code": "8853474056651",
       "name": "สลัดมิกซ์ My Choice 100 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8851351386716",
       "code": "8851351386716",
       "name": "สลัดหมูย่าง นำ้สลัดครีมซีฟู้ด อีซี่เฟรช 150 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
       "barcode": "8851351387102",
       "code": "8851351387102",
       "name": "สลัดเห็ดออรินจิย่าง อีซี่เฟรช 150 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": "images/ingredients/เห็ดออรินจิ.webp"
     },
     {
       "barcode": "8853474056699",
       "code": "8853474056699",
       "name": "สวีทแอนด์ครั้นชี่สลัด Ready to eat 100 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
@@ -16657,10 +16657,10 @@
       "barcode": "8853474056682",
       "code": "8853474056682",
       "name": "เฮอร์บัลสลัด มายช้อยส์ 100 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
+      "days": 5,
       "image": ""
     },
     {
@@ -16707,11 +16707,11 @@
       "barcode": "8850025200020",
       "code": "8850025200020",
       "name": "Ufc ซุปฟักทอง 10 กรัม",
-      "category": "ผัก",
+      "category": "อาหารพร้อมทาน/แช่เย็น",
       "unit": "แพ็ค",
       "qty": 1,
-      "days": 7,
-      "image": "images/ingredients/ฟักทอง.webp"
+      "days": 5,
+      "image": ""
     },
     {
       "barcode": "2000007637931",
@@ -16771,7 +16771,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8857124179127",
@@ -16821,7 +16821,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ข้าวโพด.webp"
+      "image": ""
     },
     {
       "barcode": "8851876004652",
@@ -16831,7 +16831,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ไข่เค็ม.webp"
+      "image": ""
     },
     {
       "barcode": "8851876004744",
@@ -17271,7 +17271,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8850987123863",
@@ -17301,7 +17301,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8851876001514",
@@ -17341,7 +17341,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "4902105108529",
@@ -17471,7 +17471,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8850987143618",
@@ -17481,7 +17481,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8850987128622",
@@ -17491,7 +17491,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8851876003112",
@@ -17551,7 +17551,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8850250002994",
@@ -17621,7 +17621,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/ข้าวโพด.webp"
+      "image": ""
     },
     {
       "barcode": "8850987101021",
@@ -17691,7 +17691,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8850250011958",
@@ -17791,7 +17791,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8850100101037",
@@ -17861,7 +17861,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8850100127013",
@@ -17881,7 +17881,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/เห็ดหอม.webp"
+      "image": ""
     },
     {
       "barcode": "8850100008503",
@@ -17901,7 +17901,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8850100007698",
@@ -18001,7 +18001,7 @@
       "unit": "ซอง",
       "qty": 1,
       "days": 180,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "9300657790028",
@@ -18291,7 +18291,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/เนื้อปลา.webp"
+      "image": ""
     },
     {
       "barcode": "8852014052108",
@@ -18311,7 +18311,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/เบคอน.webp"
+      "image": ""
     },
     {
       "barcode": "8859123404972",
@@ -18531,7 +18531,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8858684510382",
@@ -18571,7 +18571,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8852199115155",
@@ -18721,7 +18721,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/เนื้อปลา.webp"
+      "image": ""
     },
     {
       "barcode": "8859067620018",
@@ -18801,7 +18801,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/สาหร่ายวากาเมะ.webp"
+      "image": ""
     },
     {
       "barcode": "8850448131369",
@@ -19101,7 +19101,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8850524850061",
@@ -19141,7 +19141,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 30,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8859694460056",
@@ -19191,7 +19191,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ข้าวสวย.webp"
+      "image": ""
     },
     {
       "barcode": "8850653792539",
@@ -19281,7 +19281,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ปลาทู.webp"
+      "image": ""
     },
     {
       "barcode": "8850231821644",
@@ -19311,7 +19311,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8851351380530",
@@ -19351,7 +19351,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8851351343740",
@@ -19501,7 +19501,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8851351385085",
@@ -19541,7 +19541,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ไส้กรอก.webp"
+      "image": ""
     },
     {
       "barcode": "8858684511839",
@@ -19591,7 +19591,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ชะอม.webp"
+      "image": ""
     },
     {
       "barcode": "8851351392441",
@@ -19601,7 +19601,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8851351391475",
@@ -19611,7 +19611,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8851351385153",
@@ -19621,7 +19621,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8859526810059",
@@ -19671,7 +19671,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/น้ำปลา.webp"
+      "image": ""
     },
     {
       "barcode": "8851351385290",
@@ -19781,7 +19781,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8851351388819",
@@ -19811,7 +19811,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8858684516988",
@@ -19961,7 +19961,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/หมูยอ.webp"
+      "image": ""
     },
     {
       "barcode": "8858684507160",
@@ -19981,7 +19981,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ใบเหลียง.webp"
+      "image": ""
     },
     {
       "barcode": "8851351393356",
@@ -19991,7 +19991,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ปลาซาบะ.webp"
+      "image": ""
     },
     {
       "barcode": "8850653192353",
@@ -20011,7 +20011,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระชาย.webp"
+      "image": ""
     },
     {
       "barcode": "8851351381025",
@@ -20051,7 +20051,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ปลาหมึก.webp"
+      "image": ""
     },
     {
       "barcode": "8850590751101",
@@ -20061,7 +20061,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8851351396654",
@@ -20071,7 +20071,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/หมูสามชั้น.webp"
+      "image": ""
     },
     {
       "barcode": "8851351381964",
@@ -20081,7 +20081,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/หมูสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8856294073457",
@@ -20181,7 +20181,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/คะน้า.webp"
+      "image": ""
     },
     {
       "barcode": "8851351391512",
@@ -20191,7 +20191,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/คะน้า.webp"
+      "image": ""
     },
     {
       "barcode": "20001163",
@@ -20331,7 +20331,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ขิง.webp"
+      "image": ""
     },
     {
       "barcode": "8850231802834",
@@ -20351,7 +20351,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ไส้กรอก.webp"
+      "image": ""
     },
     {
       "barcode": "8859526801552",
@@ -20361,7 +20361,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ไส้กรอก.webp"
+      "image": ""
     },
     {
       "barcode": "8859526809251",
@@ -20451,7 +20451,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8858684513444",
@@ -20461,7 +20461,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8851351391741",
@@ -20521,7 +20521,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8851351381797",
@@ -20561,7 +20561,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ข้าวสวย.webp"
+      "image": ""
     },
     {
       "barcode": "8853474071586",
@@ -20581,7 +20581,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ปลาซาบะ.webp"
+      "image": ""
     },
     {
       "barcode": "8851351388291",
@@ -20591,7 +20591,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ปูอัด.webp"
+      "image": ""
     },
     {
       "barcode": "8858684509782",
@@ -20601,7 +20601,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/แฮม.webp"
+      "image": ""
     },
     {
       "barcode": "8851351386952",
@@ -20621,7 +20621,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "20000024",
@@ -20631,7 +20631,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "20001162",
@@ -20641,7 +20641,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8851351394780",
@@ -20651,7 +20651,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8858684620350",
@@ -20661,7 +20661,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8850231800380",
@@ -20691,7 +20691,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กวางตุ้ง.webp"
+      "image": ""
     },
     {
       "barcode": "20001121",
@@ -20721,7 +20721,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/เกลือ.webp"
+      "image": ""
     },
     {
       "barcode": "8850269740467",
@@ -20731,7 +20731,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ไข่เค็ม.webp"
+      "image": ""
     },
     {
       "barcode": "8851351391918",
@@ -20741,7 +20741,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8851351387935",
@@ -20751,7 +20751,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8851351387317",
@@ -20761,7 +20761,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8851351387850",
@@ -20771,7 +20771,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8851351384873",
@@ -20811,7 +20811,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8850653201246",
@@ -20821,7 +20821,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8858684512263",
@@ -20971,7 +20971,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ไก่สับ.webp"
+      "image": ""
     },
     {
       "barcode": "8850653798852",
@@ -21191,7 +21191,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/เนื้อสับ.webp"
+      "image": ""
     },
     {
       "barcode": "8850025331618",
@@ -21201,7 +21201,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ข้าวโพด.webp"
+      "image": ""
     },
     {
       "barcode": "9306440155319",
@@ -21211,7 +21211,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ข้าวโพด.webp"
+      "image": ""
     },
     {
       "barcode": "8858867816768",
@@ -21221,7 +21221,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ผักโขม.webp"
+      "image": ""
     },
     {
       "barcode": "8858867816706",
@@ -21231,7 +21231,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8858867815785",
@@ -21241,7 +21241,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ชีส.webp"
+      "image": ""
     },
     {
       "barcode": "8851351395480",
@@ -21261,7 +21261,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/เห็ด.webp"
+      "image": ""
     },
     {
       "barcode": "8851351532656",
@@ -21291,7 +21291,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/มะระ.webp"
+      "image": ""
     },
     {
       "barcode": "8857122511714",
@@ -21301,7 +21301,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ถั่วแระญี่ปุ่น.webp"
+      "image": ""
     },
     {
       "barcode": "8859526804478",
@@ -21401,7 +21401,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ชีส.webp"
+      "image": ""
     },
     {
       "barcode": "8851351385863",
@@ -21471,7 +21471,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ชีส.webp"
+      "image": ""
     },
     {
       "barcode": "8858867829218",
@@ -21511,7 +21511,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ใบเหลียง.webp"
+      "image": ""
     },
     {
       "barcode": "8855689003338",
@@ -21521,7 +21521,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ปลาสลิด.webp"
+      "image": ""
     },
     {
       "barcode": "8858925302509",
@@ -21601,7 +21601,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กุ้งสด.webp"
+      "image": ""
     },
     {
       "barcode": "8850653796285",
@@ -21611,7 +21611,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/มักกะโรนี.webp"
+      "image": ""
     },
     {
       "barcode": "8851351384088",
@@ -21641,7 +21641,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ถั่วลันเตา.webp"
+      "image": ""
     },
     {
       "barcode": "8858954150010",
@@ -21651,7 +21651,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/มันฝรั่ง.webp"
+      "image": ""
     },
     {
       "barcode": "8859578606075",
@@ -21661,7 +21661,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/เลมอน.webp"
+      "image": ""
     },
     {
       "barcode": "8858684521036",
@@ -21671,7 +21671,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ชีส.webp"
+      "image": ""
     },
     {
       "barcode": "8858684523771",
@@ -21681,7 +21681,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/มักกะโรนี.webp"
+      "image": ""
     },
     {
       "barcode": "8859098701588",
@@ -21701,7 +21701,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8851351386587",
@@ -21731,7 +21731,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/เห็ด.webp"
+      "image": ""
     },
     {
       "barcode": "8851351801585",
@@ -21741,7 +21741,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8851351903456",
@@ -21751,7 +21751,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/เผือก.webp"
+      "image": ""
     },
     {
       "barcode": "8851876003006",
@@ -21791,7 +21791,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/เห็ด.webp"
+      "image": ""
     },
     {
       "barcode": "8851351392861",
@@ -21891,7 +21891,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/แฮม.webp"
+      "image": ""
     },
     {
       "barcode": "8853474072538",
@@ -21901,7 +21901,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/แฮม.webp"
+      "image": ""
     },
     {
       "barcode": "8851351386280",
@@ -21911,7 +21911,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8859526807943",
@@ -21921,7 +21921,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ไส้กรอก.webp"
+      "image": ""
     },
     {
       "barcode": "8850231840584",
@@ -21991,7 +21991,7 @@
       "unit": "ชิ้น",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ลูกชิ้น.webp"
+      "image": ""
     },
     {
       "barcode": "8858684526857",
@@ -22011,7 +22011,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/เส้นหมี่.webp"
+      "image": ""
     },
     {
       "barcode": "20001310",
@@ -22021,7 +22021,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/เส้นหมี่.webp"
+      "image": ""
     },
     {
       "barcode": "8851351388079",
@@ -22031,7 +22031,7 @@
       "unit": "ชิ้น",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/เส้นหมี่.webp"
+      "image": ""
     },
     {
       "barcode": "8851351386259",
@@ -22071,7 +22071,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8851351386617",
@@ -22081,7 +22081,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8851351386761",
@@ -22121,7 +22121,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8851351386990",
@@ -22151,7 +22151,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/เห็ดหอม.webp"
+      "image": ""
     },
     {
       "barcode": "8858684509485",
@@ -22161,7 +22161,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8858684519019",
@@ -22181,7 +22181,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8858684518197",
@@ -22191,7 +22191,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/อกไก่.webp"
+      "image": ""
     },
     {
       "barcode": "8851351633070",
@@ -22201,7 +22201,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ขนมปัง.webp"
+      "image": ""
     },
     {
       "barcode": "8853033021908",
@@ -22211,7 +22211,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/แฮม.webp"
+      "image": ""
     },
     {
       "barcode": "8853033021946",
@@ -22231,7 +22231,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/มะเขือเทศ.webp"
+      "image": ""
     },
     {
       "barcode": "8850231821521",
@@ -22281,7 +22281,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/กระเทียม.webp"
+      "image": ""
     },
     {
       "barcode": "8850123111211",
@@ -22301,7 +22301,7 @@
       "unit": "แพ็ค",
       "qty": 1,
       "days": 5,
-      "image": "images/ingredients/ปลาแซลมอน.webp"
+      "image": ""
     },
     {
       "barcode": "8851351396623",
