@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "updatedAt": "2026-12-07T11:45:43.164Z",
+  "updatedAt": "2026-12-07T13:57:47.707Z",
   "totalCountries": 11,
   "totalRecipes": 1944,
   "countriesFile": "data/countries.json",
@@ -202,8 +202,8 @@
       "version": "2026.12.05.1"
     }
   ],
-  "barcodesVersion": "2026.12.07.6",
-  "barcodesCount": 7,
+  "barcodesVersion": "2026.12.07.7",
+  "barcodesCount": 2235,
   "ingredientsVersion": "2026.12.07.5",
   "ingredientsCount": 104
 }
