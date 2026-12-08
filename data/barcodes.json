@@ -1,7 +1,6 @@
 {
-  "version": "2026.12.07.14",
-  "updatedAt": "2026-12-07T15:31:13.884Z",
-  "totalItems": 2089,
+  "version": "2026.12.08.5",
+  "updatedAt": "2026-12-08T05:07:18.203Z",
   "barcodes": [
     {
       "barcode": "8850282391011",
@@ -21,7 +20,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/ซีอิ๊วขาว.webp"
+      "image": "images/barcodes/8850206016501.webp"
     },
     {
       "barcode": "041390022234",
@@ -1301,7 +1300,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": ""
+      "image": "images/barcodes/8857106850938.webp"
     },
     {
       "barcode": "8857112520191",
@@ -1321,7 +1320,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กะทิ.webp"
+      "image": "images/barcodes/8851613101392.webp"
     },
     {
       "barcode": "8851613101378",
@@ -1331,7 +1330,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กะทิ.webp"
+      "image": "images/barcodes/8851613101378.webp"
     },
     {
       "barcode": "8850151951827",
@@ -1341,7 +1340,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กะทิ.webp"
+      "image": "images/barcodes/8850151951827.webp"
     },
     {
       "barcode": "8850367100026",
