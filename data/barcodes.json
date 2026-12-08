@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.08.5",
-  "updatedAt": "2026-12-08T05:07:18.203Z",
+  "version": "2026.12.08.7",
+  "updatedAt": "2026-12-08T05:31:33.318Z",
   "barcodes": [
     {
       "barcode": "8850282391011",
@@ -1350,7 +1350,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กะทิ.webp"
+      "image": "images/barcodes/8850367100026.webp"
     },
     {
       "barcode": "8850813101119",
@@ -1360,7 +1360,7 @@
       "unit": "ขวด",
       "qty": 1,
       "days": 365,
-      "image": "images/ingredients/กะทิ.webp"
+      "image": "images/barcodes/8850813101119.webp"
     },
     {
       "barcode": "8850813120042",
